@@ -1,0 +1,2103 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#7a1224">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Kínai tanulás — párbeszédek és szleng</title>
+<style>
+/* ---------- színek: alap = világos, rendszer = sötét, kézi felülírás ---------- */
+:root{
+  --bg:#f4f6fa; --bg2:#e8edf5; --card:#ffffff; --card2:#f0f3f9;
+  --line:#dbe1ec; --txt:#12161d; --muted:#5b6577;
+  --accent:#1f5fd0; --accent-t:#ffffff;
+  --ok:#0f7a41; --ok-bg:#e4f6ec; --bad:#b3261e; --bad-bg:#fdeceb;
+  --chip:#eaeef6; --han:#0b0e14;
+  --shadow:0 1px 2px rgba(16,24,40,.06), 0 8px 24px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e1116; --bg2:#161b23; --card:#171b23; --card2:#12161d;
+    --line:#272d38; --txt:#e9edf5; --muted:#98a2b3;
+    --accent:#5b95ff; --accent-t:#08101f;
+    --ok:#3ddc84; --ok-bg:#12291d; --bad:#ff8a80; --bad-bg:#2a1512;
+    --chip:#20252f; --han:#f5f7fb;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="light"]{
+  --bg:#f4f6fa; --bg2:#e8edf5; --card:#ffffff; --card2:#f0f3f9;
+  --line:#dbe1ec; --txt:#12161d; --muted:#5b6577;
+  --accent:#1f5fd0; --accent-t:#ffffff;
+  --ok:#0f7a41; --ok-bg:#e4f6ec; --bad:#b3261e; --bad-bg:#fdeceb;
+  --chip:#eaeef6; --han:#0b0e14;
+  --shadow:0 1px 2px rgba(16,24,40,.06), 0 8px 24px rgba(16,24,40,.06);
+}
+:root[data-theme="dark"]{
+  --bg:#0e1116; --bg2:#161b23; --card:#171b23; --card2:#12161d;
+  --line:#272d38; --txt:#e9edf5; --muted:#98a2b3;
+  --accent:#5b95ff; --accent-t:#08101f;
+  --ok:#3ddc84; --ok-bg:#12291d; --bad:#ff8a80; --bad-bg:#2a1512;
+  --chip:#20252f; --han:#f5f7fb;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+}
+
+/* ---------- alapok ---------- */
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  margin:0; padding:0; background:var(--bg); color:var(--txt);
+  font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC",
+    "Source Han Sans SC", sans-serif;
+  font-size:16px; line-height:1.5;
+  overscroll-behavior-y:none;
+  -webkit-tap-highlight-color:transparent;
+}
+a{color:var(--accent);}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+.topbar{
+  position:sticky; top:0; z-index:30; background:var(--bg);
+  border-bottom:1px solid var(--line);
+  padding:calc(6px + env(safe-area-inset-top)) 10px 6px;
+}
+.topbar-in{max-width:640px; margin:0 auto; display:flex; align-items:center; gap:6px;}
+.topbar h1{
+  flex:1 1 auto; min-width:0; margin:0; font-size:1.02rem; font-weight:700;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.iconbtn{
+  min-width:44px; min-height:44px; padding:6px; font-size:1.1rem; line-height:1;
+  border-radius:12px; border:1px solid var(--line); background:var(--card2);
+  color:var(--txt); cursor:pointer; font-family:inherit;
+  display:inline-flex; align-items:center; justify-content:center;
+}
+.iconbtn:active{transform:translateY(1px);}
+.iconbtn[hidden]{display:none;}
+
+.wrap{max-width:640px; margin:0 auto; padding:12px 12px calc(28px + env(safe-area-inset-bottom));}
+.lead{color:var(--muted); font-size:.9rem; margin:0 0 12px;}
+.h2{font-size:1.02rem; font-weight:700; margin:18px 0 8px;}
+.h2:first-child{margin-top:0;}
+
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:16px;
+  padding:14px; box-shadow:var(--shadow); margin-bottom:12px;
+}
+
+/* ---------- gombok ---------- */
+.btn{
+  min-height:48px; padding:10px 16px; font-size:1rem; border-radius:12px;
+  border:1px solid var(--line); background:var(--card2); color:var(--txt);
+  font-family:inherit; cursor:pointer; text-decoration:none;
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+}
+.btn:active{transform:translateY(1px);}
+.btn[disabled]{opacity:.42; cursor:not-allowed;}
+.btn.primary{background:var(--accent); border-color:var(--accent); color:var(--accent-t); font-weight:600;}
+.btn.good{background:var(--ok-bg); border-color:var(--ok); color:var(--ok); font-weight:600;}
+.btn.small{min-height:44px; font-size:.9rem; padding:8px 12px;}
+.btn.block{width:100%;}
+.btnrow{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;}
+.btnrow > .btn{flex:1 1 140px;}
+.btnrow.tight > .btn{flex:1 1 auto;}
+
+/* ---------- belépő kártyák ---------- */
+.entry{
+  display:flex; align-items:center; gap:12px; padding:14px; border-radius:16px;
+  background:var(--card); border:1px solid var(--line); box-shadow:var(--shadow);
+  text-decoration:none; color:inherit; margin-bottom:12px;
+}
+.entry:active{transform:translateY(1px);}
+.entry-ico{
+  flex:0 0 auto; width:46px; height:46px; border-radius:13px; background:var(--chip);
+  display:flex; align-items:center; justify-content:center; font-size:1.4rem;
+}
+.entry-body{flex:1 1 auto; min-width:0; display:flex; flex-direction:column; gap:6px;}
+.entry-title{font-weight:700; font-size:1.05rem;}
+.entry-sub{font-size:.83rem; color:var(--muted);}
+.entry-arrow{flex:0 0 auto; color:var(--muted); font-size:1.5rem; line-height:1;}
+
+.bar{display:block; height:8px; border-radius:999px; background:var(--bg2);
+  border:1px solid var(--line); overflow:hidden;}
+.bar > i{display:block; height:100%; background:var(--accent);}
+
+/* ---------- üres állapot / figyelmeztetés ---------- */
+.empty{
+  text-align:center; padding:26px 16px; border:1px dashed var(--line);
+  border-radius:16px; background:var(--card); margin-bottom:12px;
+}
+.empty-ico{font-size:2rem; line-height:1;}
+.empty-title{font-weight:700; font-size:1.03rem; margin:10px 0 6px;}
+.empty-text{color:var(--muted); font-size:.88rem; margin:0 0 14px;}
+.gnotice{
+  font-size:.86rem; color:var(--bad); background:var(--bad-bg);
+  border:1px solid var(--bad); border-radius:12px; padding:9px 11px; margin:0 0 12px;
+}
+.gnotice.info{color:var(--accent); background:var(--card2); border-color:var(--line);}
+.notice{
+  font-size:.85rem; color:var(--bad); background:var(--bad-bg);
+  border:1px solid var(--bad); border-radius:10px; padding:8px 10px; margin:8px 0 0;
+}
+.notice[hidden]{display:none;}
+
+/* ---------- párbeszéd nézet ---------- */
+.metaline{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:10px;}
+.tags{display:flex; flex-wrap:wrap; gap:6px;}
+.tag{
+  font-size:.72rem; padding:3px 9px; border-radius:999px; background:var(--chip);
+  color:var(--muted); border:1px solid var(--line); white-space:nowrap;
+}
+.tag.hsk{color:var(--accent); border-color:var(--accent);}
+.spk{
+  display:inline-block; background:var(--chip); border-radius:999px; padding:3px 11px;
+  font-size:.75rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);
+  border:1px solid var(--line);
+}
+.linebox{text-align:center; padding:8px 0 4px;}
+.han{
+  font-size:clamp(1.9rem, 9vw, 2.9rem); line-height:1.35; font-weight:600;
+  color:var(--han); word-break:break-word; margin:10px 0 8px;
+}
+.py{color:var(--accent); font-size:1.06rem; margin:0 0 6px; word-break:break-word;}
+.hu{font-size:1.05rem; margin:0; word-break:break-word;}
+.py:empty,.hu:empty{display:none;}
+.navbar{
+  position:sticky; bottom:0; background:var(--bg); border-top:1px solid var(--line);
+  padding:10px 0 calc(10px + env(safe-area-inset-bottom)); margin-top:14px;
+  display:flex; gap:8px;
+}
+.navbar .btn{flex:1 1 auto;}
+.step{font-size:.8rem; color:var(--muted); text-align:center; margin:0 0 6px;}
+
+/* ---------- szójegyzék ---------- */
+.glist{list-style:none; margin:0; padding:0;}
+.gitem{
+  display:flex; align-items:center; gap:10px; padding:11px 0;
+  border-bottom:1px solid var(--line);
+}
+.gitem:last-child{border-bottom:0;}
+.gmain{flex:1 1 auto; min-width:0;}
+.gmain .ghan{display:block; font-size:1.35rem; font-weight:600; color:var(--han); word-break:break-word;}
+.gmain .gpy{display:block; color:var(--accent); font-size:.92rem;}
+.gmain .ghu{display:block; font-size:.95rem;}
+.gmain .gnote{display:block; font-size:.8rem; color:var(--muted); font-style:italic; margin-top:2px;}
+
+/* ---------- szleng pakli ---------- */
+.flipcard{cursor:pointer; user-select:none;}
+.face{display:none;}
+.face.on{display:block; animation:fadein .18s ease;}
+@keyframes fadein{from{opacity:0} to{opacity:1}}
+.slang-han{
+  font-size:clamp(2.1rem, 11vw, 3.2rem); font-weight:700; color:var(--han);
+  text-align:center; margin:6px 0 8px; word-break:break-word; line-height:1.3;
+}
+.slang-py{text-align:center; color:var(--accent); font-size:1.1rem; margin:0 0 12px;}
+.slang-hu{
+  font-size:clamp(1.3rem, 6vw, 1.8rem); font-weight:700; text-align:center;
+  margin:6px 0 12px; word-break:break-word;
+}
+.ex{
+  background:var(--card2); border:1px solid var(--line); border-radius:12px;
+  padding:10px; margin-top:10px;
+}
+.ex .exzh{font-size:1.1rem; word-break:break-word;}
+.ex .expy{color:var(--accent); font-size:.88rem; word-break:break-word;}
+.ex .exhu{font-size:.92rem; color:var(--muted);}
+.hint{text-align:center; font-size:.78rem; color:var(--muted); margin:10px 0 0;}
+.summary{text-align:center; padding:10px 0 0;}
+.summary .big{font-size:2rem; font-weight:700; color:var(--ok);}
+
+/* ---------- hangbeállítások ---------- */
+.pills{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px;}
+.pill{
+  font-size:.85rem; padding:7px 11px; border-radius:999px; font-weight:600;
+  border:1px solid var(--line); background:var(--chip); color:var(--muted);
+}
+.pill.ok{background:var(--ok-bg); color:var(--ok); border-color:var(--ok);}
+.pill.bad{background:var(--bad-bg); color:var(--bad); border-color:var(--bad);}
+.vlist{
+  max-height:320px; overflow:auto; -webkit-overflow-scrolling:touch;
+  border:1px solid var(--line); border-radius:12px; background:var(--card2);
+}
+.vrow{
+  display:flex; gap:8px; align-items:baseline; padding:8px 10px;
+  border-bottom:1px solid var(--line); font-size:.85rem;
+}
+.vrow:last-child{border-bottom:0;}
+.vrow .vname{flex:1 1 auto; min-width:0; word-break:break-word;}
+.vrow code{color:var(--accent); font-size:.78rem; white-space:nowrap;}
+.vbadge{
+  font-size:.68rem; padding:1px 7px; border-radius:999px; border:1px solid var(--line);
+  color:var(--muted); white-space:nowrap;
+}
+.vbadge.zh{color:#c98a00; border-color:#c98a00;}
+.vbadge.hu{color:var(--accent); border-color:var(--accent);}
+.vbadge.def{color:var(--ok); border-color:var(--ok);}
+.rateval{font-weight:700; color:var(--accent); font-variant-numeric:tabular-nums;}
+.status{font-size:.85rem; color:var(--muted); min-height:1.2em; margin:8px 0 0;}
+.status.ok{color:var(--ok);}
+.status.bad{color:var(--bad);}
+.kv{display:flex; justify-content:space-between; gap:10px; font-size:.9rem; padding:6px 0;
+  border-bottom:1px solid var(--line);}
+.kv:last-child{border-bottom:0;}
+.kv b{font-variant-numeric:tabular-nums;}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <button id="backBtn" class="iconbtn" type="button" hidden aria-label="Vissza">←</button>
+    <h1 id="pageTitle">Kínai tanulás</h1>
+    <button id="themeBtn" class="iconbtn" type="button" aria-label="Téma váltása" title="Téma">🌗</button>
+    <button id="voiceBtn" class="iconbtn" type="button" aria-label="Hangbeállítások" title="Hangbeállítások">🔊</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="globalNotice" class="gnotice" hidden></div>
+  <div id="app"></div>
+</main>
+
+<div id="live" class="sr" aria-live="polite"></div>
+
+<!-- A tartalom szerződéses fájlja: tartalom.json.
+     A lentebbi, type="application/json" jelölésű JSON blokk PUSZTA
+     tartalékmásolat: file://-ről a böngészők tiltják a fetch-et, így
+     ha a külső fájl nem olvasható, ezt a beágyazott példányt használjuk.
+     A tartalom szerzője a tartalom.json-t tölti ki; szükség esetén
+     ugyanazt a JSON-t ide is bemásolhatja. -->
+<script id="tartalom-inline" type="application/json">{
+  "version": 1,
+  "dialogues": [
+    {"id":"d01","title":"Utcai kaja — palacsinta a pultnál","hsk":1,"scene":"utcai kaja",
+     "lines":[
+       {"sp":"A","zh":"老板，来一个煎饼果子。","py":"Lǎobǎn, lái yí ge jiān bing guǒ zi.","hu":"„Uram, egy jianbing guozi-t kérek.”"},
+       {"sp":"B","zh":"好嘞，要鸡蛋吗？","py":"Hǎo lei, yào jīdàn ma?","hu":"„Rendben, kérsz tojást?”"},
+       {"sp":"A","zh":"要，再加点辣条。","py":"Yào, zài jiā diǎn là tiáo.","hu":"„Kérek, és tegyél rá egy kis csípős utcai nassolót is.”"},
+       {"sp":"B","zh":"好，一共八块。","py":"Hǎo, yí gòng bā kuài.","hu":"„Rendben, összesen nyolc kuai.”"},
+       {"sp":"A","zh":"我扫这个码付钱。","py":"Wǒ sǎo zhège mǎ fù qián.","hu":"„A kóddal fizetek.”"},
+       {"sp":"B","zh":"好了，拿好，小心烫。","py":"Hǎo le, ná hǎo, xiǎo xīn tàng.","hu":"„Kész, fogd, vigyázz, forró!”"}
+     ],
+     "glossary":[
+       {"zh":"煎饼果子","py":"jiān bing guǒ zi","hu":"kínai palacsinta ropogós tésztával (utcai étel)","note":"Észak-Kínából; minden sarkon találkozni vele."},
+       {"zh":"辣条","py":"là tiáo","hu":"csípős, fűszeres utcai nass","note":"Nem egyszerűen „chili”, hanem egy konkrét népszerű utcai snack."},
+       {"zh":"块","py":"kuài","hu":"yuan (szóbeli alak)","note":"Szóbeli áraknál a 块 használatos, nem 元."},
+       {"zh":"扫码","py":"sǎo mǎ","hu":"leolvasni a QR-kódot (fizetésnél)","note":"WeChat/Alipay fizetés alapszava."}
+     ]},
+    {"id":"d02","title":"Metró — vonal kérdezése","hsk":1,"scene":"metró",
+     "lines":[
+       {"sp":"A","zh":"请问，去西单坐几号线？","py":"Qǐngwèn, qù Xīdān zuò jǐ hào xiàn?","hu":"„Elnézést, melyik vonallal megyek Xidanba?”"},
+       {"sp":"B","zh":"坐一号线，前面就是入口。","py":"Zuò yí hào xiàn, qiánmiàn jiù shì rùkǒu.","hu":"„Az egyes vonallal, a bejárat ott van előbbre.”"},
+       {"sp":"A","zh":"到那儿要多长时间？","py":"Dào nàr yào duō cháng shíjiān?","hu":"„Mennyi idő odáig?”"},
+       {"sp":"B","zh":"大概二十分钟。","py":"Dàgài èrshí fēnzhōng.","hu":"„Kb. húsz perc.”"},
+       {"sp":"A","zh":"谢谢！","py":"Xièxie!","hu":"„Köszönöm!”"}
+     ],
+     "glossary":[
+       {"zh":"几号线","py":"jǐ hào xiàn","hu":"hányadik vonal (metró/busz)","note":"A metróvonalakat 号线-nak hívják."},
+       {"zh":"入口","py":"rùkǒu","hu":"bejárat","note":"Ellentéte: 出口 (chūkǒu, kijárat)."},
+       {"zh":"大概","py":"dàgài","hu":"körülbelül","note":"HSK 2; gyakori időbecslésnél."}
+     ]},
+    {"id":"d03","title":"Kávézó — jeges kérés","hsk":2,"scene":"kávézó",
+     "lines":[
+       {"sp":"A","zh":"你好，我要一杯美式。","py":"Nǐ hǎo, wǒ yào yì bēi Měishì.","hu":"„Szia, egy Americano-t kérek.”"},
+       {"sp":"B","zh":"冰的还是热的？","py":"Bīng de háishi rè de?","hu":"„Jegeset vagy forrót?”"},
+       {"sp":"A","zh":"冰的，少冰。","py":"Bīng de, shǎo bīng.","hu":"„Jegeset, kevés jéggel.”"},
+       {"sp":"B","zh":"好的，中杯还是大杯？","py":"Hǎode, zhōng bēi háishi dà bēi?","hu":"„Rendben, közepeset vagy nagyot?”"},
+       {"sp":"A","zh":"中杯，一共多少钱？","py":"Zhōng bēi, yí gòng duōshao qián?","hu":"„Közepeset. Mennyi az összesen?”"},
+       {"sp":"B","zh":"二十八块。","py":"Èrshíbā kuài.","hu":"„Huszonnyolc kuai.”"}
+     ],
+     "glossary":[
+       {"zh":"美式","py":"Měishì","hu":"Americano (eszpresszó + víz)","note":"Teljes alakja 美式咖啡; így kérdezik a kávézókban."},
+       {"zh":"少冰","py":"shǎo bīng","hu":"kevés jég","note":"Ellentéte: 多冰 (duō bīng)."},
+       {"zh":"中杯 / 大杯","py":"zhōng bēi / dà bēi","hu":"közepes / nagy pohár","note":"A méretnevek lánconként eltérhetnek; a kérdés biztonságos."}
+     ]},
+    {"id":"d04","title":"Kollégium — vacsora tervezése","hsk":2,"scene":"kollégium",
+     "lines":[
+       {"sp":"A","zh":"我回来了，你吃饭了吗？","py":"Wǒ huílai le, nǐ chīfàn le ma?","hu":"„Itt vagyok, már ettél?”"},
+       {"sp":"B","zh":"还没呢，我点个外卖吧。","py":"Hái méi ne, wǒ diǎn ge wàimài ba.","hu":"„Még nem, rendelek kaját.”"},
+       {"sp":"A","zh":"别点了，楼下有家面馆。","py":"Bié diǎn le, lóuxià yǒu jiā miànguǎn.","hu":"„Ne rendelj, lent van egy tésztás hely.”"},
+       {"sp":"B","zh":"好啊，我先洗个手。","py":"Hǎo a, wǒ xiān xǐ ge shǒu.","hu":"„Rendben, előbb kezet mosok.”"},
+       {"sp":"A","zh":"十分钟后走。","py":"Shí fēnzhōng hòu zǒu.","hu":"„Tíz perc múlva indulunk.”"}
+     ],
+     "glossary":[
+       {"zh":"点外卖","py":"diǎn wàimài","hu":"kaját rendelni (appból)","note":"A 点 itt „rendelni”; a házhoz szállítás mindennapi szava."},
+       {"zh":"面馆","py":"miànguǎn","hu":"tésztás étterem","note":"A levesestésztás helyek olcsó, gyakori hétköznapi étkezések."},
+       {"zh":"还没呢","py":"hái méi ne","hu":"még nem","note":"A „呢” puhítja a választ, nagyon természetes szóbeli hangzás."}
+     ]},
+    {"id":"d05","title":"Bolt — alkudozás ruhán","hsk":2,"scene":"vásárlás",
+     "lines":[
+       {"sp":"A","zh":"这件衣服多少钱？","py":"Zhè jiàn yīfu duōshao qián?","hu":"„Mennyibe kerül ez a ruha?”"},
+       {"sp":"B","zh":"一百九十九。","py":"Yìbǎi jiǔshíjiǔ.","hu":"„Száz kilencvenkilenc.”"},
+       {"sp":"A","zh":"能便宜点吗？","py":"Néng piányi diǎn ma?","hu":"„Lehet olcsóbb?”"},
+       {"sp":"B","zh":"那一百八吧，不挣钱了。","py":"Nà yìbǎi bā ba, bù zhèngqián le.","hu":"„Akkor száznyolcvan, ezen már nem keresek.”"},
+       {"sp":"A","zh":"好，我要了。","py":"Hǎo, wǒ yào le.","hu":"„Rendben, kérem.”"}
+     ],
+     "glossary":[
+       {"zh":"件","py":"jiàn","hu":"ruhadarab (mértékszó)","note":"A 衣服-ra a 件 a helyes mértékszó."},
+       {"zh":"便宜点","py":"piányi diǎn","hu":"olcsóbb egy kicsit","note":"„能…吗？” udvarias kérdezés, hogy lehet-e."},
+       {"zh":"我要了","py":"wǒ yào le","hu":"„kérem / megveszem”","note":"A döntés lezárása; így fejezik be az alkudozást."}
+     ]},
+    {"id":"d06","title":"Ételkiszállítás — a futár telefonál","hsk":2,"scene":"ételrendelés",
+     "lines":[
+       {"sp":"A","zh":"喂，你好，我的外卖到了吗？","py":"Wèi, nǐ hǎo, wǒ de wàimài dào le ma?","hu":"„Halló, megérkezett a kajám?”"},
+       {"sp":"B","zh":"到了，我在楼下。","py":"Dào le, wǒ zài lóuxià.","hu":"„Megérkeztem, lent vagyok.”"},
+       {"sp":"A","zh":"我马上下来，等我两分钟。","py":"Wǒ mǎshàng xiàlai, děng wǒ liǎng fēnzhōng.","hu":"„Azonnal lejövök, várj két percet.”"},
+       {"sp":"B","zh":"好的，车不能停太久。","py":"Hǎode, chē bùnéng tíng tài jiǔ.","hu":"„Rendben, a motor nem állhat sokáig.”"},
+       {"sp":"A","zh":"来了来了，谢谢！","py":"Lái le lái le, xièxie!","hu":"„Már jövök, köszönöm!”"}
+     ],
+     "glossary":[
+       {"zh":"喂","py":"wèi","hu":"„halló” (telefonban)","note":"Telefonköszönés; kiejtése WÈI, nem wéi."},
+       {"zh":"马上","py":"mǎshàng","hu":"azonnal","note":"Gyakori ígéret: 马上到 (mǎshàng dào) = „már ott vagyok”."},
+       {"zh":"楼下","py":"lóuxià","hu":"az épület alatt / lent","note":"A futár gyakran nem megy fel, hanem lent vár."}
+     ]},
+    {"id":"d07","title":"Baráttal való találkozás","hsk":2,"scene":"baráttal találkozás",
+     "lines":[
+       {"sp":"A","zh":"哎，好久不见！","py":"Āi, hǎojiǔ bú jiàn!","hu":"„Hé, rég nem láttuk egymást!”"},
+       {"sp":"B","zh":"是啊，你最近怎么样？","py":"Shì a, nǐ zuìjìn zěnmeyàng?","hu":"„Igen, hogy vagy mostanában?”"},
+       {"sp":"A","zh":"还行，就是有点忙。","py":"Háixíng, jiùshì yǒudiǎn máng.","hu":"„Úgy-ahogy, csak kicsit elfoglalt vagyok.”"},
+       {"sp":"B","zh":"今晚有空吗？一起吃个饭。","py":"Jīnwǎn yǒu kòng ma? Yìqǐ chī ge fàn.","hu":"„Van időd ma este? Együnk valamit együtt.”"},
+       {"sp":"A","zh":"好啊，七点见。","py":"Hǎo a, qī diǎn jiàn.","hu":"„Rendben, találkozzunk hétkor.”"}
+     ],
+     "glossary":[
+       {"zh":"好久不见","py":"hǎojiǔ bú jiàn","hu":"„rég nem láttuk egymást”","note":"Szabványos köszönés régi ismerősnél; a 不 itt BÚ-ra olvad."},
+       {"zh":"还行","py":"háixíng","hu":"„úgy-ahogy”","note":"A leggyakoribb szerény válasz a „hogy vagy?” kérdésre."},
+       {"zh":"有空","py":"yǒu kòng","hu":"van szabadidő","note":"Kiejtése KÒNG (4. hang), nem kōng."}
+     ]},
+    {"id":"d08","title":"Csevegés a hétvégéről","hsk":1,"scene":"csevegés",
+     "lines":[
+       {"sp":"A","zh":"你周末去哪儿了？","py":"Nǐ zhōumò qù nǎr le?","hu":"„Hová mentél a hétvégén?”"},
+       {"sp":"B","zh":"去了趟公园，人特别多。","py":"Qù le tàng gōngyuán, rén tèbié duō.","hu":"„Egy parkban voltam, nagyon sokan voltak.”"},
+       {"sp":"A","zh":"天气挺好的。","py":"Tiānqì tǐng hǎo de.","hu":"„Elég jó idő volt.”"},
+       {"sp":"B","zh":"是啊，春天就是舒服。","py":"Shì a, chūntiān jiùshì shūfu.","hu":"„Igen, a tavasz az igazán kellemes.”"}
+     ],
+     "glossary":[
+       {"zh":"趟","py":"tàng","hu":"oda-vissza út (mértékszó)","note":"„去了趟公园” = „voltam egyet a parkban”."},
+       {"zh":"挺…的","py":"tǐng … de","hu":"elég…, meglehetősen…","note":"A 挺 erősebb, mint a 有点; dicséretnél is használatos."},
+       {"zh":"舒服","py":"shūfu","hu":"kellemes, jól esik","note":"A fu itt gyenge hang (shūfu), nem shú fù."}
+     ]},
+    {"id":"d09","title":"Munkaszünet — kávészünet","hsk":3,"scene":"munkaszünet",
+     "lines":[
+       {"sp":"A","zh":"走，喝杯咖啡去。","py":"Zǒu, hē bēi kāfēi qù.","hu":"„Gyerünk, igyunk egy kávét.”"},
+       {"sp":"B","zh":"我手头还有个文件。","py":"Wǒ shǒutóu hái yǒu ge wénjiàn.","hu":"„Még van egy dokumentum a kezem ügyében.”"},
+       {"sp":"A","zh":"十分钟就回来。","py":"Shí fēnzhōng jiù huílai.","hu":"„Tíz perc és visszajövök.”"},
+       {"sp":"B","zh":"那好吧，我马上做完。","py":"Nà hǎo ba, wǒ mǎshàng zuò wán.","hu":"„Akkor jó, mindjárt befejezem.”"}
+     ],
+     "glossary":[
+       {"zh":"手头","py":"shǒutóu","hu":"a kezem ügyében, épp ezen dolgozom","note":"„手头忙” = elfoglalt vagyok épp."},
+       {"zh":"走","py":"zǒu","hu":"„gyerünk” (felszólítás)","note":"Baráti meghívásnál a 走 önmagában is elég."},
+       {"zh":"做完","py":"zuò wán","hu":"befejezni (munkát)","note":"A 完 befejezés-mutató: 吃完, 看完, 做完."}
+     ]},
+    {"id":"d10","title":"Útbaigazítás — mosdó keresése","hsk":1,"scene":"útbaigazítás",
+     "lines":[
+       {"sp":"A","zh":"请问，洗手间在哪儿？","py":"Qǐngwèn, xǐshǒujiān zài nǎr?","hu":"„Elnézést, hol a mosdó?”"},
+       {"sp":"B","zh":"直走，然后左转。","py":"Zhí zǒu, ránhòu zuǒzhuǎn.","hu":"„Menj egyenesen, aztán balra.”"},
+       {"sp":"A","zh":"远不远？","py":"Yuǎn bu yuǎn?","hu":"„Messze van?”"},
+       {"sp":"B","zh":"不远，两分钟。","py":"Bù yuǎn, liǎng fēnzhōng.","hu":"„Nincs messze, két perc.”"}
+     ],
+     "glossary":[
+       {"zh":"直走","py":"zhí zǒu","hu":"egyenesen menni","note":"Az útbaigazítás alapszava."},
+       {"zh":"左转","py":"zuǒzhuǎn","hu":"balra fordulni","note":"Jobbra: 右转 (yòuzhuǎn)."},
+       {"zh":"远不远","py":"yuǎn bu yuǎn","hu":"„messze van-e?”","note":"A kérdő 不 itt BU-ra olvad, nem bù."}
+     ]},
+    {"id":"d11","title":"Fizetés az étteremben","hsk":2,"scene":"fizetés",
+     "lines":[
+       {"sp":"A","zh":"一共多少钱？","py":"Yí gòng duōshao qián?","hu":"„Mennyi az összesen?”"},
+       {"sp":"B","zh":"五十六块。","py":"Wǔshíliù kuài.","hu":"„Ötvenhat kuai.”"},
+       {"sp":"A","zh":"可以刷卡吗？","py":"Kěyǐ shuā kǎ ma?","hu":"„Kártyával lehet fizetni?”"},
+       {"sp":"B","zh":"可以，也可以微信。","py":"Kěyǐ, yě kěyǐ Wēixìn.","hu":"„Igen, vagy WeChat-pénzzel.”"},
+       {"sp":"A","zh":"微信吧。","py":"Wēixìn ba.","hu":"„Akkor WeChat.”"}
+     ],
+     "glossary":[
+       {"zh":"一共","py":"yí gòng","hu":"összesen","note":"A 一 itt 2. hangra olvad: YÍ gòng."},
+       {"zh":"刷卡","py":"shuā kǎ","hu":"bankkártyával fizetni","note":"Kínában ritkább, mint a telefonos fizetés."},
+       {"zh":"微信","py":"Wēixìn","hu":"WeChat (fizetés is)","note":"A WeChat Pay-t 微信支付-nek hívják."}
+     ]},
+    {"id":"d12","title":"Időjárás — hideg reggel","hsk":2,"scene":"időjárás",
+     "lines":[
+       {"sp":"A","zh":"今天真冷啊。","py":"Jīntiān zhēn lěng a.","hu":"„Ma tényleg hideg van.”"},
+       {"sp":"B","zh":"是啊，零下五度呢。","py":"Shì a, língxià wǔ dù ne.","hu":"„Igen, mínusz öt fok.”"},
+       {"sp":"A","zh":"明天会下雪吗？","py":"Míngtiān huì xià xuě ma?","hu":"„Holnap esni fog a hó?”"},
+       {"sp":"B","zh":"天气预报说有小雪。","py":"Tiānqì yùbào shuō yǒu xiǎoxuě.","hu":"„A meteorológia enyhe havazást mond.”"},
+       {"sp":"A","zh":"那我得穿厚点儿。","py":"Nà wǒ děi chuān hòu diǎnr.","hu":"„Akkor vastagabban kell öltöznöm.”"}
+     ],
+     "glossary":[
+       {"zh":"零下","py":"língxià","hu":"fok alatt (mínusz)","note":"„零下五度” = -5 °C."},
+       {"zh":"天气预报","py":"tiānqì yùbào","hu":"időjárás-jelentés","note":"Szó szerint „ég-hír-előrejelzés”."},
+       {"zh":"得","py":"děi","hu":"kell (szóbeli)","note":"Kiejtése DĚI, nem dé; a 必须 írott, a 得 szóbeli."}
+     ]},
+    {"id":"d13","title":"Hétvégi tervek","hsk":2,"scene":"hétvégi tervek",
+     "lines":[
+       {"sp":"A","zh":"周末你有什么计划？","py":"Zhōumò nǐ yǒu shénme jìhuà?","hu":"„Milyen terved van a hétvégére?”"},
+       {"sp":"B","zh":"我想去看个电影。","py":"Wǒ xiǎng qù kàn ge diànyǐng.","hu":"„Szeretnék moziba menni.”"},
+       {"sp":"A","zh":"什么电影？","py":"Shénme diànyǐng?","hu":"„Milyen film?”"},
+       {"sp":"B","zh":"那部新出的科幻片。","py":"Nà bù xīn chū de kēhuànpiān.","hu":"„Az új sci-fi.”"},
+       {"sp":"A","zh":"带上我吧！","py":"Dài shang wǒ ba!","hu":"„Vigyél magaddal!”"}
+     ],
+     "glossary":[
+       {"zh":"计划","py":"jìhuà","hu":"terv","note":"Kiejtése JÌHUÀ (a huà 4. hang, nem 2.)."},
+       {"zh":"科幻片","py":"kēhuànpiān","hu":"sci-fi film","note":"„科学幻想片” rövidítése."},
+       {"zh":"带上我","py":"dài shang wǒ","hu":"vigyél magaddal","note":"A shang itt gyenge hang (shang, nem shàng)."}
+     ]},
+    {"id":"d14","title":"Edzőterem — gép használata","hsk":3,"scene":"edzőterem",
+     "lines":[
+       {"sp":"A","zh":"你常来健身房吗？","py":"Nǐ cháng lái jiànshēnfáng ma?","hu":"„Gyakran jössz edzőterembe?”"},
+       {"sp":"B","zh":"一周三次。","py":"Yì zhōu sān cì.","hu":"„Hetente háromszor.”"},
+       {"sp":"A","zh":"这个机器怎么用？","py":"Zhège jīqì zěnme yòng?","hu":"„Hogyan használom ezt a gépet?”"},
+       {"sp":"B","zh":"先调重量，别太重。","py":"Xiān tiáo zhòngliàng, bié tài zhòng.","hu":"„Előbb állítsd a súlyt, ne legyen túl nehéz.”"},
+       {"sp":"A","zh":"好，谢谢。","py":"Hǎo, xièxie.","hu":"„Rendben, köszönöm.”"}
+     ],
+     "glossary":[
+       {"zh":"健身房","py":"jiànshēnfáng","hu":"edzőterem","note":"„Egészség-test-ház”; a 身 itt testet jelent."},
+       {"zh":"调","py":"tiáo","hu":"állítani (beállítás)","note":"2. hang TIÁO; a diào (4. hang, pl. 调动) jelentéseitől különbözik."},
+       {"zh":"重量","py":"zhòngliàng","hu":"súly (nehézség)","note":"A 重 itt 4. hang: ZHÒNG."}
+     ]},
+    {"id":"d15","title":"Fodrásznál","hsk":2,"scene":"fodrász",
+     "lines":[
+       {"sp":"A","zh":"你好，我想剪头发。","py":"Nǐ hǎo, wǒ xiǎng jiǎn tóufa.","hu":"„Szia, szeretném levágatni a hajam.”"},
+       {"sp":"B","zh":"想怎么剪？","py":"Xiǎng zěnme jiǎn?","hu":"„Hogyan vágjam?”"},
+       {"sp":"A","zh":"短一点，两边推上去。","py":"Duǎn yìdiǎn, liǎngbiān tuī shàngqù.","hu":"„Rövidebbre, a két oldalát nyírja fel.”"},
+       {"sp":"B","zh":"好，先洗一下再剪。","py":"Hǎo, xiān xǐ yíxià zài jiǎn.","hu":"„Rendben, előbb megmosom, aztán vágom.”"}
+     ],
+     "glossary":[
+       {"zh":"剪头发","py":"jiǎn tóufa","hu":"hajat vágni","note":"A 头fa itt TOUFA (a fa gyenge hang), nem fà."},
+       {"zh":"短一点","py":"duǎn yìdiǎn","hu":"kicsit rövidebbre","note":"„一点” = egy kicsit; a leggyakoribb kérés fodrásznál."},
+       {"zh":"推","py":"tuī","hu":"tolni / nyírni (géppel)","note":"A gépes nyírást 推-nak mondják: 推上去 = felnyírni."}
+     ]},
+    {"id":"d16","title":"Éjszakai piac — nyársak","hsk":2,"scene":"éjszakai piac",
+     "lines":[
+       {"sp":"A","zh":"这个串怎么卖？","py":"Zhège chuàn zěnme mài?","hu":"„Hogy árulják ezt a nyársat?”"},
+       {"sp":"B","zh":"三块钱一串。","py":"Sān kuài qián yí chuàn.","hu":"„Három kuai egy nyárs.”"},
+       {"sp":"A","zh":"来十串，多放点辣椒。","py":"Lái shí chuàn, duō fàng diǎn làjiāo.","hu":"„Tíz nyársat kérek, több csilit.”"},
+       {"sp":"B","zh":"好，坐这儿等五分钟。","py":"Hǎo, zuò zhèr děng wǔ fēnzhōng.","hu":"„Rendben, ülj le, öt perc.”"}
+     ],
+     "glossary":[
+       {"zh":"串","py":"chuàn","hu":"nyárs (grillezett hús/zöldség)","note":"„烤串” = grillezett nyárs; az éjszakai piacok alapétele."},
+       {"zh":"怎么卖","py":"zěnme mài","hu":"„hogyan árulja?” = mennyibe kerül","note":"Utcai árusnál természetesebb, mint a „mennyi?”."},
+       {"zh":"来…","py":"lái …","hu":"„kérek …-t”","note":"Rendelésnél a LÁI a szokásos szócsere, nem a 要."}
+     ]},
+    {"id":"d17","title":"Taxi az állomásra","hsk":3,"scene":"taxi",
+     "lines":[
+       {"sp":"A","zh":"师傅，去火车站。","py":"Shīfu, qù huǒchēzhàn.","hu":"„Uram, az állomásra.”"},
+       {"sp":"B","zh":"好，上车吧。","py":"Hǎo, shàngchē ba.","hu":"„Rendben, szálljon be.”"},
+       {"sp":"A","zh":"大概多久到？","py":"Dàgài duōjiǔ dào?","hu":"„Kb. mennyi idő alatt érünk oda?”"},
+       {"sp":"B","zh":"不堵车的话，二十分钟。","py":"Bù dǔchē de huà, èrshí fēnzhōng.","hu":"„Ha nincs dugó, húsz perc.”"},
+       {"sp":"A","zh":"我赶火车，麻烦快点。","py":"Wǒ gǎn huǒchē, máfan kuài diǎn.","hu":"„Sietségben vagyok, kérem, sietve.”"}
+     ],
+     "glossary":[
+       {"zh":"师傅","py":"shīfu","hu":"„mester” = udvarias megszólítás (sofőr, szerelő)","note":"Taxiban ez a szabványos megszólítás, nem a 老板."},
+       {"zh":"堵车","py":"dǔchē","hu":"dugóban állni","note":"„不堵车的话” = ha nincs dugó; gyakori kérdés taxiban."},
+       {"zh":"赶","py":"gǎn","hu":"sietni valamire, utolérni","note":"„赶火车” = lekésni a vonatot; 3. hang GǍN."}
+     ]},
+    {"id":"d18","title":"Szupermarket — tojás és banán","hsk":2,"scene":"szupermarket",
+     "lines":[
+       {"sp":"A","zh":"鸡蛋在哪儿？","py":"Jīdàn zài nǎr?","hu":"„Hol a tojás?”"},
+       {"sp":"B","zh":"在最里面，乳制品旁边。","py":"Zài zuì lǐmiàn, rǔzhìpǐn pángbiān.","hu":"„A legbelül, a tejtermékek mellett.”"},
+       {"sp":"A","zh":"香蕉多少钱一斤？","py":"Xiāngjiāo duōshao qián yì jīn?","hu":"„Mennyi egy jin banán?”"},
+       {"sp":"B","zh":"五块九。","py":"Wǔ kuài jiǔ.","hu":"„Öt kuai kilenc.”"},
+       {"sp":"A","zh":"那来两斤。","py":"Nà lái liǎng jīn.","hu":"„Akkor két jint kérek.”"}
+     ],
+     "glossary":[
+       {"zh":"斤","py":"jīn","hu":"jin = 500 gramm","note":"A zöldség-gyümölcs árát mindig jin-ben adják meg, nem kilóban."},
+       {"zh":"最里面","py":"zuì lǐmiàn","hu":"a legbelül","note":"„里” = bent; a bolti tájékozódás alapszava."},
+       {"zh":"旁边","py":"pángbiān","hu":"mellett","note":"Ellentéte: 对面 (duìmiàn, szemben)."}
+     ]},
+    {"id":"d19","title":"WeChat-csere személyesen","hsk":3,"scene":"WeChat-csere",
+     "lines":[
+       {"sp":"A","zh":"你加我微信吧。","py":"Nǐ jiā wǒ Wēixìn ba.","hu":"„Vegyél fel WeChat-en.”"},
+       {"sp":"B","zh":"好，我扫你。","py":"Hǎo, wǒ sǎo nǐ.","hu":"„Rendben, leolvasom a kódodat.”"},
+       {"sp":"A","zh":"好了，我通过了。","py":"Hǎo le, wǒ tōngguò le.","hu":"„Kész, elfogadtam.”"},
+       {"sp":"B","zh":"我给你备注一下。","py":"Wǒ gěi nǐ bèizhù yíxià.","hu":"„Rárakom a nevedet (jegyzetbe).”"},
+       {"sp":"A","zh":"行，回头聊。","py":"Xíng, huítóu liáo.","hu":"„Oké, később beszélünk.”"}
+     ],
+     "glossary":[
+       {"zh":"加微信","py":"jiā Wēixìn","hu":"felvenni valakit WeChat-en","note":"„加” = hozzáadni; ez a „megadni a számomat” megfelelője."},
+       {"zh":"我扫你","py":"wǒ sǎo nǐ","hu":"„én olvasom le a te kódodat”","note":"A szórend természetes: aki kéri, az szokta olvasni."},
+       {"zh":"备注","py":"bèizhù","hu":"megjegyzés / név a kontaktban","note":"„备注一下” = gyorsan beírom a nevedet a kontaktok közé."}
+     ]},
+    {"id":"d20","title":"Panasz a túlóráról","hsk":3,"scene":"túlóra panasz",
+     "lines":[
+       {"sp":"A","zh":"你最近怎么老加班？","py":"Nǐ zuìjìn zěnme lǎo jiābān?","hu":"„Miért dolgozol mostanában mindig túl?”"},
+       {"sp":"B","zh":"项目太赶了，天天十点下班。","py":"Xiàngmù tài gǎn le, tiāntiān shí diǎn xiàbān.","hu":"„A projekt nagyon szoros, minden nap tízig dolgozom.”"},
+       {"sp":"A","zh":"这也太卷了。","py":"Zhè yě tài juǎn le.","hu":"„Ez már túl nagy a hajtás.”"},
+       {"sp":"B","zh":"是啊，我都想躺平了。","py":"Shì a, wǒ dōu xiǎng tǎng píng le.","hu":"„Igen, már azt fontolgatom, hogy feladom.”"},
+       {"sp":"A","zh":"周末好好休息吧。","py":"Zhōumò hǎohǎo xiūxi ba.","hu":"„Pihenj jól a hétvégén.”"}
+     ],
+     "glossary":[
+       {"zh":"加班","py":"jiābān","hu":"túlórázni","note":"„加” = hozzáadni a műszakhoz; a mindennapi munkaszó."},
+       {"zh":"赶","py":"gǎn","hu":"szoros az idő / siettetni","note":"„项目太赶” = a határidő szorít; ugyanaz a szó, mint a 17-es dialógusban."},
+       {"zh":"卷 / 躺平","py":"juǎn / tǎng píng","hu":"hajtani magad / feladni","note":"A két szó párban a legismertebb kortárs kifejezés (lásd s01, s02)."}
+     ]}
+  ],
+
+  "slang": [
+    {"id":"s01","zh":"内卷","py":"nèi juǎn","hu":"belső, egymást túlszárnyaló versengés, ami senkinek sem jó („involution”)",
+     "register":"semleges","region":"országos","year":2020,
+     "example_zh":"我们公司太卷了，大家都在加班。","example_py":"Wǒmen gōngsī tài juǎn le, dàjiā dōu zài jiābān.","example_hu":"„A cégünknél túl nagy a verseny, mindenki túlórázik.”",
+     "note":"2020-ban terjedt el széles körű társadalmi vitává; a rövidített 卷 (juǎn) önmagában is használatos ige."},
+    {"id":"s02","zh":"躺平","py":"tǎng píng","hu":"„lefeküdni” = nem veszek részt a versenyben, feladom a hajtást",
+     "register":"semleges","region":"országos","year":2021,
+     "example_zh":"卷不动了，我选择躺平。","example_py":"Juǎn bù dòng le, wǒ xuǎnzé tǎng píng.","example_hu":"„Nem bírom tovább a hajtást, inkább feladom.”",
+     "note":"A 内卷 ellenpólusa; 2021-ben lett országos vita tárgya."},
+    {"id":"s03","zh":"摆烂","py":"bǎi làn","hu":"elengedni, „szétesni”, szándékosan nem tenni semmit",
+     "register":"semleges","region":"országos","year":2022,
+     "example_zh":"作业太多了，我直接摆烂了。","example_py":"Zuòyè tài duō le, wǒ zhíjiē bǎi làn le.","example_hu":"„Túl sok a házi, egyszerűen feladtam.”",
+     "note":"Baidu Baike: „bǎi làn”, a 破罐破摔 szinonimája, ellentéte a 自律; 2022 körül terjedt el."},
+    {"id":"s04","zh":"社死","py":"shè sǐ","hu":"nyilvános megszégyenülés, „társadalmi halál”",
+     "register":"semleges","region":"országos","year":2020,
+     "example_zh":"刚才在电梯里认错人了，真是社死。","example_py":"Gāngcái zài diàntī lǐ rèn cuò rén le, zhēnshi shè sǐ.","example_hu":"„A liftben rossz embert szólítottam meg, az volt a társadalmi halál.”",
+     "note":"A 社会性死亡 rövidítése; Zhihu: két jelentése van – súlyosan sérült társadalmi hírnév, illetve kínos jelenet nyilvánosság előtt. A 社 szabályos olvasata shè; a beszédben gyakran sè-nek hangzik."},
+    {"id":"s05","zh":"上头","py":"shàng tóu","hu":"„fejbe megy” = nagyon belevetődöm valamibe, elragad",
+     "register":"semleges","region":"országos","year":2020,
+     "example_zh":"这部剧太上头了，我一晚上看了十集。","example_py":"Zhè bù jù tài shàng tóu le, wǒ yì wǎnshang kàn le shí jí.","example_hu":"„Ez a sorozat beszippant, egy este alatt tíz részt néztem.”",
+     "note":"Baidu Baike: eredetileg fejfájás/ittasság értelmében használt szó, a neten „elsöprő lelkesedés” lett belőle."},
+    {"id":"s06","zh":"破防","py":"pò fáng","hu":"leomlik a védelem = meghatódok, kiüt a szó",
+     "register":"semleges","region":"országos","year":2021,
+     "example_zh":"看到他给妈妈写的信，我破防了。","example_py":"Kàndào tā gěi māma xiě de xìn, wǒ pò fáng le.","example_hu":"„Mikor megláttam, mit írt az anyjának, elérzékenyültem.”",
+     "note":"Játékos eredetű (a védelem áttörése), 2021-ben terjedt el a közösségi médiában."},
+    {"id":"s07","zh":"种草","py":"zhòng cǎo","hu":"„elültetni a füvet” = kedvet csinálni valamihez, ajánlani egy terméket",
+     "register":"semleges","region":"országos","year":2018,
+     "example_zh":"这个视频把我种草了，我想买。","example_py":"Zhège shìpín bǎ wǒ zhòng cǎo le, wǒ xiǎng mǎi.","example_hu":"„Ez a videó meghozta a kedvemet, megveszem.”",
+     "note":"Baidu Baike + hearmandarin (zhòngcǎo); a szépségápolási fórumokról indult, ellentéte a 拔草."},
+    {"id":"s08","zh":"避雷","py":"bì léi","hu":"„kerüld el az aknát” = kikerülni a rossz terméket/elyet, figyelmeztetni másokat",
+     "register":"semleges","region":"országos","year":2021,
+     "example_zh":"这家店不好吃，给大家避雷。","example_py":"Zhè jiā diàn bù hǎochī, gěi dàjiā bì léi.","example_hu":"„Ez a hely nem jó, szólók mindenkinek, hogy kerüljétek.”",
+     "note":"Baidu Wenku: a 避雷 = kapott információ alapján elkerülni a kockázatot; rokonai: 踩雷 (belelépni), 雷区 (aknamező)."},
+    {"id":"s09","zh":"yyds","py":"yǒng yuǎn de shén (rövidítés)","hu":"„örökké tartó isten” = a legjobb, verhetetlen",
+     "register":"internet","region":"országos","year":2020,
+     "example_zh":"这家火锅 yyds！","example_py":"Zhè jiā huǒguō yyds!","example_hu":"„Ez a hot pot a legjobb!”",
+     "note":"Baidu Baike: a „永远的神” rövidítése, rajongói nyelvből; kínaiul kiolvasva yǒngyuǎn de shén. 2020–21-es, mára kissé ódivatú, de érthető."},
+    {"id":"s10","zh":"绝绝子","py":"jué jué zi","hu":"„zseniális, pazar” – túlzó dicséret",
+     "register":"internet","region":"országos","year":2021,
+     "example_zh":"这个妆容绝绝子！","example_py":"Zhège zhuāngróng jué jué zi!","example_hu":"„Ez a smink eszméletlen!”",
+     "note":"Baidu Baike: a „绝了” kedvesített alakja a 子 utótaggal; 2021-es, mára inkább 2021-es érzésű, főleg „cuki” netnyelvben."},
+    {"id":"s11","zh":"666","py":"liù liù liù","hu":"„szuper, ügyes” – dicséret játékban, videóban",
+     "register":"internet","region":"országos","year":2016,
+     "example_zh":"这波操作太秀了，666！","example_py":"Zhè bō cāozuò tài xiù le, 666!","example_hu":"„Ez a húzás zseniális, 666!”",
+     "note":"A 溜 (liú, „simán megy”) hangutánzatos átírása; a Kuaishou/Douyin-kommentek alapja."},
+    {"id":"s12","zh":"老铁","py":"lǎo tiě","hu":"„öreg vas” = haver, testvér (főleg neten, észak-kínai)",
+     "register":"internet","region":"országos","year":2017,
+     "example_zh":"老铁没毛病！","example_py":"Lǎo tiě méi máobìng!","example_hu":"„Haver, nincs gond!”",
+     "note":"Baidu Baike: eredete a dongbei dialektusra vezethető vissza; a Kuaishou-világ köszönése. Rokonai: 铁子, 铁哥们 (lásd s40)."},
+    {"id":"s13","zh":"扎心","py":"zhā xīn","hu":"„szíbe szúr” = nagyon találó, fájdalmas igazság",
+     "register":"semleges","region":"országos","year":2017,
+     "example_zh":"你这句话太扎心了。","example_py":"Nǐ zhè jù huà tài zhā xīn le.","example_hu":"„Ez a mondat nagyon szíbe szúrt.”",
+     "note":"Baidu Wenku: zhā xīn = „刺心”; a „扎心了，老铁” 2017-es, az 咬文嚼字 2017-es listáján is szerepelt."},
+    {"id":"s14","zh":"干饭","py":"gān fàn","hu":"„tömni a kaját” – lelkes, gondtalan evés",
+     "register":"internet","region":"országos","year":2020,
+     "example_zh":"干饭人干饭魂！","example_py":"Gān fàn rén gān fàn hún!","example_hu":"„Kajáló nép, kajáló lélek!”",
+     "note":"Baidu Baike: 2020-ban a Douyin-videós „诗书达礼之山人”-től terjedt el; a 干 a szichuan-szecsuani dialektusban = enni. Származtatott alakjai: 干饭人, 干饭魂."},
+    {"id":"s15","zh":"emo","py":"ī mō (angol, hozzávetőleges kínai kiejtés)","hu":"„emo-zni” = rossz kedvűnek lenni, szomorkodni",
+     "register":"internet","region":"országos","year":2021,
+     "example_zh":"晚上突然emo了。","example_py":"Wǎnshang tūrán emo le.","example_hu":"„Este hirtelen rámjött a rossz kedv.”",
+     "note":"[KÉTESES] Az angol „emo” átvétele; a kínai kiejtés nincs egységesen rögzítve (írják ī mō, yì mǒ alakban is) – a tanuló inkább írja, mint mondja."},
+    {"id":"s16","zh":"牛逼","py":"niú bī","hu":"„állat, zseniális” – durva dicséret",
+     "register":"durva","region":"országos","year":0,
+     "example_zh":"你太牛逼了！","example_py":"Nǐ tài niú bī le!","example_hu":"„Ez eszméletlen, amit csinálsz!” (durva!)",
+     "note":"[KÉTESES a dátum] Nyers, trágár eredetű szó; gyakran írják nb, NB, 牛X helyett. Csak baráti, laza közegben, soha nem formálisban."},
+    {"id":"s17","zh":"卧槽","py":"wò cáo","hu":"„hűha / a fenébe” – trágár felkiáltás meglepetésre",
+     "register":"durva","region":"országos","year":0,
+     "example_zh":"卧槽，你怎么在这儿？","example_py":"Wò cáo, nǐ zěnme zài zhèr?","example_hu":"„A fenébe, itt vagy?” (durva!)",
+     "note":"Baidu Baike: a 我操 (wǒ cào, trágár) hangutánzatos helyettesítője a cenzúra miatt; változatai: WOC, 我靠, 我c. Még ma is trágárnak számít."},
+    {"id":"s18","zh":"摸鱼","py":"mō yú","hu":"„halat tapogatni” = lopni a munkaidőt",
+     "register":"semleges","region":"országos","year":2019,
+     "example_zh":"上班别老摸鱼。","example_py":"Shàngbān bié lǎo mō yú.","example_hu":"„Munka közben ne lopd az időt.”",
+     "note":"Forrás: fluentide.com/chinese/slang/work; a zhihu-lista szerint = „偷懒、磨洋工”."},
+    {"id":"s19","zh":"电子榨菜","py":"diàn zǐ zhà cài","hu":"„elektronikus káposzta” = evés közben nézett videó",
+     "register":"internet","region":"országos","year":2022,
+     "example_zh":"吃饭的时候我得配个电子榨菜。","example_py":"Chīfàn de shíhou wǒ děi pèi ge diàn zǐ zhà cài.","example_hu":"„Evés közben kell valami videó mellé.”",
+     "note":"Baidu Baike: a 榨菜 (sós, erjesztett káposzta) mint „kísérő az ételhez”; 2022-ben terjedt el az egyedül élő fiatalok körében."},
+    {"id":"s20","zh":"i人 / e人","py":"i rén / e rén","hu":"introvertált / extrovertált személy (MBTI-ből)",
+     "register":"internet","region":"országos","year":2023,
+     "example_zh":"我是i人，聚会太累了。","example_py":"Wǒ shì i rén, jùhuì tài lèi le.","example_hu":"„Én introvertált vagyok, a buli kifáraszt.”",
+     "note":"Baidu Baike: az MBTI-ből (I = introvertált) átvett rövidítés; 2023-ban lett általános."},
+    {"id":"s21","zh":"搭子","py":"dā zi","hu":"alkalmi társ egy tevékenységhez (kajapartner, mozibarát)",
+     "register":"semleges","region":"országos","year":2023,
+     "example_zh":"我找个饭搭子一起吃饭。","example_py":"Wǒ zhǎo ge fàn dā zi yìqǐ chīfàn.","example_hu":"„Keresek egy kajapartnert, akivel eszem.”",
+     "note":"A 2023-as 咬文嚼字 évi tíz legfontosabb szava között; tipikus összetételei: 饭搭子, 喝酒搭子, 旅游搭子."},
+    {"id":"s22","zh":"显眼包","py":"xiǎn yǎn bāo","hu":"„szem előtt lévő csomag” = feltűnősködő, de szerethető módon",
+     "register":"semleges","region":"országos","year":2023,
+     "example_zh":"他就是我们班的显眼包。","example_py":"Tā jiùshì wǒmen bān de xiǎn yǎn bāo.","example_hu":"„Ő az osztályunk bohóca.”",
+     "note":"A 2023-as 咬文嚼字 listán szerepel; pozitív-bókoló értelemben is használatos."},
+    {"id":"s23","zh":"松弛感","py":"sōng chí gǎn","hu":"„lazaság érzése” – nyugodt, feszültségtelen kisugárzás",
+     "register":"semleges","region":"országos","year":2024,
+     "example_zh":"她特别有松弛感。","example_py":"Tā tèbié yǒu sōng chí gǎn.","example_hu":"„Nagyon laza, nem görcsöl.”",
+     "note":"A 2024-es 咬文嚼字 évi tíz szava között; dicséretként használatos, ellentéte a 班味."},
+    {"id":"s24","zh":"班味","py":"bān wèi","hu":"„munka-szag” – a túlóra által a személyiségre ragadt fásultság",
+     "register":"semleges","region":"országos","year":2024,
+     "example_zh":"上班久了就有班味了。","example_py":"Shàngbān jiǔ le jiù yǒu bān wèi le.","example_hu":"„Sok munka után rajtad marad a munkaszag.”",
+     "note":"A 2024-es 咬文嚼字 listán szerepel; innen származik a „去班味” (ledobni a munkaszagot) kifejezés is."},
+    {"id":"s25","zh":"硬控","py":"yìng kòng","hu":"„keményen lefoglal/beragad” – valami magával ragad",
+     "register":"internet","region":"országos","year":2024,
+     "example_zh":"这首歌硬控我三十秒。","example_py":"Zhè shǒu gē yìng kòng wǒ sānshí miǎo.","example_hu":"„Ez a szám fél percig fogva tartott.”",
+     "note":"A 2024-es 咬文嚼字 listán szerepel; eredete játékos (a „kontroll alatt tart” játékterminológia)."},
+    {"id":"s26","zh":"谷子","py":"gǔ zi","hu":"anime/játék „goods” – gyűjtői áru (matrica, kulcstartó, füzet)",
+     "register":"internet","region":"országos","year":2025,
+     "example_zh":"周末去买谷子。","example_py":"Zhōumò qù mǎi gǔ zi.","example_hu":"„Hétvégén megyek goods-ért vásárolni.”",
+     "note":"A 2025-ös 咬文嚼字 évi listáján (苏超, 谷子, 赛博对账…); az angol „goods” átvétele, a 谷子经济 = a merch-gazdaság."},
+    {"id":"s27","zh":"词元","py":"cí yuán","hu":"„token” – adat/információ legkisebb feldolgozó egysége (AI)",
+     "register":"semleges","region":"országos","year":2026,
+     "example_zh":"大模型按词元收费。","example_py":"Dà móxíng àn cí yuán shōufèi.","example_hu":"„A nagy modell tokenenként számol.”",
+     "note":"A 2026-os 咬文嚼字 lista (2026-12-01) szereplője; meghatározása: „译自 Token, 指数据、信息或物理对象的最小处理单元”. Ez a legfrissebb belőlük."},
+
+    {"id":"s28","zh":"贼","py":"zéi","hu":"nagyon, iszonyatosan (fokozó) – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"这瓜贼甜！","example_py":"Zhè guā zéi tián!","example_hu":"„Ez a görögdinnye iszonyatosan édes!”",
+     "note":"Dongbei dialektusban a 贼 (eredetileg „tolvaj”) mint mértékfokozó = „nagyon”. Országosan is érthető, de beszélni inkább északon szokás."},
+    {"id":"s29","zh":"整","py":"zhěng","hu":"csinálni, elintézni, összehozni – a dongbei univerzális igéje",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"整点吃的吧。","example_py":"Zhěng diǎn chī de ba.","example_hu":"„Csináljunk valami enni valót.”",
+     "note":"A kínai dialektusok egyik legismertebb „mindentudó” igéje: 整饭 (enni), 整一下 (megcsinálni), 怎么整 (mit csináljunk)."},
+    {"id":"s30","zh":"唠嗑","py":"lào kē","hu":"csevegni, elbeszélgetni – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"咱俩唠唠。","example_py":"Zán liǎng lào lao.","example_hu":"„Beszélgessünk egy kicsit.”",
+     "note":"Forrás: 汉语国学 (拼音 lào kē / lào kè) – a kiejtés források közt LAO KÉ alakban is szerepel; Pleco/általános szótárak: làokē."},
+    {"id":"s31","zh":"咋的","py":"zǎ de","hu":"„mi van? / miért? / na és?” – dongbei kérdő szócska",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"咋的了？","example_py":"Zǎ de le?","example_hu":"„Mi történt? / Mi a baj?”",
+     "note":"A 咋 = „hogyan” (miért), a 的 itt gyenge hang; rokonai: 咋样 (zǎyàng, hogy), 咋整 (zǎ zhěng)."},
+    {"id":"s32","zh":"麻溜儿","py":"má liūr","hu":"sietve, azonnal, nyomban – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"麻溜儿的，快点！","example_py":"Má liūr de, kuài diǎn!","example_hu":"„Gyerünk már, siess!”",
+     "note":"Forrás: 汉语国学 („麻溜的——快点、赶紧的”); az -r végződés tipikus északi (erhua)."},
+    {"id":"s33","zh":"嘎哈","py":"gà há","hu":"„mit csinálsz? / mit akarsz?” – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"你嘎哈呢？","example_py":"Nǐ gà há ne?","example_hu":"„Mit csinálsz?”",
+     "note":"Írásmód: 嘎哈 / 嘎哈呢, gyakran 噶哈; a forrás (汉语国学) szerint拼音 gà há, a beszédben gyakran gá hà-nak hangzik. = 干啥 (gàn shá)."},
+    {"id":"s34","zh":"埋汰","py":"mái tai","hu":"piszkos; gúnyolódni, csúfolni – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"你别埋汰我了。","example_py":"Nǐ bié mái tai wǒ le.","example_hu":"„Ne csúfolj már.”",
+     "note":"Forrás: 汉语国学 („埋汰——脏、骂人、讽刺人”); két jelentése van: piszkos, illetve gúnyolódni valakin."},
+    {"id":"s35","zh":"得瑟","py":"dè se","hu":"hencegni, kérkedni, „kényezkedni” – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"别得瑟！","example_py":"Bié dè se!","example_hu":"„Ne hencegj!”",
+     "note":"Forrás: 汉语国学 („得瑟——得瑟、卖弄、炫耀”); változatai: 得瑟, 得嗖. A se gyenge hang."},
+    {"id":"s36","zh":"扒拉","py":"bā la","hu":"tollogatni, félretolni, piszkálni – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"把菜扒拉到一边。","example_py":"Bǎ cài bā la dào yìbiān.","example_hu":"„Told félre az ételt.”",
+     "note":"Forrás: 汉语国学 („扒拉——拨动、移动”); a la gyenge hang, nem lā."},
+    {"id":"s37","zh":"贼拉","py":"zéi lā","hu":"a 贼-nál is erősebb fokozó: iszonyatosan, nagyon-nagyon – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"贼拉好吃！","example_py":"Zéi lā hǎochī!","example_hu":"„Iszonyatosan finom!”",
+     "note":"A 贼 (nagyon) + 拉 fokozó; tipikus dongbei erősítés, országosan is érthető."},
+    {"id":"s38","zh":"咋整","py":"zǎ zhěng","hu":"„mit csináljunk?” – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"这可咋整？","example_py":"Zhè kě zǎ zhěng?","example_hu":"„Na, mit csináljunk ezzel?”",
+     "note":"A 咋 (hogyan) + 整 (csinálni) kombináció; a dongbei legismertebb kérdése. [KÉTESES: forrást nem találtam rá kifejezetten, a 咋 és 整 külön-külön megerősített]"},
+    {"id":"s39","zh":"嗯呢","py":"èn ne","hu":"„igen, úgy van” – dongbei igenlés",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"——走吧？——嗯呢。","example_py":"——Zǒu ba?——Èn ne.","example_hu":"„—Gyerünk? —Igen.”",
+     "note":"[KÉTESES] A dongbei igenlő szócska; kiejtése EN NE (4. hang + gyenge). Forrást erre konkrétan nem találtam ebben a körben."},
+    {"id":"s40","zh":"铁子","py":"tiě zi","hu":"haver, testvér, „öreg barát” – dongbei",
+     "register":"semleges","region":"dongbei","year":0,
+     "example_zh":"铁子，帮个忙。","example_py":"Tiě zi, bāng ge máng.","example_hu":"„Haver, segíts már.”",
+     "note":"Zhihu: a 老铁 rokona, „对‘哥们’的别称, 类似的变形称呼还有‘铁子’, ‘铁哥们’”; a 老铁 (s12) dongbei eredetű."}
+  ]
+}
+</script>
+
+<script>/* hang.js — Kínai tanulás: TTS (beszéd) réteg
+ * ---------------------------------------------------------------
+ * Egyetlen felelőssége: a Web Speech API (window.speechSynthesis)
+ * feletti vékony, cserélhető borítás. Az alkalmazás csak ezen az
+ * interfészen keresztül beszél, így később kicserélhető pl. egy
+ * szerveroldali vagy beépített motorra anélkül, hogy az UI-hoz
+ * hozzá kellene nyúlni.
+ *
+ * Nyilvános API (window.Hang):
+ *   Hang.isSupported()        -> bool
+ *   Hang.getVoices()          -> [{name, lang, voiceURI, default, localService}]
+ *   Hang.voicesFor(lang)      -> ugyanaz a lista, leszűrve (pl. 'zh-CN')
+ *   Hang.hasVoice(lang)       -> bool   (nincs hang -> false, SOHA nem dob hibát)
+ *   Hang.status(lang)         -> {ok:bool, msg:string}  magyar figyelmeztetéssel
+ *   Hang.speak(text, lang)    -> bool   (nincs hang -> false + figyelmeztetés)
+ *   Hang.stop()               -> void
+ *   Hang.setRate(r) / getRate()
+ *   Hang.onChange(fn)         -> leiratkozó függvény
+ *   Hang.rescan()             -> hangok újraolvasása
+ *   Hang.lastNotice()         -> utolsó figyelmeztetés szövege
+ *
+ * Nulla külső hálózati kérés. Teljesen offline.
+ */
+(function (global) {
+  'use strict';
+
+  var synth = null;
+  var supported = false;
+  var voices = [];
+  var listeners = [];
+  var rate = 1;
+  var seq = 0;
+  var notice = '';
+  var pollTimer = null;
+  var voicesChangedFired = false;
+
+  /* ---------- belső segédek ---------- */
+
+  function emit() {
+    for (var i = 0; i < listeners.length; i++) {
+      try { listeners[i](api); } catch (e) { /* a rajzoló hibája nem viszi el a réteget */ }
+    }
+  }
+
+  /** 'zh-CN' -> 'zh' */
+  function prefixOf(lang) {
+    var s = String(lang === null || lang === undefined ? '' : lang).toLowerCase();
+    var i = s.indexOf('-');
+    return i === -1 ? s : s.slice(0, i);
+  }
+
+  function scan() {
+    var list = [];
+    if (!synth) { voices = []; return; }
+    try {
+      list = synth.getVoices() || [];
+    } catch (e) {
+      list = [];
+    }
+    // A lista azonosításával kerüljük a felesleges értesítéseket.
+    if (list.length !== voices.length) {
+      voices = list;
+      emit();
+    } else {
+      voices = list;
+    }
+  }
+
+  function voicesFor(lang) {
+    var p = prefixOf(lang);
+    var out = [];
+    if (!p) { return out; }
+    for (var i = 0; i < voices.length; i++) {
+      var l = String(voices[i].lang || '').toLowerCase();
+      if (l === p || l.indexOf(p + '-') === 0 || l.indexOf(p) === 0) {
+        out.push(voices[i]);
+      }
+    }
+    return out;
+  }
+
+  function pickVoice(lang) {
+    var list = voicesFor(lang);
+    if (list.length === 0) { return null; }
+    var want = String(lang).toLowerCase();
+    var exact = null;
+    var def = null;
+    for (var i = 0; i < list.length; i++) {
+      var v = list[i];
+      var l = String(v.lang || '').toLowerCase();
+      if (l === want && !exact) { exact = v; }
+      if ((v.default === true || v.default === 'true') && !def) { def = v; }
+    }
+    return exact || def || list[0];
+  }
+
+  /* A pontos, felhasználónak szánt magyar figyelmeztetések. */
+  var NOTICE = {
+    'zh': 'Ezen a telefonon nincs kínai hang',
+    'hu': 'Ezen a telefonon nincs magyar hang'
+  };
+
+  function noticeFor(lang) {
+    var p = prefixOf(lang);
+    if (NOTICE[p]) { return NOTICE[p]; }
+    return 'Ezen a telefonon nincs ilyen nyelvű hang: ' + String(lang || '');
+  }
+
+  /* ---------- nyilvános műveletek ---------- */
+
+  function isSupported() { return supported; }
+
+  function getVoices() { return voices.slice(0); }
+
+  function hasVoice(lang) {
+    if (!supported) { return false; }
+    return voicesFor(lang).length > 0;
+  }
+
+  function status(lang) {
+    if (!supported) {
+      return { ok: false, msg: 'Ezen a böngészőben nem érhető el beszédfelismerés.' };
+    }
+    if (voicesFor(lang).length > 0) {
+      return { ok: true, msg: '' };
+    }
+    return { ok: false, msg: noticeFor(lang) };
+  }
+
+  function speak(text, lang) {
+    var s = String(text === null || text === undefined ? '' : text);
+    if (!s) { return false; }
+
+    if (!supported) {
+      notice = status(lang).msg;
+      emit();
+      return false;
+    }
+
+    var v = pickVoice(lang);
+    if (!v) {
+      // NINCS illeszkedő hang: nem dobunk hibát, csak jelzünk.
+      notice = status(lang).msg;
+      emit();
+      return false;
+    }
+
+    try {
+      seq++;
+      var mySeq = seq;
+      // Mindig megszakítjuk a folyamatban lévő beszédet az új előtt.
+      try { synth.cancel(); } catch (e1) { /* elnyomott */ }
+
+      var u = new global.SpeechSynthesisUtterance(s);
+      u.lang = lang;
+      u.voice = v;
+      u.rate = rate;
+      u.pitch = 1;
+      u.volume = 1;
+
+      u.onerror = function (ev) {
+        if (mySeq !== seq) { return; }
+        var err = ev && ev.error ? ev.error : 'ismeretlen hiba';
+        if (err === 'interrupted' || err === 'canceled') { return; }
+        notice = 'Hiba a felolvasás során: ' + err;
+        emit();
+      };
+      u.onend = function () {
+        if (mySeq !== seq) { return; }
+      };
+
+      // A Chrome-nál a cancel() utáni azonnali speak()-et gyakran elnyeli.
+      global.setTimeout(function () {
+        if (mySeq !== seq) { return; }
+        try {
+          synth.speak(u);
+        } catch (e2) {
+          notice = 'Hiba a felolvasás során.';
+          emit();
+        }
+      }, 70);
+
+      notice = '';
+      emit();
+      return true;
+    } catch (e3) {
+      notice = 'Hiba a felolvasás során.';
+      emit();
+      return false;
+    }
+  }
+
+  function stop() {
+    if (!supported) { return; }
+    seq++;
+    try { synth.cancel(); } catch (e) { /* elnyomott */ }
+  }
+
+  function setRate(r) {
+    var n = parseFloat(r);
+    if (isNaN(n)) { return; }
+    if (n < 0.5) { n = 0.5; }
+    if (n > 2) { n = 2; }
+    rate = n;
+    emit();
+  }
+
+  function getRate() { return rate; }
+
+  function onChange(fn) {
+    if (typeof fn !== 'function') { return function () {}; }
+    listeners.push(fn);
+    return function () {
+      var i = listeners.indexOf(fn);
+      if (i !== -1) { listeners.splice(i, 1); }
+    };
+  }
+
+  function rescan() {
+    scan();
+    emit();
+  }
+
+  function lastNotice() { return notice; }
+
+  function voicesChangedFiredOnce() { return voicesChangedFired; }
+
+  var api = {
+    isSupported: isSupported,
+    getVoices: getVoices,
+    voicesFor: voicesFor,
+    hasVoice: hasVoice,
+    status: status,
+    speak: speak,
+    stop: stop,
+    setRate: setRate,
+    getRate: getRate,
+    onChange: onChange,
+    rescan: rescan,
+    lastNotice: lastNotice,
+    voicesChangedFired: voicesChangedFiredOnce
+  };
+
+  /* ---------- inicializálás ---------- */
+
+  function init() {
+    supported = !!(global.speechSynthesis &&
+      typeof global.speechSynthesis.getVoices === 'function');
+
+    if (!supported) {
+      emit();
+      return;
+    }
+
+    synth = global.speechSynthesis;
+
+    if (typeof synth.addEventListener === 'function') {
+      synth.addEventListener('voiceschanged', function () {
+        voicesChangedFired = true;
+        scan();
+        emit();
+      });
+    } else {
+      synth.onvoiceschanged = function () {
+        voicesChangedFired = true;
+        scan();
+        emit();
+      };
+    }
+
+    scan();
+
+    // Biztonsági háló: egyes böngészők nem mindig küldik az eseményt,
+    // és a hangok betöltése aszinkron. ~10 másodpercig periodikusan
+    // újraolvassuk, utána leállunk.
+    var tries = 0;
+    pollTimer = global.setInterval(function () {
+      tries++;
+      scan();
+      if (voices.length > 0 || tries >= 20) {
+        if (pollTimer !== null) {
+          global.clearInterval(pollTimer);
+          pollTimer = null;
+        }
+      }
+    }, 500);
+  }
+
+  global.Hang = api;
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})(window);
+</script>
+<script>
+(function () {
+  'use strict';
+
+  /* =========================================================
+     0. Alap segédek
+     ========================================================= */
+
+  var $ = function (id) { return document.getElementById(id); };
+  var app = null;
+
+  function esc(s) {
+    return String(s === null || s === undefined ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function lsGet(key, fallback) {
+    try {
+      var v = window.localStorage.getItem(key);
+      if (v === null || v === undefined) { return fallback; }
+      return JSON.parse(v);
+    } catch (e) { return fallback; }
+  }
+
+  function lsSet(key, value) {
+    try { window.localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* nincs tárolás */ }
+  }
+
+  /* hang.js hiányzik -> helyettesítő, sosem dob hibát */
+  var Hang = window.Hang || {
+    isSupported: function () { return false; },
+    getVoices: function () { return []; },
+    voicesFor: function () { return []; },
+    hasVoice: function () { return false; },
+    status: function () {
+      return { ok: false, msg: 'A hangmodul nem töltődött be (hang.js).' };
+    },
+    speak: function () { return false; },
+    stop: function () {},
+    setRate: function () {},
+    getRate: function () { return 1; },
+    onChange: function () { return function () {}; },
+    rescan: function () {},
+    lastNotice: function () { return ''; },
+    voicesChangedFired: function () { return false; }
+  };
+
+  /* =========================================================
+     1. Tartalom: betöltés + szerződés szerinti normalizálás
+     ========================================================= */
+
+  var REGISTERS = { 'semleges': 1, 'durva': 1, 'internet': 1 };
+  var REGIONS = { 'országos': 1, 'dongbei': 1, 'peking': 1, 'sanghaj': 1 };
+
+  var EMPTY = { version: 1, dialogues: [], slang: [] };
+
+  var CONTENT = EMPTY;
+  var contentSource = 'üres';   // 'fájl' | 'beágyazott' | 'üres'
+  var contentWarning = '';
+
+  function s(v) { return typeof v === 'string' ? v : ''; }
+  function n(v) { return (typeof v === 'number' && isFinite(v)) ? v : null; }
+
+  function normalize(raw) {
+    var out = { version: 1, dialogues: [], slang: [] };
+    if (!raw || typeof raw !== 'object') { return out; }
+
+    out.version = n(raw.version) === null ? 1 : n(raw.version);
+
+    if (Object.prototype.toString.call(raw.dialogues) === '[object Array]') {
+      for (var i = 0; i < raw.dialogues.length; i++) {
+        var d = raw.dialogues[i];
+        if (!d || typeof d !== 'object') { continue; }
+        var id = s(d.id);
+        if (!id) { continue; }
+        var lines = [];
+        if (Object.prototype.toString.call(d.lines) === '[object Array]') {
+          for (var j = 0; j < d.lines.length; j++) {
+            var l = d.lines[j];
+            if (!l || typeof l !== 'object') { continue; }
+            var zh = s(l.zh);
+            if (!zh) { continue; }
+            lines.push({ sp: s(l.sp) || 'A', zh: zh, py: s(l.py), hu: s(l.hu) });
+          }
+        }
+        var glossary = [];
+        if (Object.prototype.toString.call(d.glossary) === '[object Array]') {
+          for (var k = 0; k < d.glossary.length; k++) {
+            var g = d.glossary[k];
+            if (!g || typeof g !== 'object') { continue; }
+            var gzh = s(g.zh);
+            if (!gzh) { continue; }
+            glossary.push({ zh: gzh, py: s(g.py), hu: s(g.hu), note: s(g.note) });
+          }
+        }
+        var hsk = n(d.hsk);
+        if (hsk === null || hsk < 1 || hsk > 4) { hsk = null; }
+        out.dialogues.push({
+          id: id, title: s(d.title) || id, hsk: hsk,
+          scene: s(d.scene), lines: lines, glossary: glossary
+        });
+      }
+    }
+
+    if (Object.prototype.toString.call(raw.slang) === '[object Array]') {
+      for (var m = 0; m < raw.slang.length; m++) {
+        var it = raw.slang[m];
+        if (!it || typeof it !== 'object') { continue; }
+        var sid = s(it.id);
+        var szh = s(it.zh);
+        if (!sid || !szh) { continue; }
+        var reg = s(it.register);
+        if (!REGISTERS[reg]) { reg = 'semleges'; }
+        var region = s(it.region);
+        if (!REGIONS[region]) { region = 'országos'; }
+        var year = n(it.year);
+        out.slang.push({
+          id: sid, zh: szh, py: s(it.py), hu: s(it.hu),
+          register: reg, region: region, year: year,
+          example_zh: s(it.example_zh), example_py: s(it.example_py),
+          example_hu: s(it.example_hu), note: s(it.note)
+        });
+      }
+    }
+    return out;
+  }
+
+  function readInline() {
+    try {
+      var el = document.getElementById('tartalom-inline');
+      if (!el) { return null; }
+      var txt = (el.textContent || '').replace(/^\s+|\s+$/g, '');
+      if (!txt) { return null; }
+      return JSON.parse(txt);
+    } catch (e) { return null; }
+  }
+
+  function applyContent(raw, source, warning) {
+    CONTENT = normalize(raw);
+    contentSource = source;
+    contentWarning = warning || '';
+    render();
+  }
+
+  /* A betöltendő tartalomfájlok sorrendben. Az első olyan használatos,
+     amelyik nem üres. A szerződéses fájl a tartalom.json; a
+     tartalom-forras.json a tartalom szerzőjének forrásfájlja. */
+  var CONTENT_SOURCES = ['tartalom.json', 'tartalom-forras.json'];
+
+  function hasContent(norm) {
+    return !!(norm && (norm.dialogues.length > 0 || norm.slang.length > 0));
+  }
+
+  function loadContent() {
+    CONTENT = EMPTY;
+    contentSource = 'üres';
+    contentWarning = '';
+    render();
+
+    var inline = readInline();
+    var inlineNorm = inline ? normalize(inline) : null;
+    var inlineHas = hasContent(inlineNorm);
+    var FILE_NOTE = 'A tartalomfájl nem olvasható erről a helyről (a file:// korlát miatt). ' +
+      'A tartalom másolata az index.html ágyazott JSON blokkjából tölthető be.';
+
+    if (typeof window.fetch !== 'function') {
+      if (inlineHas) {
+        applyContent(inline, 'beágyazott',
+          'Ezen a böngészőben nincs fetch — a beágyazott tartalom használatos.');
+      } else {
+        contentWarning = 'Ezen a böngészőben nincs fetch, és a beágyazott tartalom is üres.';
+        render();
+      }
+      return;
+    }
+
+    var tried = [];
+
+    function next(i) {
+      if (i >= CONTENT_SOURCES.length) {
+        if (inlineHas) {
+          applyContent(inline, 'beágyazott', FILE_NOTE);
+          return;
+        }
+        contentSource = 'üres';
+        contentWarning = tried.length
+          ? FILE_NOTE + ' (megpróbált: ' + tried.join(', ') + ')'
+          : '';
+        render();
+        return;
+      }
+
+      var name = CONTENT_SOURCES[i];
+      window.fetch(name, { cache: 'no-store' })
+        .then(function (res) {
+          if (!res.ok) { throw new Error('HTTP ' + res.status); }
+          return res.json();
+        })
+        .then(function (json) {
+          var norm = normalize(json);
+          if (hasContent(norm)) {
+            var warn = '';
+            if (n(json && json.version) !== 1) {
+              warn = 'A ' + name + ' verziója nem 1 (kapott: ' +
+                String(json && json.version) + ').';
+            }
+            applyContent(json, 'fájl: ' + name, warn);
+          } else {
+            tried.push(name + ' (üres)');
+            next(i + 1);
+          }
+        })
+        .catch(function () {
+          tried.push(name);
+          next(i + 1);
+        });
+    }
+
+    next(0);
+  }
+
+  /* =========================================================
+     2. Haladás (localStorage)
+     ========================================================= */
+
+  var progress = (function () {
+    var p = lsGet('kinai.progress', null);
+    if (!p || typeof p !== 'object') { p = {}; }
+    var d = (p.dialogues && typeof p.dialogues === 'object') ? p.dialogues : {};
+    var sl = (p.slang && typeof p.slang === 'object') ? p.slang : {};
+    return { dialogues: d, slang: sl };
+  })();
+
+  function saveProgress() { lsSet('kinai.progress', progress); }
+
+  function getDialogue(id) {
+    for (var i = 0; i < CONTENT.dialogues.length; i++) {
+      if (CONTENT.dialogues[i].id === id) { return CONTENT.dialogues[i]; }
+    }
+    return null;
+  }
+
+  function getSlang(id) {
+    for (var i = 0; i < CONTENT.slang.length; i++) {
+      if (CONTENT.slang[i].id === id) { return CONTENT.slang[i]; }
+    }
+    return null;
+  }
+
+  function countDoneDialogues() {
+    var c = 0;
+    for (var i = 0; i < CONTENT.dialogues.length; i++) {
+      var rec = progress.dialogues[CONTENT.dialogues[i].id];
+      if (rec && rec.done === true) { c++; }
+    }
+    return c;
+  }
+
+  function countKnownSlang() {
+    var c = 0;
+    for (var i = 0; i < CONTENT.slang.length; i++) {
+      if (progress.slang[CONTENT.slang[i].id] === 'known') { c++; }
+    }
+    return c;
+  }
+
+  function markDialogueLine(id, line) {
+    var rec = progress.dialogues[id] || {};
+    rec.line = line;
+    progress.dialogues[id] = rec;
+    saveProgress();
+  }
+
+  function markDialogueDone(id) {
+    var rec = progress.dialogues[id] || {};
+    rec.done = true;
+    rec.line = 0;
+    progress.dialogues[id] = rec;
+    saveProgress();
+  }
+
+  function resumeLine(d) {
+    var rec = progress.dialogues[d.id];
+    if (!rec || rec.done === true) { return 0; }
+    var l = typeof rec.line === 'number' ? Math.floor(rec.line) : 0;
+    if (l < 0) { l = 0; }
+    if (l > d.lines.length) { l = d.lines.length; }
+    return l;
+  }
+
+  /* =========================================================
+     3. Állapot + útvonalak
+     ========================================================= */
+
+  var state = {
+    view: 'home',
+    dialogueId: null,
+    lineIndex: 0,
+    deck: null,
+    deckRound: 'all',
+    deckPos: 0,
+    flipped: false
+  };
+
+  function route() {
+    var h = String(window.location.hash || '').replace(/^#/, '');
+
+    if (h === '' || h === '/') {
+      state.view = 'home';
+    } else if (h === '/parbeszedek') {
+      state.view = 'dialogues';
+    } else if (h.indexOf('/parbeszedek/') === 0) {
+      state.view = 'dialogue';
+      state.dialogueId = decodeURIComponent(h.slice('/parbeszedek/'.length));
+      var d = getDialogue(state.dialogueId);
+      state.lineIndex = d ? resumeLine(d) : 0;
+      state.flipped = false;
+    } else if (h === '/szleng') {
+      state.view = 'slang';
+      if (!state.deck) { buildDeck(); }
+    } else if (h === '/hangok') {
+      state.view = 'voices';
+    } else {
+      state.view = 'home';
+    }
+
+    if (state.view !== 'slang') {
+      state.deck = null;
+      state.deckRound = 'all';
+      state.flipped = false;
+    }
+
+    render();
+    window.scrollTo(0, 0);
+  }
+
+  function go(hash) {
+    if (window.location.hash === hash) { route(); }
+    else { window.location.hash = hash; }
+  }
+
+  /* =========================================================
+     4. TTS-figyelmeztetések megjelenítése
+     ========================================================= */
+
+  function refreshVoiceUI() {
+    var btns = document.querySelectorAll('[data-speak-lang]');
+    var missing = {};
+    var i;
+    for (i = 0; i < btns.length; i++) {
+      var b = btns[i];
+      var lang = b.getAttribute('data-speak-lang');
+      var st = Hang.status(lang);
+      var txt = b.getAttribute('data-text');
+      // üres szöveg -> nincs mit felolvasni -> szintén kikapcsoljuk
+      var emptyText = (b.hasAttribute('data-speak') && !(txt && txt.replace(/\s/g, '')));
+      b.disabled = !st.ok || emptyText;
+      if (!st.ok && !missing[st.msg]) { missing[st.msg] = true; }
+    }
+    var msgs = [];
+    for (var key in missing) {
+      if (Object.prototype.hasOwnProperty.call(missing, key)) { msgs.push(key); }
+    }
+    var notes = document.querySelectorAll('[data-voice-notice]');
+    for (i = 0; i < notes.length; i++) {
+      if (msgs.length) {
+        notes[i].textContent = msgs.join(' · ');
+        notes[i].hidden = false;
+      } else {
+        notes[i].textContent = '';
+        notes[i].hidden = true;
+      }
+    }
+    var live = $('live');
+    if (live && Hang.lastNotice()) { live.textContent = Hang.lastNotice(); }
+  }
+
+  function speakBtn(lang, text, label) {
+    return '<button class="btn primary" type="button" data-speak ' +
+      'data-speak-lang="' + esc(lang) + '" data-text="' + esc(text) + '">' +
+      esc(label) + '</button>';
+  }
+
+  function speakRow(zhText, huText) {
+    return '<div class="btnrow">' +
+      speakBtn('zh-CN', zhText, '🔊 Kínai') +
+      speakBtn('hu-HU', huText, '🔊 Magyar') +
+      '</div>' +
+      '<p class="notice" data-voice-notice hidden></p>';
+  }
+
+  /* =========================================================
+     5. Nézetek
+     ========================================================= */
+
+  function emptyBlock(title, text) {
+    return '<div class="empty">' +
+      '<div class="empty-ico">📭</div>' +
+      '<p class="empty-title">' + esc(title) + '</p>' +
+      '<p class="empty-text">' + esc(text) + '</p>' +
+      '<button class="btn primary" type="button" data-action="reload">Tartalom újratöltése</button>' +
+      '</div>';
+  }
+
+  function emptyContent() {
+    return emptyBlock('A tartalom még nem töltődött be',
+      'A tartalom.json (és a tartalom-forras.json) jelenleg üres vagy nem sikerült '
+      + 'beolvasni. Amint a tartalom megérkezik, itt jelenik meg. Forrás: '
+      + contentSource + '.');
+  }
+
+  function viewHome() {
+    var dTotal = CONTENT.dialogues.length;
+    var dDone = countDoneDialogues();
+    var sTotal = CONTENT.slang.length;
+    var sKnown = countKnownSlang();
+    var html = '';
+
+    html += '<p class="lead">Kínai párbeszédek és szlengkártyák — teljesen offline, ' +
+      'külső hálózati kérés nélkül.</p>';
+
+    if (dTotal === 0 && sTotal === 0) {
+      html += emptyContent();
+    }
+
+    var dPct = dTotal ? Math.round(dDone / dTotal * 100) : 0;
+    html += '<a class="entry" href="#/parbeszedek">' +
+      '<span class="entry-ico">💬</span>' +
+      '<span class="entry-body">' +
+        '<span class="entry-title">Párbeszédek</span>' +
+        '<span class="entry-sub">' + dDone + ' / ' + dTotal + ' kész</span>' +
+        '<span class="bar"><i style="width:' + dPct + '%"></i></span>' +
+      '</span>' +
+      '<span class="entry-arrow">›</span>' +
+      '</a>';
+
+    var sPct = sTotal ? Math.round(sKnown / sTotal * 100) : 0;
+    html += '<a class="entry" href="#/szleng">' +
+      '<span class="entry-ico">🎴</span>' +
+      '<span class="entry-body">' +
+        '<span class="entry-title">Szleng</span>' +
+        '<span class="entry-sub">' + sKnown + ' / ' + sTotal + ' megtanult</span>' +
+        '<span class="bar"><i style="width:' + sPct + '%"></i></span>' +
+      '</span>' +
+      '<span class="entry-arrow">›</span>' +
+      '</a>';
+
+    html += '<div class="card">' +
+      '<div class="kv"><span>Téma</span><b>' + esc(themeLabel()) + '</b></div>' +
+      '<div class="kv"><span>Tartalom forrása</span><b>' + esc(contentSource) + '</b></div>' +
+      '<div class="kv"><span>Kínai hang</span><b>' +
+        esc(Hang.status('zh-CN').ok ? 'van' : 'nincs') + '</b></div>' +
+      '<div class="kv"><span>Magyar hang</span><b>' +
+        esc(Hang.status('hu-HU').ok ? 'van' : 'nincs') + '</b></div>' +
+      '<div class="btnrow">' +
+        '<button class="btn small" type="button" data-action="theme">' +
+          esc('Téma: ' + themeLabel()) + '</button>' +
+        '<a class="btn small" href="#/hangok">Hangbeállítások</a>' +
+      '</div>' +
+      '</div>';
+
+    return html;
+  }
+
+  function viewDialogueList() {
+    var html = '';
+    if (CONTENT.dialogues.length === 0) {
+      return emptyContent();
+    }
+    html += '<p class="lead">' + CONTENT.dialogues.length + ' párbeszéd · ' +
+      countDoneDialogues() + ' kész</p>';
+    for (var i = 0; i < CONTENT.dialogues.length; i++) {
+      var d = CONTENT.dialogues[i];
+      var rec = progress.dialogues[d.id];
+      var done = !!(rec && rec.done === true);
+      var line = (rec && typeof rec.line === 'number') ? rec.line : 0;
+      var pct = d.lines.length ? Math.min(100, Math.round(line / d.lines.length * 100)) : 0;
+      if (done) { pct = 100; }
+      html += '<a class="entry" href="#/parbeszedek/' + encodeURIComponent(d.id) + '">' +
+        '<span class="entry-ico">' + (done ? '✅' : '💬') + '</span>' +
+        '<span class="entry-body">' +
+          '<span class="entry-title">' + esc(d.title) + '</span>' +
+          '<span class="entry-sub">' +
+            (d.scene ? esc(d.scene) + ' · ' : '') +
+            d.lines.length + ' mondat' +
+            (d.hsk ? ' · HSK ' + d.hsk : '') +
+            (done ? ' · kész' : (line > 0 ? ' · ' + line + '. mondatnál tart' : '')) +
+          '</span>' +
+          '<span class="bar"><i style="width:' + pct + '%"></i></span>' +
+        '</span>' +
+        '<span class="entry-arrow">›</span>' +
+        '</a>';
+    }
+    return html;
+  }
+
+  function viewDialogue() {
+    var d = getDialogue(state.dialogueId);
+    if (!d) {
+      return '<div class="card"><p>Nincs ilyen párbeszéd.</p>' +
+        '<div class="btnrow"><a class="btn primary" href="#/parbeszedek">Vissza a listához</a></div></div>';
+    }
+
+    var head = '<div class="metaline">' +
+      '<span class="tag">' + esc(d.title) + '</span>' +
+      (d.scene ? '<span class="tag">' + esc(d.scene) + '</span>' : '') +
+      (d.hsk ? '<span class="tag hsk">HSK ' + d.hsk + '</span>' : '') +
+      '</div>';
+
+    if (d.lines.length === 0) {
+      return head + '<div class="card">' +
+        '<p class="lead">Ez a párbeszéd üres — nincs benne mondat.</p>' +
+        '<div class="btnrow"><a class="btn" href="#/parbeszedek">Vissza a listához</a></div>' +
+        '</div>';
+    }
+
+    if (state.lineIndex >= d.lines.length) {
+      return head + viewGlossary(d);
+    }
+
+    var i = state.lineIndex;
+    var l = d.lines[i];
+
+    var html = head;
+    html += '<div class="card">';
+    html += '<p class="step">' + (i + 1) + ' / ' + d.lines.length + '</p>';
+    html += '<div class="linebox">';
+    html += '<span class="spk">' + esc(l.sp) + '</span>';
+    html += '<p class="han" lang="zh-Hans">' + esc(l.zh) + '</p>';
+    html += '<p class="py">' + esc(l.py) + '</p>';
+    html += '<p class="hu">' + esc(l.hu) + '</p>';
+    html += '</div>';
+    html += speakRow(l.zh, l.hu);
+    html += '</div>';
+
+    html += '<div class="btnrow tight">' +
+      '<button class="btn small" type="button" data-action="restart-line">Az elejéről</button>' +
+      '</div>';
+
+    html += '<div class="navbar">' +
+      '<button class="btn" type="button" data-action="prev"' +
+        (i === 0 ? ' disabled' : '') + '>← Előző</button>' +
+      '<button class="btn primary" type="button" data-action="next">' +
+        (i === d.lines.length - 1 ? 'Szójegyzék →' : 'Következő →') +
+      '</button>' +
+      '</div>';
+
+    return html;
+  }
+
+  function viewGlossary(d) {
+    markDialogueDone(d.id);
+
+    var html = '<div class="card">';
+    html += '<p class="step">' + d.lines.length + ' / ' + d.lines.length +
+      ' · a párbeszéd kész 🎉</p>';
+
+    if (d.glossary.length === 0) {
+      html += '<p class="lead">Ehhez a párbeszédhez nincs szójegyzék.</p>';
+    } else {
+      html += '<p class="h2">Szójegyzék</p><ul class="glist">';
+      for (var i = 0; i < d.glossary.length; i++) {
+        var g = d.glossary[i];
+        html += '<li class="gitem">' +
+          '<span class="gmain">' +
+            '<span class="ghan" lang="zh-Hans">' + esc(g.zh) + '</span>' +
+            (g.py ? '<span class="gpy">' + esc(g.py) + '</span>' : '') +
+            (g.hu ? '<span class="ghu">' + esc(g.hu) + '</span>' : '') +
+            (g.note ? '<span class="gnote">' + esc(g.note) + '</span>' : '') +
+          '</span>' +
+          '<button class="btn small" type="button" data-speak ' +
+            'data-speak-lang="zh-CN" data-text="' + esc(g.zh) + '" ' +
+            'aria-label="Felolvasás kínaiul">🔊</button>' +
+          '</li>';
+      }
+      html += '</ul>';
+      html += '<p class="notice" data-voice-notice hidden></p>';
+    }
+
+    html += '<div class="btnrow">' +
+      '<button class="btn" type="button" data-action="restart-dialogue">Újrakezdés</button>' +
+      '<a class="btn primary" href="#/parbeszedek">Listához</a>' +
+      '</div>';
+    html += '</div>';
+    return html;
+  }
+
+  /* ---------- szleng pakli ---------- */
+
+  function buildDeck() {
+    var ids = [];
+    var i;
+    if (state.deckRound === 'unknown') {
+      for (i = 0; i < CONTENT.slang.length; i++) {
+        if (progress.slang[CONTENT.slang[i].id] !== 'known') {
+          ids.push(CONTENT.slang[i].id);
+        }
+      }
+    } else {
+      for (i = 0; i < CONTENT.slang.length; i++) {
+        ids.push(CONTENT.slang[i].id);
+      }
+    }
+    state.deck = ids;
+    state.deckPos = 0;
+    state.flipped = false;
+  }
+
+  function viewSlang() {
+    if (CONTENT.slang.length === 0) {
+      return emptyContent();
+    }
+    if (!state.deck) { buildDeck(); }
+
+    var head = '<p class="lead">' + countKnownSlang() + ' / ' + CONTENT.slang.length +
+      ' megtanult' + (state.deckRound === 'unknown' ? ' · ismétlés' : '') + '</p>';
+
+    if (state.deckPos >= state.deck.length) {
+      var known = countKnownSlang();
+      var left = CONTENT.slang.length - known;
+      var html = head + '<div class="card summary">' +
+        '<div class="big">' + known + ' / ' + CONTENT.slang.length + '</div>' +
+        '<p class="lead">' + (left === 0
+          ? 'Minden kártyát megtanultál. 🎉'
+          : left + ' kártya még nem megy.') + '</p>' +
+        '<div class="btnrow">' +
+          (left > 0 ? '<button class="btn primary" type="button" data-action="deck-unknown">' +
+            'Ismétlés (' + left + ' nem tudott)</button>' : '') +
+          '<button class="btn" type="button" data-action="deck-all">Újrakezdés (mind)</button>' +
+          '<a class="btn" href="#/">Főoldal</a>' +
+        '</div></div>';
+      return html;
+    }
+
+    var id = state.deck[state.deckPos];
+    var it = getSlang(id);
+    if (!it) {
+      state.deckPos++;
+      return viewSlang();
+    }
+
+    var front = '<div class="face' + (state.flipped ? '' : ' on') + '">' +
+      '<p class="slang-han" lang="zh-Hans">' + esc(it.zh) + '</p>' +
+      (it.py ? '<p class="slang-py">' + esc(it.py) + '</p>' : '') +
+      '<div class="tags" style="justify-content:center;">' +
+        '<span class="tag">' + esc(it.register) + '</span>' +
+        '<span class="tag">' + esc(it.region) + '</span>' +
+        (it.year !== null && it.year > 0 ? '<span class="tag">' + it.year + '</span>' : '') +
+      '</div>' +
+      '<p class="hint">Koppints a kártyára a jelentéshez</p>' +
+      '</div>';
+
+    var back = '<div class="face' + (state.flipped ? ' on' : '') + '">' +
+      '<p class="slang-hu">' + esc(it.hu) + '</p>' +
+      '<div class="tags" style="justify-content:center;">' +
+        '<span class="tag">' + esc(it.register) + '</span>' +
+        '<span class="tag">' + esc(it.region) + '</span>' +
+        (it.year !== null && it.year > 0 ? '<span class="tag">' + it.year + '</span>' : '') +
+      '</div>' +
+      (it.example_zh ? '<div class="ex">' +
+        '<div class="exzh" lang="zh-Hans">' + esc(it.example_zh) + '</div>' +
+        (it.example_py ? '<div class="expy">' + esc(it.example_py) + '</div>' : '') +
+        (it.example_hu ? '<div class="exhu">' + esc(it.example_hu) + '</div>' : '') +
+        '</div>' : '') +
+      (it.note ? '<p class="hint">' + esc(it.note) + '</p>' : '') +
+      '</div>';
+
+    var html = head;
+    html += '<p class="step">Kártya ' + (state.deckPos + 1) + ' / ' + state.deck.length + '</p>';
+    html += '<div class="card flipcard" role="button" tabindex="0" data-action="flip" ' +
+      'aria-label="Kártya fordítása">' + front + back + '</div>';
+
+    html += speakRow(it.zh, it.hu);
+
+    html += '<div class="btnrow">' +
+      '<button class="btn" type="button" data-action="slang-no">Nem tudom</button>' +
+      '<button class="btn good" type="button" data-action="slang-yes">Megtanultam</button>' +
+      '</div>';
+    html += '<div class="btnrow tight">' +
+      '<button class="btn small" type="button" data-action="flip">Fordítás</button>' +
+      '<a class="btn small" href="#/">Főoldal</a>' +
+      '</div>';
+
+    return html;
+  }
+
+  /* ---------- hangbeállítások ---------- */
+
+  function viewVoices() {
+    var voices = Hang.getVoices();
+    var zh = Hang.voicesFor('zh-CN');
+    var hu = Hang.voicesFor('hu-HU');
+    var stZh = Hang.status('zh-CN');
+    var stHu = Hang.status('hu-HU');
+    var html = '';
+
+    html += '<p class="h2">Hangok</p>';
+    html += '<div class="card">';
+    html += '<div class="pills">' +
+      '<span class="pill ' + (stZh.ok ? 'ok' : 'bad') + '">' +
+        (stZh.ok ? '✔ Kínai hang: van (' + zh.length + ')' : '✘ Kínai hang: nincs') +
+      '</span>' +
+      '<span class="pill ' + (stHu.ok ? 'ok' : 'bad') + '">' +
+        (stHu.ok ? '✔ Magyar hang: van (' + hu.length + ')' : '✘ Magyar hang: nincs') +
+      '</span>' +
+      '<span class="pill">Összesen: ' + voices.length + '</span>' +
+      '</div>';
+
+    if (!stZh.ok) {
+      html += '<p class="notice">' + esc(stZh.msg) + ' — a „Kínai” gombok kikapcsolva.</p>';
+    }
+    if (!stHu.ok) {
+      html += '<p class="notice">' + esc(stHu.msg) + ' — a „Magyar” gombok kikapcsolva.</p>';
+    }
+
+    html += '<div class="btnrow">' +
+      '<button class="btn small" type="button" data-action="test-zh" data-speak-lang="zh-CN">🔊 Kínai teszt</button>' +
+      '<button class="btn small" type="button" data-action="test-hu" data-speak-lang="hu-HU">🔊 Magyar teszt</button>' +
+      '<button class="btn small" type="button" data-action="rescan">Hangok újraszkennelése</button>' +
+      '</div>';
+    html += '<p class="notice" data-voice-notice hidden></p>';
+    html += '</div>';
+
+    html += '<p class="h2">Sebesség</p>';
+    html += '<div class="card"><p class="lead">Aktuális: <span class="rateval">' +
+      Hang.getRate().toFixed(1) + '×</span></p><div class="btnrow tight">';
+    var rates = [0.5, 0.6, 0.7, 0.8, 1.0];
+    for (var r = 0; r < rates.length; r++) {
+      var val = rates[r];
+      html += '<button class="btn small' + (Math.abs(Hang.getRate() - val) < 0.001 ? ' primary' : '') +
+        '" type="button" data-action="rate" data-rate="' + val + '">' + val.toFixed(1) + '</button>';
+    }
+    html += '</div></div>';
+
+    html += '<p class="h2">Elérhető hangok (' + voices.length + ')</p>';
+    html += '<div class="card">';
+    html += '<div class="vlist">';
+    if (voices.length === 0) {
+      html += '<div class="vrow"><span class="vname">Még nincs betöltve egy hang sem. ' +
+        'Nyomd meg a „Hangok újraszkennelése” gombot.</span></div>';
+    } else {
+      for (var i = 0; i < voices.length; i++) {
+        var v = voices[i];
+        var lang = String(v.lang || '');
+        var low = lang.toLowerCase();
+        var badges = '';
+        if (low.indexOf('zh') === 0) { badges += '<span class="vbadge zh">zh</span> '; }
+        if (low.indexOf('hu') === 0) { badges += '<span class="vbadge hu">hu</span> '; }
+        if (v.default === true || v.default === 'true') {
+          badges += '<span class="vbadge def">alapértelmezett</span>';
+        }
+        html += '<div class="vrow">' +
+          '<span class="vname">' + esc(v.name) + '</span>' +
+          '<code>' + esc(lang) + '</code>' +
+          (badges ? '<span>' + badges + '</span>' : '') +
+          '</div>';
+      }
+    }
+    html += '</div>';
+    html += '<div class="btnrow">' +
+      '<button class="btn small" type="button" data-action="copy-voices">Hanglista másolása</button>' +
+      '</div>';
+    html += '<p class="status" id="copyStatus"></p>';
+    html += '</div>';
+
+    html += '<p class="lead">A hanglista a készüléken található beszédmotorokat mutatja. ' +
+      'Ha nincs kínai hang, Androidon: Beállítások → Rendszer → Beszéd → Nyelvi adatok.</p>';
+
+    return html;
+  }
+
+  /* =========================================================
+     6. Rajzolás
+     ========================================================= */
+
+  var TITLES = {
+    home: 'Kínai tanulás',
+    dialogues: 'Párbeszédek',
+    dialogue: 'Párbeszéd',
+    slang: 'Szleng',
+    voices: 'Hangbeállítások'
+  };
+
+  function render() {
+    if (!app) { return; }
+
+    var html = '';
+    if (state.view === 'home') { html = viewHome(); }
+    else if (state.view === 'dialogues') { html = viewDialogueList(); }
+    else if (state.view === 'dialogue') { html = viewDialogue(); }
+    else if (state.view === 'slang') { html = viewSlang(); }
+    else if (state.view === 'voices') { html = viewVoices(); }
+    else { html = viewHome(); }
+
+    app.innerHTML = html;
+
+    var title = TITLES[state.view] || TITLES.home;
+    if (state.view === 'dialogue') {
+      var d = getDialogue(state.dialogueId);
+      if (d) { title = d.title; }
+    }
+    $('pageTitle').textContent = title;
+    $('backBtn').hidden = (state.view === 'home');
+
+    var gn = $('globalNotice');
+    if (contentWarning) {
+      gn.textContent = contentWarning;
+      gn.hidden = false;
+      gn.className = 'gnotice';
+    } else {
+      gn.hidden = true;
+      gn.textContent = '';
+    }
+
+    refreshVoiceUI();
+  }
+
+  /* =========================================================
+     7. Események
+     ========================================================= */
+
+  function handleAction(action, el) {
+    var d;
+
+    if (action === 'reload') { loadContent(); return; }
+
+    if (action === 'theme') { cycleTheme(); render(); return; }
+
+    if (action === 'prev') {
+      if (state.lineIndex > 0) { state.lineIndex--; }
+      d = getDialogue(state.dialogueId);
+      if (d) { markDialogueLine(d.id, state.lineIndex); }
+      render(); return;
+    }
+
+    if (action === 'next') {
+      d = getDialogue(state.dialogueId);
+      if (!d) { render(); return; }
+      if (state.lineIndex < d.lines.length) { state.lineIndex++; }
+      markDialogueLine(d.id, Math.min(state.lineIndex, d.lines.length));
+      render(); return;
+    }
+
+    if (action === 'restart-line') {
+      state.lineIndex = 0;
+      d = getDialogue(state.dialogueId);
+      if (d) { markDialogueLine(d.id, 0); }
+      render(); return;
+    }
+
+    if (action === 'restart-dialogue') {
+      state.lineIndex = 0;
+      d = getDialogue(state.dialogueId);
+      if (d) {
+        var rec = progress.dialogues[d.id] || {};
+        rec.done = false;
+        rec.line = 0;
+        progress.dialogues[d.id] = rec;
+        saveProgress();
+      }
+      render(); return;
+    }
+
+    if (action === 'flip') {
+      state.flipped = !state.flipped;
+      render(); return;
+    }
+
+    if (action === 'slang-yes' || action === 'slang-no') {
+      var id = state.deck ? state.deck[state.deckPos] : null;
+      if (id) {
+        progress.slang[id] = (action === 'slang-yes') ? 'known' : 'unknown';
+        saveProgress();
+      }
+      state.deckPos++;
+      state.flipped = false;
+      render(); return;
+    }
+
+    if (action === 'deck-all') {
+      state.deckRound = 'all';
+      buildDeck();
+      render(); return;
+    }
+
+    if (action === 'deck-unknown') {
+      state.deckRound = 'unknown';
+      buildDeck();
+      render(); return;
+    }
+
+    if (action === 'test-zh') {
+      Hang.speak('你好，这是中文语音测试。', 'zh-CN');
+      refreshVoiceUI(); return;
+    }
+    if (action === 'test-hu') {
+      Hang.speak('Szia, ez egy magyar hangteszt.', 'hu-HU');
+      refreshVoiceUI(); return;
+    }
+    if (action === 'rescan') {
+      Hang.rescan();
+      render(); return;
+    }
+    if (action === 'rate') {
+      Hang.setRate(el.getAttribute('data-rate'));
+      render(); return;
+    }
+    if (action === 'copy-voices') { copyVoices(); return; }
+  }
+
+  function copyVoices() {
+    var st = $('copyStatus');
+    var voices = Hang.getVoices();
+    var lines = [];
+    for (var i = 0; i < voices.length; i++) {
+      lines.push(voices[i].name + ' | ' + (voices[i].lang || '?') +
+        ((voices[i].default === true) ? ' | alapértelmezett' : ''));
+    }
+    var text = 'Összes hang: ' + voices.length + '\n' +
+      'Kínai (zh): ' + Hang.voicesFor('zh-CN').length + '\n' +
+      'Magyar (hu): ' + Hang.voicesFor('hu-HU').length + '\n' +
+      'voiceschanged lefutott: ' + (Hang.voicesChangedFired() ? 'igen' : 'nem') + '\n\n' +
+      lines.join('\n');
+
+    function done(ok, msg) {
+      if (!st) { return; }
+      st.className = 'status ' + (ok ? 'ok' : 'bad');
+      st.textContent = msg;
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        done(true, 'A hanglista a vágólapon.');
+      }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+
+  function fallbackCopy(text, done) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', 'readonly');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    if (ok) { done(true, 'A hanglista a vágólapon.'); }
+    else { done(false, 'A másolás nem sikerült — jelöld ki a listát kézzel.'); }
+  }
+
+  function onAppClick(ev) {
+    var target = ev.target;
+    if (!target || !target.closest) { return; }
+
+    var speakEl = target.closest('[data-speak]');
+    if (speakEl) {
+      if (speakEl.disabled) { return; }
+      Hang.speak(speakEl.getAttribute('data-text'), speakEl.getAttribute('data-speak-lang'));
+      refreshVoiceUI();
+      return;
+    }
+
+    var actEl = target.closest('[data-action]');
+    if (actEl) {
+      if (actEl.disabled) { return; }
+      handleAction(actEl.getAttribute('data-action'), actEl);
+    }
+  }
+
+  function onAppKey(ev) {
+    if (ev.key !== 'Enter' && ev.key !== ' ') { return; }
+    var target = ev.target;
+    if (!target || !target.closest) { return; }
+    var actEl = target.closest('[data-action]');
+    if (!actEl || actEl.tagName === 'BUTTON' || actEl.tagName === 'A') { return; }
+    ev.preventDefault();
+    handleAction(actEl.getAttribute('data-action'), actEl);
+  }
+
+  /* =========================================================
+     8. Téma
+     ========================================================= */
+
+  function themePref() {
+    var t = lsGet('kinai.theme', null);
+    return (t === 'dark' || t === 'light') ? t : null;
+  }
+
+  function systemDark() {
+    try {
+      return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    } catch (e) { return false; }
+  }
+
+  function effectiveDark() {
+    var t = themePref();
+    if (t === 'dark') { return true; }
+    if (t === 'light') { return false; }
+    return systemDark();
+  }
+
+  function themeLabel() {
+    var t = themePref();
+    if (t === 'dark') { return 'Sötét'; }
+    if (t === 'light') { return 'Világos'; }
+    return 'Rendszer';
+  }
+
+  function applyTheme() {
+    var t = themePref();
+    var root = document.documentElement;
+    if (t) { root.setAttribute('data-theme', t); }
+    else { root.removeAttribute('data-theme'); }
+
+    var btn = $('themeBtn');
+    if (btn) {
+      btn.textContent = effectiveDark() ? '🌙' : '☀️';
+      btn.setAttribute('aria-label', 'Téma: ' + themeLabel() + ' — váltás');
+      btn.setAttribute('title', 'Téma: ' + themeLabel());
+    }
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) { meta.setAttribute('content', effectiveDark() ? '#0e1116' : '#f4f6fa'); }
+  }
+
+  function cycleTheme() {
+    var t = themePref();
+    var next;
+    if (t === null) { next = effectiveDark() ? 'light' : 'dark'; }
+    else if (t === 'dark') { next = 'light'; }
+    else { next = null; }
+    lsSet('kinai.theme', next);
+    applyTheme();
+  }
+
+  /* =========================================================
+     9. Indítás
+     ========================================================= */
+
+  function init() {
+    app = $('app');
+
+    applyTheme();
+
+    app.addEventListener('click', onAppClick);
+    app.addEventListener('keydown', onAppKey);
+
+    $('themeBtn').addEventListener('click', function () {
+      cycleTheme();
+      render();
+    });
+    $('voiceBtn').addEventListener('click', function () { go('#/hangok'); });
+    $('backBtn').addEventListener('click', function () {
+      if (window.history.length > 1) { window.history.back(); }
+      else { go('#/'); }
+    });
+
+    window.addEventListener('hashchange', route);
+
+    if (typeof Hang.onChange === 'function') {
+      Hang.onChange(function () { refreshVoiceUI(); });
+    }
+
+    try {
+      if (window.matchMedia) {
+        var mq = window.matchMedia('(prefers-color-scheme: dark)');
+        var onSys = function () { if (themePref() === null) { applyTheme(); render(); } };
+        if (mq.addEventListener) { mq.addEventListener('change', onSys); }
+        else if (mq.addListener) { mq.addListener(onSys); }
+      }
+    } catch (e) { /* elnyomott */ }
+
+    route();
+    loadContent();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+
+<script>
+/* PWA: service worker regisztracio — csak http(s) alatt fut, a file://-es eredeti valtozat erintetlen marad. */
+(function () {
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () { /* elnyomott */ });
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "name": "Kínai tanuló — párbeszédek és szleng",
+  "short_name": "Kínai tanuló",
+  "description": "20 kínai párbeszéd és 40 szlengszó, kiejtéssel — teljesen offline.",
+  "lang": "hu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#7a1224",
+  "background_color": "#7a1224",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
