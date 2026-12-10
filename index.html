@@ -786,7 +786,10 @@ a{color:var(--accent);}
  *   Hang.voicesFor(lang)      -> ugyanaz a lista, leszűrve (pl. 'zh-CN')
  *   Hang.hasVoice(lang)       -> bool   (nincs hang -> false, SOHA nem dob hibát)
  *   Hang.status(lang)         -> {ok:bool, msg:string}  magyar figyelmeztetéssel
- *   Hang.speak(text, lang)    -> bool   (nincs hang -> false + figyelmeztetés)
+ *   Hang.speak(text, lang, onEnd) -> bool (nincs hang -> false + figyelmeztetés)
+ *                                  onEnd: opcionális visszahívás, a mondat
+ *                                  VÉGÉN (onend esemény) hívódik meg egyszer —
+ *                                  ezzel ütemezhető a soros lejátszás.
  *   Hang.stop()               -> void
  *   Hang.setRate(r) / getRate()
  *   Hang.onChange(fn)         -> leiratkozó függvény
@@ -901,8 +904,9 @@ a{color:var(--accent);}
     return { ok: false, msg: noticeFor(lang) };
   }
 
-  function speak(text, lang) {
+  function speak(text, lang, onEnd) {
     var s = String(text === null || text === undefined ? '' : text);
+    if (typeof onEnd !== 'function') { onEnd = null; }
     if (!s) { return false; }
 
     if (!supported) {
@@ -932,16 +936,50 @@ a{color:var(--accent);}
       u.pitch = 1;
       u.volume = 1;
 
+      /* A befejezésjelzés (onEnd) legfeljebb EGYSZER fut le: a valódi
+       * onend/onerror eseményről, vagy — ha az nem érkezne meg — a
+       * másodlagos biztonsági hálóról. A megszakított (canceled/
+       * interrupted) beszéd sosem jelez: a seq-vizsgálat utasítja el. */
+      var finished = false;
+      var guard = null;
+
+      var finish = function (fire) {
+        if (finished) { return; }
+        finished = true;
+        if (guard !== null) {
+          global.clearTimeout(guard);
+          guard = null;
+        }
+        if (fire && onEnd) {
+          try { onEnd(); } catch (e4) { /* a hívó hibája nem viszi el a réteget */ }
+        }
+      };
+
       u.onerror = function (ev) {
         if (mySeq !== seq) { return; }
         var err = ev && ev.error ? ev.error : 'ismeretlen hiba';
         if (err === 'interrupted' || err === 'canceled') { return; }
         notice = 'Hiba a felolvasás során: ' + err;
         emit();
+        finish(true);
       };
       u.onend = function () {
         if (mySeq !== seq) { return; }
+        finish(true);
       };
+
+      /* Másodlagos biztonsági háló — NEM a fő ütemező. Egyes
+       * böngészők nem mindig küldik az onend eseményt; ha a valódi
+       * jelzés nem érkezik meg, a becslésnél is jóval nagyobb
+       * türelmi idő után akkor is továbbengedjük a láncot. */
+      if (onEnd) {
+        var perChar = (prefixOf(lang) === 'zh') ? 500 : 150;
+        var budget = Math.ceil((s.length * perChar + 5000) / (rate || 1));
+        guard = global.setTimeout(function () {
+          if (mySeq !== seq) { return; }
+          finish(true);
+        }, budget);
+      }
 
       // A Chrome-nál a cancel() utáni azonnali speak()-et gyakran elnyeli.
       global.setTimeout(function () {
@@ -1349,6 +1387,9 @@ a{color:var(--accent);}
       state.flipped = false;
     }
 
+    // A lejátszás csak a párbeszéd nézetben élhet.
+    if (state.view !== 'dialogue') { playStop(); }
+
     render();
     window.scrollTo(0, 0);
   }
@@ -1406,6 +1447,93 @@ a{color:var(--accent);}
       speakBtn('hu-HU', huText, '🔊 Magyar') +
       '</div>' +
       '<p class="notice" data-voice-notice hidden></p>';
+  }
+
+  /* =========================================================
+     4b. Lejátszás — teljes párbeszéd soros felolvasása („lapozós”)
+     =========================================================
+     Egy ▶ gomb a látható mondatot olvassa fel: előbb kínaiul,
+     utána magyarul, majd UGYANAZON a lépésen lapoz tovább, amelyet
+     a manuális „Következő” gomb használ (stepNext). A következő
+     mondat a Hang.speak onEnd jelzésére indul — nincs rögzített
+     időzítés a láncban.
+     Kézi lapozás közben a lejátszás az új látható mondatból
+     folytatódik; szünetnél szünet marad. */
+
+  var player = { playing: false, paused: false, token: 0 };
+
+  function playIsOn() { return player.playing && !player.paused; }
+
+  /** Leállítás (vég, vagy kilépés a nézetből). Nem rajzol újra. */
+  function playStop() {
+    var was = player.playing;
+    player.playing = false;
+    player.paused = false;
+    player.token++;
+    if (was) { Hang.stop(); }
+  }
+
+  /** A lánc következő lépése a jelenleg látható mondatról. */
+  function playStep() {
+    if (!player.playing || player.paused) { return; }
+
+    var tok = player.token;
+    var d = getDialogue(state.dialogueId);
+    if (!d) { playStop(); return; }
+    if (state.lineIndex >= d.lines.length) { playStop(); return; }
+
+    var l = d.lines[state.lineIndex];
+
+    var alive = function () {
+      return player.playing && !player.paused && tok === player.token;
+    };
+    var afterLine = function () {
+      if (!alive()) { return; }
+      stepNext();   // lapozás — ugyanaz az út, mint a manuális lépés
+      playStep();   // következő mondat
+    };
+
+    var okZh = Hang.speak(l.zh, 'zh-CN', function () {
+      if (!alive()) { return; }
+      if (!l.hu) { afterLine(); return; }
+      var okHu = Hang.speak(l.hu, 'hu-HU', function () {
+        if (!alive()) { return; }
+        afterLine();
+      });
+      // nincs magyar hang / üres fordítás -> kihagyjuk, nem akadunk el
+      if (!okHu) { afterLine(); }
+    });
+
+    if (!okZh) {
+      // nincs kínai hang -> leállunk (a gomb amúgy is ki van kapcsolva),
+      // egyéb ok (pl. üres szöveg) -> tovább a következő mondatra
+      if (!Hang.status('zh-CN').ok) { playStop(); return; }
+      afterLine();
+    }
+  }
+
+  /** Kézi lapozás után: folytatás az új látható mondatból. */
+  function playResync() {
+    if (!playIsOn()) { return; }
+    player.token++;
+    playStep();
+  }
+
+  /** ▶ Lejátszás / ⏸ Szünet váltó. */
+  function playToggle() {
+    if (playIsOn()) {
+      player.paused = true;
+      player.token++;
+      Hang.stop();
+      render();
+      return;
+    }
+    if (!Hang.status('zh-CN').ok) { return; }
+    player.playing = true;
+    player.paused = false;
+    player.token++;
+    render();
+    playStep();
   }
 
   /* =========================================================
@@ -1550,6 +1678,13 @@ a{color:var(--accent);}
     html += '</div>';
     html += speakRow(l.zh, l.hu);
     html += '</div>';
+
+    var playingNow = playIsOn();
+    html += '<div class="btnrow">' +
+      '<button class="btn primary" type="button" data-action="play" ' +
+        'data-speak-lang="zh-CN" aria-pressed="' + (playingNow ? 'true' : 'false') + '">' +
+        (playingNow ? '⏸ Szünet' : '▶ Lejátszás') + '</button>' +
+      '</div>';
 
     html += '<div class="btnrow tight">' +
       '<button class="btn small" type="button" data-action="restart-line">Az elejéről</button>' +
@@ -1837,6 +1972,16 @@ a{color:var(--accent);}
      7. Események
      ========================================================= */
 
+  /* A „Következő” lépés egyetlen forrása: ezt hívja a manuális gomb
+     ÉS a soros lejátszás is, így a nézet mindkét esetben ugyanúgy lapoz. */
+  function stepNext() {
+    var d = getDialogue(state.dialogueId);
+    if (!d) { render(); return; }
+    if (state.lineIndex < d.lines.length) { state.lineIndex++; }
+    markDialogueLine(d.id, Math.min(state.lineIndex, d.lines.length));
+    render();
+  }
+
   function handleAction(action, el) {
     var d;
 
@@ -1844,26 +1989,30 @@ a{color:var(--accent);}
 
     if (action === 'theme') { cycleTheme(); render(); return; }
 
+    if (action === 'play') { playToggle(); return; }
+
     if (action === 'prev') {
       if (state.lineIndex > 0) { state.lineIndex--; }
       d = getDialogue(state.dialogueId);
       if (d) { markDialogueLine(d.id, state.lineIndex); }
-      render(); return;
+      render();
+      playResync();
+      return;
     }
 
     if (action === 'next') {
-      d = getDialogue(state.dialogueId);
-      if (!d) { render(); return; }
-      if (state.lineIndex < d.lines.length) { state.lineIndex++; }
-      markDialogueLine(d.id, Math.min(state.lineIndex, d.lines.length));
-      render(); return;
+      stepNext();
+      playResync();
+      return;
     }
 
     if (action === 'restart-line') {
       state.lineIndex = 0;
       d = getDialogue(state.dialogueId);
       if (d) { markDialogueLine(d.id, 0); }
-      render(); return;
+      render();
+      playResync();
+      return;
     }
 
     if (action === 'restart-dialogue') {
@@ -1876,7 +2025,9 @@ a{color:var(--accent);}
         progress.dialogues[d.id] = rec;
         saveProgress();
       }
-      render(); return;
+      render();
+      playResync();
+      return;
     }
 
     if (action === 'flip') {
