@@ -266,12 +266,9 @@ a{color:var(--accent);}
 
 <div id="live" class="sr" aria-live="polite"></div>
 
-<!-- A tartalom szerződéses fájlja: tartalom.json.
-     A lentebbi, type="application/json" jelölésű JSON blokk PUSZTA
-     tartalékmásolat: file://-ről a böngészők tiltják a fetch-et, így
-     ha a külső fájl nem olvasható, ezt a beágyazott példányt használjuk.
-     A tartalom szerzője a tartalom.json-t tölti ki; szükség esetén
-     ugyanazt a JSON-t ide is bemásolhatja. -->
+<!-- A teljes tartalom ebben a type="application/json" jelölésű blokkban
+     van: az app hálózati kérés nélkül, azonnal ezt használja.
+     Frissítéskor a szerző ugyanazt a JSON-t ide írja bele. -->
 <script id="tartalom-inline" type="application/json">{
   "version": 1,
   "dialogues": [
@@ -1133,7 +1130,7 @@ a{color:var(--accent);}
   var EMPTY = { version: 1, dialogues: [], slang: [] };
 
   var CONTENT = EMPTY;
-  var contentSource = 'üres';   // 'fájl' | 'beágyazott' | 'üres'
+  var contentSource = 'üres';   // 'beágyazott' | 'üres'
   var contentWarning = '';
 
   function s(v) { return typeof v === 'string' ? v : ''; }
@@ -1220,81 +1217,25 @@ a{color:var(--accent);}
     render();
   }
 
-  /* A betöltendő tartalomfájlok sorrendben. Az első olyan használatos,
-     amelyik nem üres. A szerződéses fájl a tartalom.json; a
-     tartalom-forras.json a tartalom szerzőjének forrásfájlja. */
-  var CONTENT_SOURCES = ['tartalom.json', 'tartalom-forras.json'];
-
   function hasContent(norm) {
     return !!(norm && (norm.dialogues.length > 0 || norm.slang.length > 0));
   }
 
+  /* A tartalom kizárólag az index.html ágyazott JSON blokkjából jön:
+     nincs külső fájlkérés, nincs hibaüzenet, azonnal betölt. */
   function loadContent() {
-    CONTENT = EMPTY;
-    contentSource = 'üres';
-    contentWarning = '';
-    render();
-
     var inline = readInline();
     var inlineNorm = inline ? normalize(inline) : null;
-    var inlineHas = hasContent(inlineNorm);
-    var FILE_NOTE = 'A tartalomfájl nem olvasható erről a helyről (a file:// korlát miatt). ' +
-      'A tartalom másolata az index.html ágyazott JSON blokkjából tölthető be.';
 
-    if (typeof window.fetch !== 'function') {
-      if (inlineHas) {
-        applyContent(inline, 'beágyazott',
-          'Ezen a böngészőben nincs fetch — a beágyazott tartalom használatos.');
-      } else {
-        contentWarning = 'Ezen a böngészőben nincs fetch, és a beágyazott tartalom is üres.';
-        render();
-      }
+    if (hasContent(inlineNorm)) {
+      applyContent(inline, 'beágyazott', '');
       return;
     }
 
-    var tried = [];
-
-    function next(i) {
-      if (i >= CONTENT_SOURCES.length) {
-        if (inlineHas) {
-          applyContent(inline, 'beágyazott', FILE_NOTE);
-          return;
-        }
-        contentSource = 'üres';
-        contentWarning = tried.length
-          ? FILE_NOTE + ' (megpróbált: ' + tried.join(', ') + ')'
-          : '';
-        render();
-        return;
-      }
-
-      var name = CONTENT_SOURCES[i];
-      window.fetch(name, { cache: 'no-store' })
-        .then(function (res) {
-          if (!res.ok) { throw new Error('HTTP ' + res.status); }
-          return res.json();
-        })
-        .then(function (json) {
-          var norm = normalize(json);
-          if (hasContent(norm)) {
-            var warn = '';
-            if (n(json && json.version) !== 1) {
-              warn = 'A ' + name + ' verziója nem 1 (kapott: ' +
-                String(json && json.version) + ').';
-            }
-            applyContent(json, 'fájl: ' + name, warn);
-          } else {
-            tried.push(name + ' (üres)');
-            next(i + 1);
-          }
-        })
-        .catch(function () {
-          tried.push(name);
-          next(i + 1);
-        });
-    }
-
-    next(0);
+    CONTENT = EMPTY;
+    contentSource = 'üres';
+    contentWarning = 'A beágyazott tartalomblokk üres vagy nem olvasható.';
+    render();
   }
 
   /* =========================================================
@@ -1482,9 +1423,8 @@ a{color:var(--accent);}
 
   function emptyContent() {
     return emptyBlock('A tartalom még nem töltődött be',
-      'A tartalom.json (és a tartalom-forras.json) jelenleg üres vagy nem sikerült '
-      + 'beolvasni. Amint a tartalom megérkezik, itt jelenik meg. Forrás: '
-      + contentSource + '.');
+      'A beágyazott tartalomblokk jelenleg üres. Amint a tartalom '
+      + 'megérkezik, itt jelenik meg. Forrás: ' + contentSource + '.');
   }
 
   function viewHome() {
