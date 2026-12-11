@@ -9623,10 +9623,13 @@ a{color:var(--accent);}
       state.view = 'stories';
     } else if (h.indexOf('/tortenetek/') === 0) {
       state.view = 'story';
-      state.storyId = decodeURIComponent(h.slice('/tortenetek/'.length));
+      var rest = h.slice('/tortenetek/'.length);
+      var wantGloss = /\/szojegyzek$/.test(rest);
+      if (wantGloss) { rest = rest.replace(/\/szojegyzek$/, ''); }
+      state.storyId = decodeURIComponent(rest);
       var sto = getStory(state.storyId);
       state.lineIndex = sto ? resumeStoryLine(sto) : 0;
-      state.storyGloss = false;
+      state.storyGloss = wantGloss;
       state.flipped = false;
     } else if (h === '/szleng') {
       state.view = 'slang';
@@ -9924,9 +9927,11 @@ a{color:var(--accent);}
     player.paused = false;
     player.token++;
     if (was) {
-      Hang.stop();
-      PreAudio.stopPlayer();
-      WakeLock.release();
+      /* Egy hibás leállítás se akadályozza meg a UI-frissítést:
+         a szójegyzék-gomb is innen hívja meg a playStop()-ot. */
+      try { Hang.stop(); } catch (e) { /* elnyomott */ }
+      try { PreAudio.stopPlayer(); } catch (e) { /* elnyomott */ }
+      try { WakeLock.release(); } catch (e) { /* elnyomott */ }
     }
   }
 
@@ -10337,8 +10342,8 @@ a{color:var(--accent);}
 
     html += '<div class="btnrow">';
     if (!finished) {
-      html += '<button class="btn" type="button" data-action="story-glossary">' +
-        'Vissza a sorhoz</button>';
+      html += '<a class="btn" href="#/tortenetek/' + encodeURIComponent(st.id) + '"' +
+        ' data-action="story-glossary">Vissza a sorhoz</a>';
     }
     html += '<button class="btn" type="button" data-action="restart-dialogue">' +
       'Újrakezdés</button>' +
@@ -10395,8 +10400,8 @@ a{color:var(--accent);}
       '<button class="btn primary" type="button" data-action="play" ' +
         'data-speak-lang="zh-CN" aria-pressed="' + (playingNow ? 'true' : 'false') + '">' +
         (playingNow ? '⏸ Szünet' : '▶ Lejátszás') + '</button>' +
-      '<button class="btn" type="button" data-action="story-glossary">' +
-        'Szójegyzék</button>' +
+      '<a class="btn" href="#/tortenetek/' + encodeURIComponent(st.id) + '/szojegyzek"' +
+        ' data-action="story-glossary">Szójegyzék</a>' +
       '</div>';
 
     html += '<div class="btnrow tight">' +
