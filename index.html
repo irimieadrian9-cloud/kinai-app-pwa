@@ -1450,6 +1450,203 @@ a{color:var(--accent);}
   }
 
   /* =========================================================
+     4a. KÉPERNYŐ-FENNTARTÁS (wake lock) +
+         ELŐRE LEGENERÁLT HANGAK (hangak/manifest.json)
+
+     A manifestet egyszer lekérjük és memóriában tartjuk. Ha nincs
+     (404, offline, file://), minden a régi speechSynthesis úton megy,
+     pontosan úgy, mint eddig.
+     ========================================================= */
+
+  var WakeLock = (function () {
+    var supported = !!(navigator.wakeLock && navigator.wakeLock.request);
+    var lock = null;
+    var wanted = false;
+
+    function acquire() {
+      wanted = true;
+      if (!supported || lock) { return; }
+      try {
+        var p = navigator.wakeLock.request('screen');
+        if (p && typeof p.then === 'function') {
+          p.then(function (l) {
+            lock = l;
+            l.addEventListener('release', function () {
+              if (lock === l) { lock = null; }
+            });
+          }).catch(function () { /* nincs wake lock — csendben tovább */ });
+        }
+      } catch (e) { /* nem támogatott — csendben */ }
+    }
+
+    function release() {
+      wanted = false;
+      if (lock) {
+        try { lock.release(); } catch (e) { /* elnyelt */ }
+        lock = null;
+      }
+    }
+
+    document.addEventListener('visibilitychange', function () {
+      // A háttérbe kerülés mindig feloldja a lockot — ha még megy a
+      // lejátszás, visszakérjük, amint újra látható az oldal.
+      if (!document.hidden && wanted) {
+        lock = null;
+        acquire();
+      }
+    });
+
+    return { acquire: acquire, release: release };
+  })();
+
+  var PreAudio = (function () {
+    var MF = 'hangak/manifest.json';
+    var idx = null;      // { dialógusId: { byZh, byHu, byPair } }
+    var pending = null;  // a lekérés ígérete — csak egyszer kérünk
+    var settled = false; // a lekérés lefutott (sikerrel vagy anélkül)
+    var playerEl = null; // a ▶ sorlejátszó hangja
+    var buttonEl = null; // az 🔊 gombok hangja (külön, hogy ne zavarja a lejátszót)
+
+    function buildIndex(raw) {
+      var out = {};
+      if (!raw || typeof raw !== 'object') { return out; }
+      Object.keys(raw).forEach(function (did) {
+        if (did.charAt(0) === '_') { return; }
+        var arr = raw[did];
+        if (!Array.isArray(arr)) { return; }
+        var byZh = {}, byHu = {}, byPair = {};
+        arr.forEach(function (e) {
+          if (!e || typeof e !== 'object') { return; }
+          if (typeof e.zh === 'string' && e.zh) {
+            if (!byZh[e.zh]) { byZh[e.zh] = e; }
+            if (typeof e.hu === 'string' && e.hu) {
+              byPair[e.zh + '\u0001' + e.hu] = e;
+            }
+          }
+          if (typeof e.hu === 'string' && e.hu && !byHu[e.hu]) { byHu[e.hu] = e; }
+        });
+        out[did] = { byZh: byZh, byHu: byHu, byPair: byPair };
+      });
+      return out;
+    }
+
+    function load() {
+      if (pending) { return pending; }
+      pending = fetch(MF, { cache: 'no-cache' })
+        .then(function (r) {
+          if (!r.ok) { throw new Error('HTTP ' + r.status); }
+          return r.json();
+        })
+        .then(function (j) { idx = buildIndex(j); settled = true; return idx; })
+        .catch(function () {
+          idx = null; settled = true; return null;  // nincs manifest → régi út
+        });
+      return pending;
+    }
+
+    /* Meghívja a cb-t, amint a manifest betöltődött — vagy ha végleg
+       nincs, akkor is (idx = null → minden hívás null, élő TTS megy). */
+    function ready(cb) {
+      if (settled) { cb(); return; }
+      load().then(function () { cb(); });
+    }
+
+    function isReady() { return settled; }
+
+    /* A sor bejegyzése a KÍNAI és a MAGYAR szöveg pontos alakja szerint.
+       Soha nem normalizálunk — a szöveg a szerződés a generátorral. */
+    function entryFor(did, zh, hu) {
+      if (!idx || !did) { return null; }
+      var m = idx[did];
+      if (!m) { return null; }
+      if (typeof hu === 'string' && hu) {
+        var p = m.byPair[zh + '\u0001' + hu];
+        if (p) { return p; }
+      }
+      return m.byZh[zh] || null;
+    }
+
+    /* Egyetlen szöveghez tartozó fájl (lang: 'zh' vagy 'hu'). */
+    function fileFor(did, text, lang) {
+      if (!idx || !did || !text) { return null; }
+      var m = idx[did];
+      if (!m) { return null; }
+      var e = (lang === 'hu') ? m.byHu[text] : m.byZh[text];
+      if (!e) { return null; }
+      return (lang === 'hu') ? (e.huf || null) : (e.zhf || null);
+    }
+
+    function playFile(el, path, onEnd, onFail) {
+      var settled = false;
+      function cleanup() { el.onerror = null; el.onended = null; }
+      function fail() {
+        if (settled) { return; }
+        settled = true; cleanup();
+        try { el.pause(); } catch (e) { /* elnyelt */ }
+        if (onFail) { onFail(); }
+      }
+      function done() {
+        if (settled) { return; }
+        settled = true; cleanup();
+        if (onEnd) { onEnd(); }
+      }
+      try { el.pause(); } catch (e) { /* elnyelt */ }
+      el.onerror = fail;
+      el.onended = done;
+      try {
+        el.src = path;
+        var p = el.play();
+        if (p && typeof p.catch === 'function') { p.catch(fail); }
+      } catch (e) {
+        fail();
+      }
+    }
+
+    function playPlayer(path, onEnd, onFail) {
+      if (!playerEl) {
+        playerEl = document.createElement('audio');
+        playerEl.preload = 'auto';
+      }
+      playFile(playerEl, path, onEnd, onFail);
+    }
+
+    function stopPlayer() {
+      if (!playerEl) { return; }
+      playerEl.onerror = null;
+      playerEl.onended = null;
+      try { playerEl.pause(); } catch (e) { /* elnyelt */ }
+      try { playerEl.removeAttribute('src'); playerEl.load(); } catch (e) { /* elnyelt */ }
+    }
+
+    function playButton(path, onEnd, onFail) {
+      if (!buttonEl) {
+        buttonEl = document.createElement('audio');
+        buttonEl.preload = 'auto';
+      }
+      playFile(buttonEl, path, onEnd, onFail);
+    }
+
+    function stopButton() {
+      if (!buttonEl) { return; }
+      buttonEl.onerror = null;
+      buttonEl.onended = null;
+      try { buttonEl.pause(); } catch (e) { /* elnyelt */ }
+    }
+
+    return {
+      load: load,
+      ready: ready,
+      isReady: isReady,
+      entryFor: entryFor,
+      fileFor: fileFor,
+      playPlayer: playPlayer,
+      stopPlayer: stopPlayer,
+      playButton: playButton,
+      stopButton: stopButton
+    };
+  })();
+
+  /* =========================================================
      4b. Lejátszás — teljes párbeszéd soros felolvasása („lapozós”)
      =========================================================
      Egy ▶ gomb a látható mondatot olvassa fel: előbb kínaiul,
@@ -1470,12 +1667,26 @@ a{color:var(--accent);}
     player.playing = false;
     player.paused = false;
     player.token++;
-    if (was) { Hang.stop(); }
+    if (was) {
+      Hang.stop();
+      PreAudio.stopPlayer();
+      WakeLock.release();
+    }
   }
 
   /** A lánc következő lépése a jelenleg látható mondatról. */
   function playStep() {
     if (!player.playing || player.paused) { return; }
+
+    // A hang-manifest még töltődik → megvárjuk, majd ugyanott folytatjuk.
+    if (!PreAudio.isReady()) {
+      var waitTok = player.token;
+      PreAudio.ready(function () {
+        if (!player.playing || player.paused || player.token !== waitTok) { return; }
+        playStep();
+      });
+      return;
+    }
 
     var tok = player.token;
     var d = getDialogue(state.dialogueId);
@@ -1493,16 +1704,52 @@ a{color:var(--accent);}
       playStep();   // következő mondat
     };
 
-    var okZh = Hang.speak(l.zh, 'zh-CN', function () {
+    // Esetleg még szóló előre gyártott hang leállítása (kézi lapozásnál
+    // a régi mondat MP3-ja nem folytatódhat az új helyett).
+    PreAudio.stopPlayer();
+
+    /* Előre legenerált hang: ha a manifestben megvan a sor, MP3-ból szól,
+       különben a régi élő speechSynthesis úton — ahogy eddig is. */
+    var entry = PreAudio.entryFor(d.id, l.zh, l.hu);
+
+    var speakHu = function () {
       if (!alive()) { return; }
       if (!l.hu) { afterLine(); return; }
+      if (entry && entry.huf) {
+        PreAudio.playPlayer(entry.huf, function () {
+          if (!alive()) { return; }
+          afterLine();
+        }, function () {
+          // a MP3 nem tölthető → élő magyar hang
+          var okHu = Hang.speak(l.hu, 'hu-HU', function () {
+            if (!alive()) { return; }
+            afterLine();
+          });
+          if (!okHu) { afterLine(); }
+        });
+        return;
+      }
       var okHu = Hang.speak(l.hu, 'hu-HU', function () {
         if (!alive()) { return; }
         afterLine();
       });
       // nincs magyar hang / üres fordítás -> kihagyjuk, nem akadunk el
       if (!okHu) { afterLine(); }
-    });
+    };
+
+    if (entry && entry.zhf) {
+      PreAudio.playPlayer(entry.zhf, speakHu, function () {
+        // a MP3 nem tölthető → élő kínai hang, ugyanaz a továbblogika
+        var okZh = Hang.speak(l.zh, 'zh-CN', speakHu);
+        if (!okZh) {
+          if (!Hang.status('zh-CN').ok) { playStop(); return; }
+          afterLine();
+        }
+      });
+      return;
+    }
+
+    var okZh = Hang.speak(l.zh, 'zh-CN', speakHu);
 
     if (!okZh) {
       // nincs kínai hang -> leállunk (a gomb amúgy is ki van kapcsolva),
@@ -1525,6 +1772,8 @@ a{color:var(--accent);}
       player.paused = true;
       player.token++;
       Hang.stop();
+      PreAudio.stopPlayer();
+      WakeLock.release();
       render();
       return;
     }
@@ -1532,6 +1781,8 @@ a{color:var(--accent);}
     player.playing = true;
     player.paused = false;
     player.token++;
+    PreAudio.stopButton();
+    WakeLock.acquire();
     render();
     playStep();
   }
@@ -2128,8 +2379,21 @@ a{color:var(--accent);}
     var speakEl = target.closest('[data-speak]');
     if (speakEl) {
       if (speakEl.disabled) { return; }
-      Hang.speak(speakEl.getAttribute('data-text'), speakEl.getAttribute('data-speak-lang'));
-      refreshVoiceUI();
+      var sTxt = speakEl.getAttribute('data-text');
+      var sLang = speakEl.getAttribute('data-speak-lang');
+      // Előre legenerált hang, ha a manifestben megvan; különben élő TTS.
+      var sFile = (state.view === 'dialogue' && state.dialogueId)
+        ? PreAudio.fileFor(state.dialogueId, sTxt, (sLang === 'hu-HU') ? 'hu' : 'zh')
+        : null;
+      if (sFile) {
+        PreAudio.playButton(sFile, null, function () {
+          Hang.speak(sTxt, sLang);
+          refreshVoiceUI();
+        });
+      } else {
+        Hang.speak(sTxt, sLang);
+        refreshVoiceUI();
+      }
       return;
     }
 
@@ -2244,6 +2508,7 @@ a{color:var(--accent);}
 
     route();
     loadContent();
+    PreAudio.load();   // a hang-manifestet előre lekérjük (egyszer)
   }
 
   if (document.readyState === 'loading') {

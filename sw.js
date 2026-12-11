@@ -1,7 +1,7 @@
 /* Kínai tanuló — app shell service worker
    Frissítés: VERSION növelése + fájlok újrafeltöltése. */
 
-const VERSION = 'v4';
+const VERSION = 'v5';
 const CACHE = 'kinai-pwa-' + VERSION;
 
 const ASSETS = [
@@ -33,11 +33,36 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-/* fetch: cache-first, network-fallback → offline is működik */
+/* fetch: cache-first, network-fallback → offline is működik
+   Kivételek a hangok (hangak/):
+     - manifest.json → HÁLÓZAT ELŐL, cache csak tartalék (frissülhet)
+     - *.mp3 → sima hálózati kérés, NEM cache-eljük (túl nagyok,
+       precache-ben sem szerepelnek) */
 self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET') return;
-  if (new URL(request.url).origin !== self.location.origin) return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+
+  if (url.pathname.endsWith('/hangak/manifest.json')) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response && response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
+          }
+          return response;
+        })
+        .catch(() => caches.match(request).then((cached) => cached || Response.error()))
+    );
+    return;
+  }
+
+  if (url.pathname.indexOf('/hangak/') !== -1) {
+    event.respondWith(fetch(request));
+    return;
+  }
 
   event.respondWith(
     caches.match(request).then((cached) => {
