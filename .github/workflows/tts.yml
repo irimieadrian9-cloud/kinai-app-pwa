@@ -1,0 +1,45 @@
+name: TTS hanggyártó
+
+# A saját kimenetét (hangak/**) és magát a workflow-t kihagyjuk, így a
+# generált commit nem indítja újra a saját futását.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'hangak/**'
+      - '.github/workflows/tts.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hangak:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Függőségek
+        run: pip install --disable-pip-version-check edge-tts
+
+      - name: Hangok generálása
+        run: python tools/gen_hangak.py
+
+      - name: Visszaküldés a main ágba
+        run: |
+          git config user.name "jenney-tts"
+          git config user.email "jenney-tts@users.noreply.github.com"
+          mkdir -p hangak
+          git add hangak
+          if git diff --cached --quiet; then
+            echo "Nincs új hang — nincs commit."
+          else
+            git commit -m "chore(tts): hangak frissítése (jenney-tts)"
+            git push
+          fi
