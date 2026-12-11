@@ -12,7 +12,13 @@
    }
   },
   "dialogues": 21,
-  "lines": 148
+  "stories": 2,
+  "story_lines": 352,
+  "narrator": {
+   "zh": "zh-CN-XiaoxiaoNeural",
+   "hu": "hu-HU-NoemiNeural"
+  },
+  "lines": 500
  },
  "d01": [
   {
@@ -942,6 +948,2122 @@
    "hu": "„Igen, szombaton találkozunk!”",
    "zhf": "d21/050-zh.mp3",
    "huf": "d21/050-hu.mp3"
+  }
+ ],
+ "s01": [
+  {
+   "zh": "从前，太原有一个读书人，叫王生。",
+   "hu": "Egyszer volt, hol nem volt, élt Taiyuanban egy fiatalember, akit Wang Shengnek hívtak.",
+   "zhf": "s01/000-zh.mp3",
+   "huf": "s01/000-hu.mp3"
+  },
+  {
+   "zh": "他每天去山里读书。",
+   "hu": "Minden nap a hegyekbe járt tanulni.",
+   "zhf": "s01/001-zh.mp3",
+   "huf": "s01/001-hu.mp3"
+  },
+  {
+   "zh": "一天早上，他在路上看见一个女人。",
+   "hu": "Egy reggel az úton meglátott egy nőt.",
+   "zhf": "s01/002-zh.mp3",
+   "huf": "s01/002-hu.mp3"
+  },
+  {
+   "zh": "她一个人走，手里提着一个包袱。",
+   "hu": "Egyedül ment, a kezében egy csomagot vitt.",
+   "zhf": "s01/003-zh.mp3",
+   "huf": "s01/003-hu.mp3"
+  },
+  {
+   "zh": "她走得很慢，好像走不动了。",
+   "hu": "Nagyon lassan ment, mintha nem bírná tovább.",
+   "zhf": "s01/004-zh.mp3",
+   "huf": "s01/004-hu.mp3"
+  },
+  {
+   "zh": "王生走近一看，是个年轻漂亮的女人。",
+   "hu": "Wang Sheng közelebb ment, és látta: fiatal, szép nő.",
+   "zhf": "s01/005-zh.mp3",
+   "huf": "s01/005-hu.mp3"
+  },
+  {
+   "zh": "他问：“姑娘，你要去哪里？”",
+   "hu": "Megkérdezte: „Hová mész, kisasszony?\"",
+   "zhf": "s01/006-zh.mp3",
+   "huf": "s01/006-hu.mp3"
+  },
+  {
+   "zh": "她低下头，小声说：“我被主人的妻子赶出来了。”",
+   "hu": "Lesütötte a szemét, és halkan mondta: „A gazdám felesége kidobott.\"",
+   "zhf": "s01/007-zh.mp3",
+   "huf": "s01/007-hu.mp3"
+  },
+  {
+   "zh": "“她打我、骂我，我实在受不了了。”",
+   "hu": "„Ütött és szidott, nem bírtam tovább.\"",
+   "zhf": "s01/008-zh.mp3",
+   "huf": "s01/008-hu.mp3"
+  },
+  {
+   "zh": "王生很同情她。",
+   "hu": "Wang Sheng megsajnálta.",
+   "zhf": "s01/009-zh.mp3",
+   "huf": "s01/009-hu.mp3"
+  },
+  {
+   "zh": "他问：“那你现在去哪里？”",
+   "hu": "Megkérdezte: „És most hová mész?\"",
+   "zhf": "s01/010-zh.mp3",
+   "huf": "s01/010-hu.mp3"
+  },
+  {
+   "zh": "她说：“我没有家，哪里都去不了。”",
+   "hu": "Azt mondta: „Nincs otthonom, sehova sem tudok menni.\"",
+   "zhf": "s01/011-zh.mp3",
+   "huf": "s01/011-hu.mp3"
+  },
+  {
+   "zh": "王生心里很高兴，因为他一个人住。",
+   "hu": "Wang Sheng megörült, mert egyedül élt.",
+   "zhf": "s01/012-zh.mp3",
+   "huf": "s01/012-hu.mp3"
+  },
+  {
+   "zh": "他说：“我家离这里不远，你愿意跟我走吗？”",
+   "hu": "Azt mondta: „Nincs messze a házam, velem jössz?\"",
+   "zhf": "s01/013-zh.mp3",
+   "huf": "s01/013-hu.mp3"
+  },
+  {
+   "zh": "她点点头，跟着王生走了。",
+   "hu": "Bólintott, és Wang Shenggel ment.",
+   "zhf": "s01/014-zh.mp3",
+   "huf": "s01/014-hu.mp3"
+  },
+  {
+   "zh": "王生把她带到自己的书房。",
+   "hu": "Wang Sheng a saját szobájába vezette.",
+   "zhf": "s01/015-zh.mp3",
+   "huf": "s01/015-hu.mp3"
+  },
+  {
+   "zh": "他对她说：“别让别人看见你。”",
+   "hu": "Azt mondta neki: „Ne hadd, hogy más lásson.\"",
+   "zhf": "s01/016-zh.mp3",
+   "huf": "s01/016-hu.mp3"
+  },
+  {
+   "zh": "她说：“我怕人，白天我不出门。”",
+   "hu": "Azt mondta: „Félek az emberektől, napközben nem megyek ki.\"",
+   "zhf": "s01/017-zh.mp3",
+   "huf": "s01/017-hu.mp3"
+  },
+  {
+   "zh": "王生答应她，不把这件事告诉任何人。",
+   "hu": "Wang Sheng megígérte, hogy senkinek nem szól erről.",
+   "zhf": "s01/018-zh.mp3",
+   "huf": "s01/018-hu.mp3"
+  },
+  {
+   "zh": "从那天起，他们每天在一起。",
+   "hu": "Attól a naptól kezdve minden nap együtt voltak.",
+   "zhf": "s01/019-zh.mp3",
+   "huf": "s01/019-hu.mp3"
+  },
+  {
+   "zh": "王生觉得很幸福。",
+   "hu": "Wang Sheng nagyon boldognak érezte magát.",
+   "zhf": "s01/020-zh.mp3",
+   "huf": "s01/020-hu.mp3"
+  },
+  {
+   "zh": "可是，邻居们觉得很奇怪。",
+   "hu": "A szomszédoknak viszont furcsa volt.",
+   "zhf": "s01/021-zh.mp3",
+   "huf": "s01/021-hu.mp3"
+  },
+  {
+   "zh": "他们问王生：“那是谁？为什么白天不开门？”",
+   "hu": "Megkérdezték: „Ki az? Miért nem nyitod ki az ajtót napközben?\"",
+   "zhf": "s01/022-zh.mp3",
+   "huf": "s01/022-hu.mp3"
+  },
+  {
+   "zh": "王生只是笑笑，什么也不说。",
+   "hu": "Wang Sheng csak mosolygott, és nem mondott semmit.",
+   "zhf": "s01/023-zh.mp3",
+   "huf": "s01/023-hu.mp3"
+  },
+  {
+   "zh": "几天后，王生还是把这件事告诉了妻子。",
+   "hu": "Néhány nap múlva Wang Sheng mégis elmondta a feleségének.",
+   "zhf": "s01/024-zh.mp3",
+   "huf": "s01/024-hu.mp3"
+  },
+  {
+   "zh": "妻子陈氏觉得奇怪，劝他：“把她送走吧。”",
+   "hu": "A felesége, Chen furcsán találta, és így szólt: „Küldd el.\"",
+   "zhf": "s01/025-zh.mp3",
+   "huf": "s01/025-hu.mp3"
+  },
+  {
+   "zh": "王生不听。",
+   "hu": "Wang Sheng nem hallgatott rá.",
+   "zhf": "s01/026-zh.mp3",
+   "huf": "s01/026-hu.mp3"
+  },
+  {
+   "zh": "他不知道，他带回家的……不是人。",
+   "hu": "Nem tudta, hogy akit hazavitt… nem ember.",
+   "zhf": "s01/027-zh.mp3",
+   "huf": "s01/027-hu.mp3"
+  },
+  {
+   "zh": "一天，王生去集市。",
+   "hu": "Egy napon Wang Sheng a piacra ment.",
+   "zhf": "s01/028-zh.mp3",
+   "huf": "s01/028-hu.mp3"
+  },
+  {
+   "zh": "他在集市上遇见一个道士。",
+   "hu": "A piacon találkozott egy taoista szerzetessel.",
+   "zhf": "s01/029-zh.mp3",
+   "huf": "s01/029-hu.mp3"
+  },
+  {
+   "zh": "道士看见他，很吃惊，一直看着他。",
+   "hu": "A szerzetes meglátta, nagyon meglepődött, és sokáig bámulta.",
+   "zhf": "s01/030-zh.mp3",
+   "huf": "s01/030-hu.mp3"
+  },
+  {
+   "zh": "道士问：“你遇到了什么？”",
+   "hu": "Megkérdezte: „Mi történt veled?”",
+   "zhf": "s01/031-zh.mp3",
+   "huf": "s01/031-hu.mp3"
+  },
+  {
+   "zh": "王生说：“什么也没有。”",
+   "hu": "Wang Sheng azt mondta: „Semmi.”",
+   "zhf": "s01/032-zh.mp3",
+   "huf": "s01/032-hu.mp3"
+  },
+  {
+   "zh": "道士说：“你身上有邪气，怎么说没有？”",
+   "hu": "A szerzetes azt mondta: „Rossz szellem van körülötted, hogy mondhatod, hogy semmi?”",
+   "zhf": "s01/033-zh.mp3",
+   "huf": "s01/033-hu.mp3"
+  },
+  {
+   "zh": "王生说：“真的没有，你在胡说。”",
+   "hu": "Wang Sheng azt mondta: „Tényleg nincs, hülyeséget beszélsz.”",
+   "zhf": "s01/034-zh.mp3",
+   "huf": "s01/034-hu.mp3"
+  },
+  {
+   "zh": "道士摇摇头，走了。",
+   "hu": "A szerzetes megrázta a fejét, és továbbment.",
+   "zhf": "s01/035-zh.mp3",
+   "huf": "s01/035-hu.mp3"
+  },
+  {
+   "zh": "他走的时候说：“世上有人快死了，自己还不知道。”",
+   "hu": "Menet közben azt mondta: „A világon vannak, akik hamarosan meghalnak, és még nem is tudják.”",
+   "zhf": "s01/036-zh.mp3",
+   "huf": "s01/036-hu.mp3"
+  },
+  {
+   "zh": "王生听了，心里有点儿不安。",
+   "hu": "Wang Sheng hallatán valahogy nyugtalan lett.",
+   "zhf": "s01/037-zh.mp3",
+   "huf": "s01/037-hu.mp3"
+  },
+  {
+   "zh": "他想：是不是那个女人有问题？",
+   "hu": "Azon gondolkodott: nem az a nő okozza a bajt?",
+   "zhf": "s01/038-zh.mp3",
+   "huf": "s01/038-hu.mp3"
+  },
+  {
+   "zh": "可是，他又想：她那么漂亮，怎么会是妖怪呢？",
+   "hu": "De aztán arra gondolt: ilyen szép, hogyan lenne szörny?",
+   "zhf": "s01/039-zh.mp3",
+   "huf": "s01/039-hu.mp3"
+  },
+  {
+   "zh": "他想来想去，觉得道士是骗钱的。",
+   "hu": "Gondolkodott egy darabig, és úgy találta, hogy a szerzetes csak pénzt akar kicsalni.",
+   "zhf": "s01/040-zh.mp3",
+   "huf": "s01/040-hu.mp3"
+  },
+  {
+   "zh": "他想：道士说那些话，就是为了吓人，好要钱。",
+   "hu": "Úgy képzelte: azért ijesztget, hogy pénzt kérhessen.",
+   "zhf": "s01/041-zh.mp3",
+   "huf": "s01/041-hu.mp3"
+  },
+  {
+   "zh": "想到这里，王生就不害怕了。",
+   "hu": "Ezen megnyugodott, és többé nem félt.",
+   "zhf": "s01/042-zh.mp3",
+   "huf": "s01/042-hu.mp3"
+  },
+  {
+   "zh": "他高高兴兴地回家去了。",
+   "hu": "Vidáman hazament.",
+   "zhf": "s01/043-zh.mp3",
+   "huf": "s01/043-hu.mp3"
+  },
+  {
+   "zh": "王生回到书房门口。",
+   "hu": "Wang Sheng visszatért a szobája ajtajához.",
+   "zhf": "s01/044-zh.mp3",
+   "huf": "s01/044-hu.mp3"
+  },
+  {
+   "zh": "门从里面关着，他进不去。",
+   "hu": "Az ajtó belülről be volt zárva, nem tudott bemenni.",
+   "zhf": "s01/045-zh.mp3",
+   "huf": "s01/045-hu.mp3"
+  },
+  {
+   "zh": "他觉得很奇怪。",
+   "hu": "Furcsának találta.",
+   "zhf": "s01/046-zh.mp3",
+   "huf": "s01/046-hu.mp3"
+  },
+  {
+   "zh": "他翻过墙，走到里面的门前。",
+   "hu": "Átmászott a falon, és a belső ajtóhoz ment.",
+   "zhf": "s01/047-zh.mp3",
+   "huf": "s01/047-hu.mp3"
+  },
+  {
+   "zh": "里面的门也关着。",
+   "hu": "A belső ajtó is be volt zárva.",
+   "zhf": "s01/048-zh.mp3",
+   "huf": "s01/048-hu.mp3"
+  },
+  {
+   "zh": "他从窗户往里看。",
+   "hu": "Az ablakon keresztül benézett.",
+   "zhf": "s01/049-zh.mp3",
+   "huf": "s01/049-hu.mp3"
+  },
+  {
+   "zh": "他看见一个可怕的鬼。",
+   "hu": "Egy szörnyű szellemet látott ott.",
+   "zhf": "s01/050-zh.mp3",
+   "huf": "s01/050-hu.mp3"
+  },
+  {
+   "zh": "那个鬼的脸是绿色的，牙齿像锯子一样。",
+   "hu": "A szellem arca zöld volt, a fogai pedig fűrészszerűek.",
+   "zhf": "s01/051-zh.mp3",
+   "huf": "s01/051-hu.mp3"
+  },
+  {
+   "zh": "床上铺着一张人皮。",
+   "hu": "Az ágyon kiterítve feküdt egy emberi bőr.",
+   "zhf": "s01/052-zh.mp3",
+   "huf": "s01/052-hu.mp3"
+  },
+  {
+   "zh": "鬼拿着一支彩笔，在人皮上画画。",
+   "hu": "A szellem egy színes ecsettel a bőrre rajzolt.",
+   "zhf": "s01/053-zh.mp3",
+   "huf": "s01/053-hu.mp3"
+  },
+  {
+   "zh": "画完了，它把笔扔掉。",
+   "hu": "Mikor végzett, eldobta az ecsetet.",
+   "zhf": "s01/054-zh.mp3",
+   "huf": "s01/054-hu.mp3"
+  },
+  {
+   "zh": "它拿起人皮，像抖衣服一样抖了抖。",
+   "hu": "Felvette a bőrt, és jól megrázta, mint amikor a ruhát rázzák.",
+   "zhf": "s01/055-zh.mp3",
+   "huf": "s01/055-hu.mp3"
+  },
+  {
+   "zh": "然后把人皮披在身上。",
+   "hu": "Azután magára terítette.",
+   "zhf": "s01/056-zh.mp3",
+   "huf": "s01/056-hu.mp3"
+  },
+  {
+   "zh": "人皮一下子变成了那个女人。",
+   "hu": "A bőr egy pillanat alatt azzá a nővé vált.",
+   "zhf": "s01/057-zh.mp3",
+   "huf": "s01/057-hu.mp3"
+  },
+  {
+   "zh": "王生吓坏了。",
+   "hu": "Wang Sheng halálra rémült.",
+   "zhf": "s01/058-zh.mp3",
+   "huf": "s01/058-hu.mp3"
+  },
+  {
+   "zh": "他趴在地上，慢慢地爬了出来。",
+   "hu": "Hasra feküdt a földön, és lassan kimászott.",
+   "zhf": "s01/059-zh.mp3",
+   "huf": "s01/059-hu.mp3"
+  },
+  {
+   "zh": "他不敢出声。",
+   "hu": "Még hangot sem mert adni.",
+   "zhf": "s01/060-zh.mp3",
+   "huf": "s01/060-hu.mp3"
+  },
+  {
+   "zh": "他一直爬到院子外面，才敢站起来。",
+   "hu": "Addig mászott, amíg kiért a udvarra, csak akkor mert felállni.",
+   "zhf": "s01/061-zh.mp3",
+   "huf": "s01/061-hu.mp3"
+  },
+  {
+   "zh": "王生马上跑出去找那个道士。",
+   "hu": "Wang Sheng azonnal kiszaladt, hogy megkeresse a szerzetest.",
+   "zhf": "s01/062-zh.mp3",
+   "huf": "s01/062-hu.mp3"
+  },
+  {
+   "zh": "他到处找，可是找不到。",
+   "hu": "Mindenütt kereste, de nem találta.",
+   "zhf": "s01/063-zh.mp3",
+   "huf": "s01/063-hu.mp3"
+  },
+  {
+   "zh": "后来，他在野外看见了道士。",
+   "hu": "Aztán a mezőn meglátta a szerzetest.",
+   "zhf": "s01/064-zh.mp3",
+   "huf": "s01/064-hu.mp3"
+  },
+  {
+   "zh": "他跑过去，跪在道士面前。",
+   "hu": "Lerohant hozzá, és térdre borult előtte.",
+   "zhf": "s01/065-zh.mp3",
+   "huf": "s01/065-hu.mp3"
+  },
+  {
+   "zh": "他求道士救救他。",
+   "hu": "Könyörgött, hogy mentsen meg.",
+   "zhf": "s01/066-zh.mp3",
+   "huf": "s01/066-hu.mp3"
+  },
+  {
+   "zh": "道士说：“好吧，我来除掉它。”",
+   "hu": "A szerzetes azt mondta: „Jól van, eltávolítom.”",
+   "zhf": "s01/067-zh.mp3",
+   "huf": "s01/067-hu.mp3"
+  },
+  {
+   "zh": "可是，道士又说：“这个东西也很可怜。”",
+   "hu": "De aztán hozzátette: „Ennek a lénynek is szánalomra méltó a sorsa.”",
+   "zhf": "s01/068-zh.mp3",
+   "huf": "s01/068-hu.mp3"
+  },
+  {
+   "zh": "“它受了很多苦，刚刚找到替身。”",
+   "hu": "„Sokat szenvedett, most talált maga helyett valakit.”",
+   "zhf": "s01/069-zh.mp3",
+   "huf": "s01/069-hu.mp3"
+  },
+  {
+   "zh": "“我也不忍心要它的命。”",
+   "hu": "„Én sem tudnám elvenni az életét.”",
+   "zhf": "s01/070-zh.mp3",
+   "huf": "s01/070-hu.mp3"
+  },
+  {
+   "zh": "道士把一个蝇拂交给王生。",
+   "hu": "A szerzetes átadott Wang Shengnek egy légycsapót.",
+   "zhf": "s01/071-zh.mp3",
+   "huf": "s01/071-hu.mp3"
+  },
+  {
+   "zh": "他说：“把它挂在卧室的门上。”",
+   "hu": "Azt mondta: „Akaszd fel a hálószoba ajtajára.”",
+   "zhf": "s01/072-zh.mp3",
+   "huf": "s01/072-hu.mp3"
+  },
+  {
+   "zh": "他们约好在青帝庙见面。",
+   "hu": "Megbeszélték, hogy a Qingdi-templomban találkoznak.",
+   "zhf": "s01/073-zh.mp3",
+   "huf": "s01/073-hu.mp3"
+  },
+  {
+   "zh": "王生回到家，不敢进书房。",
+   "hu": "Wang Sheng hazament, de a szobájába nem mert bemenni.",
+   "zhf": "s01/074-zh.mp3",
+   "huf": "s01/074-hu.mp3"
+  },
+  {
+   "zh": "他睡在里面的房间。",
+   "hu": "A belső szobában aludt.",
+   "zhf": "s01/075-zh.mp3",
+   "huf": "s01/075-hu.mp3"
+  },
+  {
+   "zh": "他把蝇拂挂在门上。",
+   "hu": "A légycsapót az ajtóra akasztotta.",
+   "zhf": "s01/076-zh.mp3",
+   "huf": "s01/076-hu.mp3"
+  },
+  {
+   "zh": "他一夜没睡好，心里很害怕。",
+   "hu": "Az éjjel nem tudott rendesen aludni, nagyon félt.",
+   "zhf": "s01/077-zh.mp3",
+   "huf": "s01/077-hu.mp3"
+  },
+  {
+   "zh": "到了一更天，王生听见门外有声音。",
+   "hu": "Az első őrségi órában Wang Sheng zajt hallott az ajtón kívül.",
+   "zhf": "s01/078-zh.mp3",
+   "huf": "s01/078-hu.mp3"
+  },
+  {
+   "zh": "那声音很轻，像是有人在走动。",
+   "hu": "A hang alig volt hallható, mintha valaki járkálna odakint.",
+   "zhf": "s01/079-zh.mp3",
+   "huf": "s01/079-hu.mp3"
+  },
+  {
+   "zh": "他吓得不敢看。",
+   "hu": "Úgy megijedt, hogy nem mert kinézni.",
+   "zhf": "s01/080-zh.mp3",
+   "huf": "s01/080-hu.mp3"
+  },
+  {
+   "zh": "是那个女人来了。",
+   "hu": "Az a nő jött oda.",
+   "zhf": "s01/081-zh.mp3",
+   "huf": "s01/081-hu.mp3"
+  },
+  {
+   "zh": "她看见门上挂着的蝇拂，不敢进来。",
+   "hu": "Meglátta a légycsapót az ajtón, és nem mert bemenni.",
+   "zhf": "s01/082-zh.mp3",
+   "huf": "s01/082-hu.mp3"
+  },
+  {
+   "zh": "她站在门外，咬牙切齿。",
+   "hu": "Az ajtó előtt állt, és összeszorította a fogát.",
+   "zhf": "s01/083-zh.mp3",
+   "huf": "s01/083-hu.mp3"
+  },
+  {
+   "zh": "她站了很久，最后走了。",
+   "hu": "Sokáig állt ott, aztán végül távozott.",
+   "zhf": "s01/084-zh.mp3",
+   "huf": "s01/084-hu.mp3"
+  },
+  {
+   "zh": "没过多久，她又回来了。",
+   "hu": "Nem sokkal később visszajött.",
+   "zhf": "s01/085-zh.mp3",
+   "huf": "s01/085-hu.mp3"
+  },
+  {
+   "zh": "她骂道：“这个道士吓唬我！”",
+   "hu": "Így szidta: „Ez a szerzetes csak ijesztget!”",
+   "zhf": "s01/086-zh.mp3",
+   "huf": "s01/086-hu.mp3"
+  },
+  {
+   "zh": "“我难道吃了再吐出来吗？”",
+   "hu": "„Tényleg kiköpném, amit a számba vettem?”",
+   "zhf": "s01/087-zh.mp3",
+   "huf": "s01/087-hu.mp3"
+  },
+  {
+   "zh": "“我绝不回头！”",
+   "hu": "„Én nem hátrálok meg!”",
+   "zhf": "s01/088-zh.mp3",
+   "huf": "s01/088-hu.mp3"
+  },
+  {
+   "zh": "她一把抓过蝇拂，把它弄碎了。",
+   "hu": "Lerántotta a légycsapót, és összetörte.",
+   "zhf": "s01/089-zh.mp3",
+   "huf": "s01/089-hu.mp3"
+  },
+  {
+   "zh": "她把门砸坏，走了进来。",
+   "hu": "Betörte az ajtót, és bement.",
+   "zhf": "s01/090-zh.mp3",
+   "huf": "s01/090-hu.mp3"
+  },
+  {
+   "zh": "她径直爬上王生的床。",
+   "hu": "Egyenesen Wang Sheng ágyához mászott.",
+   "zhf": "s01/091-zh.mp3",
+   "huf": "s01/091-hu.mp3"
+  },
+  {
+   "zh": "她撕开王生的肚子。",
+   "hu": "Felhasította Wang Sheng hasát.",
+   "zhf": "s01/092-zh.mp3",
+   "huf": "s01/092-hu.mp3"
+  },
+  {
+   "zh": "她伸手掏出王生的心。",
+   "hu": "Kinyúlt, és kivette a szívét.",
+   "zhf": "s01/093-zh.mp3",
+   "huf": "s01/093-hu.mp3"
+  },
+  {
+   "zh": "她拿着王生的心走了。",
+   "hu": "A szívvel a kezében távozott.",
+   "zhf": "s01/094-zh.mp3",
+   "huf": "s01/094-hu.mp3"
+  },
+  {
+   "zh": "王生躺在床上，一动也不动。",
+   "hu": "Wang Sheng az ágyon feküdt, mozdulatlanul.",
+   "zhf": "s01/095-zh.mp3",
+   "huf": "s01/095-hu.mp3"
+  },
+  {
+   "zh": "妻子陈氏大叫起来。",
+   "hu": "Chen, a feleség, felsikoltott.",
+   "zhf": "s01/096-zh.mp3",
+   "huf": "s01/096-hu.mp3"
+  },
+  {
+   "zh": "丫鬟拿着灯跑进屋里。",
+   "hu": "A szolgálólány lámpával berohant a szobába.",
+   "zhf": "s01/097-zh.mp3",
+   "huf": "s01/097-hu.mp3"
+  },
+  {
+   "zh": "灯一照，王生已经死了。",
+   "hu": "A lámpa fényében kiderült, hogy Wang Sheng már halott.",
+   "zhf": "s01/098-zh.mp3",
+   "huf": "s01/098-hu.mp3"
+  },
+  {
+   "zh": "他的肚子裂开着。",
+   "hu": "Hasa felhasadt.",
+   "zhf": "s01/099-zh.mp3",
+   "huf": "s01/099-hu.mp3"
+  },
+  {
+   "zh": "血流得到处都是。",
+   "hu": "Vér borított mindent.",
+   "zhf": "s01/100-zh.mp3",
+   "huf": "s01/100-hu.mp3"
+  },
+  {
+   "zh": "陈氏吓坏了，不敢大声哭。",
+   "hu": "Chen nagyon megijedt, és nem mert hangosan sírni.",
+   "zhf": "s01/101-zh.mp3",
+   "huf": "s01/101-hu.mp3"
+  },
+  {
+   "zh": "她只是小声地流泪。",
+   "hu": "Csak halkan sírt tovább.",
+   "zhf": "s01/102-zh.mp3",
+   "huf": "s01/102-hu.mp3"
+  },
+  {
+   "zh": "第二天，她让王生的弟弟二郎去请道士。",
+   "hu": "Másnap megkérte Wang Sheng öccsét, Erlangot, hogy hozza el a szerzest.",
+   "zhf": "s01/103-zh.mp3",
+   "huf": "s01/103-hu.mp3"
+  },
+  {
+   "zh": "二郎是王生的亲弟弟。",
+   "hu": "Erlang Wang Sheng testvére volt.",
+   "zhf": "s01/104-zh.mp3",
+   "huf": "s01/104-hu.mp3"
+  },
+  {
+   "zh": "他马上出发，跑着去了。",
+   "hu": "Azonnal útnak indult, és elrohant.",
+   "zhf": "s01/105-zh.mp3",
+   "huf": "s01/105-hu.mp3"
+  },
+  {
+   "zh": "道士听了非常生气。",
+   "hu": "A szerzetes nagyon megharagudott, amint meghallotta.",
+   "zhf": "s01/106-zh.mp3",
+   "huf": "s01/106-hu.mp3"
+  },
+  {
+   "zh": "他说：“我本来可怜它。”",
+   "hu": "Azt mondta: „Szánalomra méltattam.",
+   "zhf": "s01/107-zh.mp3",
+   "huf": "s01/107-hu.mp3"
+  },
+  {
+   "zh": "“这个鬼东西竟敢这样！”",
+   "hu": "És ez a szörnyeteg mégis ezt merte tenni!”",
+   "zhf": "s01/108-zh.mp3",
+   "huf": "s01/108-hu.mp3"
+  },
+  {
+   "zh": "道士跟着二郎来到王生家。",
+   "hu": "A szerzetes Erlanggal együtt Wang Sheng házához ment.",
+   "zhf": "s01/109-zh.mp3",
+   "huf": "s01/109-hu.mp3"
+  },
+  {
+   "zh": "可是那个女人已经不见了。",
+   "hu": "De a nő már sehol sem volt.",
+   "zhf": "s01/110-zh.mp3",
+   "huf": "s01/110-hu.mp3"
+  },
+  {
+   "zh": "道士抬起头，向四周看了看。",
+   "hu": "A szerzetes felemelte a fejét, és körbenézett.",
+   "zhf": "s01/111-zh.mp3",
+   "huf": "s01/111-hu.mp3"
+  },
+  {
+   "zh": "他说：“还好，它跑得不远。”",
+   "hu": "Azt mondta: „Szerencsére nem messze menekült.”",
+   "zhf": "s01/112-zh.mp3",
+   "huf": "s01/112-hu.mp3"
+  },
+  {
+   "zh": "他问：“南边的院子是谁家的？”",
+   "hu": "Megkérdezte: „Kié a déli udvar?”",
+   "zhf": "s01/113-zh.mp3",
+   "huf": "s01/113-hu.mp3"
+  },
+  {
+   "zh": "二郎说：“那是我家的房子。”",
+   "hu": "Erlang azt mondta: „Az az én házam.”",
+   "zhf": "s01/114-zh.mp3",
+   "huf": "s01/114-hu.mp3"
+  },
+  {
+   "zh": "道士说：“妖精现在就在你家里。”",
+   "hu": "A szerzetes azt mondta: „A szörny most a te házadban van.”",
+   "zhf": "s01/115-zh.mp3",
+   "huf": "s01/115-hu.mp3"
+  },
+  {
+   "zh": "二郎很吃惊。",
+   "hu": "Erlang nagyon meglepődött.",
+   "zhf": "s01/116-zh.mp3",
+   "huf": "s01/116-hu.mp3"
+  },
+  {
+   "zh": "他说家里没有陌生人。",
+   "hu": "Azt mondta, nincs idegen a házukban.",
+   "zhf": "s01/117-zh.mp3",
+   "huf": "s01/117-hu.mp3"
+  },
+  {
+   "zh": "道士又问：“有没有一个不认识的人来过？”",
+   "hu": "A szerzetes megkérdezte: „Jött idegen ide?”",
+   "zhf": "s01/118-zh.mp3",
+   "huf": "s01/118-hu.mp3"
+  },
+  {
+   "zh": "二郎说：“我去了青帝庙，真的不知道。”",
+   "hu": "Erlang azt mondta: „Én a Qingdi-templomban voltam, tényleg nem tudom.”",
+   "zhf": "s01/119-zh.mp3",
+   "huf": "s01/119-hu.mp3"
+  },
+  {
+   "zh": "“我回家问问吧。”",
+   "hu": "„Haza megyek, megkérdezem.”",
+   "zhf": "s01/120-zh.mp3",
+   "huf": "s01/120-hu.mp3"
+  },
+  {
+   "zh": "他回家问了，很快就回来了。",
+   "hu": "Hazaért, mindent megkérdezett, és hamarosan visszajött.",
+   "zhf": "s01/121-zh.mp3",
+   "huf": "s01/121-hu.mp3"
+  },
+  {
+   "zh": "他说：“真的有。今天早上来了一个老妇人。”",
+   "hu": "Azt mondta: „Tényleg van ilyen. Ma reggel jött egy öregasszony.”",
+   "zhf": "s01/122-zh.mp3",
+   "huf": "s01/122-hu.mp3"
+  },
+  {
+   "zh": "“她想在我们家做工。”",
+   "hu": "„Azt mondta, nálunk dolgozna.”",
+   "zhf": "s01/123-zh.mp3",
+   "huf": "s01/123-hu.mp3"
+  },
+  {
+   "zh": "“我妻子留下了她，她现在还在家里。”",
+   "hu": "„A feleségem itt tartotta, most is itthon van.”",
+   "zhf": "s01/124-zh.mp3",
+   "huf": "s01/124-hu.mp3"
+  },
+  {
+   "zh": "道士说：“就是这个东西。”",
+   "hu": "A szerzetes azt mondta: „Ez az a lény.”",
+   "zhf": "s01/125-zh.mp3",
+   "huf": "s01/125-hu.mp3"
+  },
+  {
+   "zh": "于是大家一起去了南院。",
+   "hu": "Erre mindannyian a déli udvarra mentek.",
+   "zhf": "s01/126-zh.mp3",
+   "huf": "s01/126-hu.mp3"
+  },
+  {
+   "zh": "道士手里拿着一把木剑，站在院子中间。",
+   "hu": "A szerzetes fa karddal a kezében a udvar közepére állt.",
+   "zhf": "s01/127-zh.mp3",
+   "huf": "s01/127-hu.mp3"
+  },
+  {
+   "zh": "他大声喊：“恶鬼！”",
+   "hu": "Hangosan kiáltotta: „Rossz szellem!”",
+   "zhf": "s01/128-zh.mp3",
+   "huf": "s01/128-hu.mp3"
+  },
+  {
+   "zh": "“把我的蝇拂还给我！”",
+   "hu": "„Add vissza a légycsapómat!”",
+   "zhf": "s01/129-zh.mp3",
+   "huf": "s01/129-hu.mp3"
+  },
+  {
+   "zh": "老妇人在屋里，吓得脸都白了。",
+   "hu": "Az öregasszony a szobában fehér lett az ijedtségtől.",
+   "zhf": "s01/130-zh.mp3",
+   "huf": "s01/130-hu.mp3"
+  },
+  {
+   "zh": "她慌慌张张地跑出门，想逃走。",
+   "hu": "Riadtan kiszaladt az ajtón, hogy elmeneküljön.",
+   "zhf": "s01/131-zh.mp3",
+   "huf": "s01/131-hu.mp3"
+  },
+  {
+   "zh": "道士在后面追。",
+   "hu": "A szerzetes utána rohant.",
+   "zhf": "s01/132-zh.mp3",
+   "huf": "s01/132-hu.mp3"
+  },
+  {
+   "zh": "他一剑打在老妇人身上。",
+   "hu": "Egy csapást mért az öregasszonyra.",
+   "zhf": "s01/133-zh.mp3",
+   "huf": "s01/133-hu.mp3"
+  },
+  {
+   "zh": "老妇人摔倒了。",
+   "hu": "Az öregasszony a földre esett.",
+   "zhf": "s01/134-zh.mp3",
+   "huf": "s01/134-hu.mp3"
+  },
+  {
+   "zh": "她身上的人皮一下子裂开，掉了下来。",
+   "hu": "Az emberi bőr hirtelen szétszakadt és lehullott róla.",
+   "zhf": "s01/135-zh.mp3",
+   "huf": "s01/135-hu.mp3"
+  },
+  {
+   "zh": "她变成了一个可怕的恶鬼。",
+   "hu": "Egy szörnyű démonná változott.",
+   "zhf": "s01/136-zh.mp3",
+   "huf": "s01/136-hu.mp3"
+  },
+  {
+   "zh": "她躺在地上，像猪一样嚎叫。",
+   "hu": "A földön fekve, mint a disznó, ordított.",
+   "zhf": "s01/137-zh.mp3",
+   "huf": "s01/137-hu.mp3"
+  },
+  {
+   "zh": "道士用木剑砍下了她的头。",
+   "hu": "A szerzetes levágta a fejét a fa karddal.",
+   "zhf": "s01/138-zh.mp3",
+   "huf": "s01/138-hu.mp3"
+  },
+  {
+   "zh": "她的身体变成了一团浓烟。",
+   "hu": "A teste sűrű füstté változott.",
+   "zhf": "s01/139-zh.mp3",
+   "huf": "s01/139-hu.mp3"
+  },
+  {
+   "zh": "烟在地上堆成一堆。",
+   "hu": "A füst összegyűlt a földön.",
+   "zhf": "s01/140-zh.mp3",
+   "huf": "s01/140-hu.mp3"
+  },
+  {
+   "zh": "道士拿出一个葫芦，打开塞子。",
+   "hu": "A szerzetes elővett egy tököt, és kihúzta a dugóját.",
+   "zhf": "s01/141-zh.mp3",
+   "huf": "s01/141-hu.mp3"
+  },
+  {
+   "zh": "他把葫芦放进烟里。",
+   "hu": "A tököt a füstbe tartotta.",
+   "zhf": "s01/142-zh.mp3",
+   "huf": "s01/142-hu.mp3"
+  },
+  {
+   "zh": "只听见像吸气一样的声音。",
+   "hu": "Csak egy szíváshoz hasonló hang hallatszott.",
+   "zhf": "s01/143-zh.mp3",
+   "huf": "s01/143-hu.mp3"
+  },
+  {
+   "zh": "瞬间，烟全被吸进去了。",
+   "hu": "Egy szempillantás alatt a füst mind eltűnt.",
+   "zhf": "s01/144-zh.mp3",
+   "huf": "s01/144-hu.mp3"
+  },
+  {
+   "zh": "道士塞好葫芦，把它放进口袋。",
+   "hu": "A szerzetes bedugta a tököt, és zsebre tette.",
+   "zhf": "s01/145-zh.mp3",
+   "huf": "s01/145-hu.mp3"
+  },
+  {
+   "zh": "大家一起看那张人皮。",
+   "hu": "Mindannyian megnézték az emberi bőrt.",
+   "zhf": "s01/146-zh.mp3",
+   "huf": "s01/146-hu.mp3"
+  },
+  {
+   "zh": "眉毛、眼睛、手和脚，什么都有。",
+   "hu": "Szemöldök, szem, kéz és láb — minden megvolt rajta.",
+   "zhf": "s01/147-zh.mp3",
+   "huf": "s01/147-hu.mp3"
+  },
+  {
+   "zh": "这张人皮什么也不缺。",
+   "hu": "Semmije sem hiányzott ennek a bőrnek.",
+   "zhf": "s01/148-zh.mp3",
+   "huf": "s01/148-hu.mp3"
+  },
+  {
+   "zh": "道士把人皮卷起来，像卷一幅画。",
+   "hu": "A szerzetes feltekergette a bőrt, mint egy képet.",
+   "zhf": "s01/149-zh.mp3",
+   "huf": "s01/149-hu.mp3"
+  },
+  {
+   "zh": "卷的时候还发出声音。",
+   "hu": "Közben sercegő hang hallatszott.",
+   "zhf": "s01/150-zh.mp3",
+   "huf": "s01/150-hu.mp3"
+  },
+  {
+   "zh": "他也把人皮装进口袋。",
+   "hu": "A bőrt is betette a zsákjába.",
+   "zhf": "s01/151-zh.mp3",
+   "huf": "s01/151-hu.mp3"
+  },
+  {
+   "zh": "然后他向大家告辞，要走了。",
+   "hu": "Ezután elköszönt mindenkitől, és távozni készült.",
+   "zhf": "s01/152-zh.mp3",
+   "huf": "s01/152-hu.mp3"
+  },
+  {
+   "zh": "陈氏在门口迎接道士。",
+   "hu": "Chen a kapuban fogadta a szerzetest.",
+   "zhf": "s01/153-zh.mp3",
+   "huf": "s01/153-hu.mp3"
+  },
+  {
+   "zh": "她哭着求道士：“救救我的丈夫吧！”",
+   "hu": "Sírva könyörgött neki: „Mentsd meg a férjemet!”",
+   "zhf": "s01/154-zh.mp3",
+   "huf": "s01/154-hu.mp3"
+  },
+  {
+   "zh": "道士摇摇头，说自己做不到。",
+   "hu": "A szerzetes megrázta a fejét, mondta, hogy ő nem tudja.",
+   "zhf": "s01/155-zh.mp3",
+   "huf": "s01/155-hu.mp3"
+  },
+  {
+   "zh": "陈氏更伤心了，跪在地上不肯起来。",
+   "hu": "Chen még szomorúbb lett, és a földön maradt térdelve.",
+   "zhf": "s01/156-zh.mp3",
+   "huf": "s01/156-hu.mp3"
+  },
+  {
+   "zh": "道士想了一会儿，说：",
+   "hu": "A szerzetes egy kicsit gondolkodott, majd mondta:",
+   "zhf": "s01/157-zh.mp3",
+   "huf": "s01/157-hu.mp3"
+  },
+  {
+   "zh": "“我的法术很浅，真的不能让人死而复生。”",
+   "hu": "„A tudásom kevés, tényleg nem tudok feltámasztani senkit.”",
+   "zhf": "s01/158-zh.mp3",
+   "huf": "s01/158-hu.mp3"
+  },
+  {
+   "zh": "“不过，我可以告诉你一个人。”",
+   "hu": "„De megmutatok neked egy embert.”",
+   "zhf": "s01/159-zh.mp3",
+   "huf": "s01/159-hu.mp3"
+  },
+  {
+   "zh": "“他也许有办法，你去求他，一定有用。”",
+   "hu": "„Lehet, hogy ő tud segíteni; menj hozzá, és könyörögj, használni fog.”",
+   "zhf": "s01/160-zh.mp3",
+   "huf": "s01/160-hu.mp3"
+  },
+  {
+   "zh": "陈氏问：“是谁？”",
+   "hu": "Chen megkérdezte: „Ki az?”",
+   "zhf": "s01/161-zh.mp3",
+   "huf": "s01/161-hu.mp3"
+  },
+  {
+   "zh": "道士说：“市场上有个疯子。”",
+   "hu": "A szerzetes azt mondta: „A piacon van egy bolond.”",
+   "zhf": "s01/162-zh.mp3",
+   "huf": "s01/162-hu.mp3"
+  },
+  {
+   "zh": "“他常常躺在粪土里。”",
+   "hu": "„Gyakran fekszik a szemétben.”",
+   "zhf": "s01/163-zh.mp3",
+   "huf": "s01/163-hu.mp3"
+  },
+  {
+   "zh": "“你去找到他，好好哀求他。”",
+   "hu": "„Keresd meg, és könyörögj neki szívből.”",
+   "zhf": "s01/164-zh.mp3",
+   "huf": "s01/164-hu.mp3"
+  },
+  {
+   "zh": "“如果他侮辱你，你千万不要生气。”",
+   "hu": "„Ha megszégyenít, de kérlek, ne haragudj rá.”",
+   "zhf": "s01/165-zh.mp3",
+   "huf": "s01/165-hu.mp3"
+  },
+  {
+   "zh": "二郎也知道这个人。",
+   "hu": "Erlang is ismerte ezt az embert.",
+   "zhf": "s01/166-zh.mp3",
+   "huf": "s01/166-hu.mp3"
+  },
+  {
+   "zh": "他们告别道士。",
+   "hu": "Elköszöntek a szerzestől.",
+   "zhf": "s01/167-zh.mp3",
+   "huf": "s01/167-hu.mp3"
+  },
+  {
+   "zh": "二郎陪着嫂子陈氏，一起去了市场。",
+   "hu": "Erlang elkísérte sógornőjét, Chent, és együtt a piacra mentek.",
+   "zhf": "s01/168-zh.mp3",
+   "huf": "s01/168-hu.mp3"
+  },
+  {
+   "zh": "他们看见一个乞丐在路上疯疯癫癫地唱歌。",
+   "hu": "Láttak egy koldust az úton, aki őrjöngve énekelt.",
+   "zhf": "s01/169-zh.mp3",
+   "huf": "s01/169-hu.mp3"
+  },
+  {
+   "zh": "他的鼻涕流得很长。",
+   "hu": "Az orra csöpögött, méteres volt.",
+   "zhf": "s01/170-zh.mp3",
+   "huf": "s01/170-hu.mp3"
+  },
+  {
+   "zh": "他身上脏得没人敢靠近。",
+   "hu": "Annyira koszos volt, hogy senki nem mert közel menni.",
+   "zhf": "s01/171-zh.mp3",
+   "huf": "s01/171-hu.mp3"
+  },
+  {
+   "zh": "陈氏跪着向他爬过去。",
+   "hu": "Chen térdelt, és odamászott hozzá.",
+   "zhf": "s01/172-zh.mp3",
+   "huf": "s01/172-hu.mp3"
+  },
+  {
+   "zh": "乞丐笑着说：“美人，你喜欢我吗？”",
+   "hu": "A koldus nevetve mondta: „Szépség, szeretsz engem?”",
+   "zhf": "s01/173-zh.mp3",
+   "huf": "s01/173-hu.mp3"
+  },
+  {
+   "zh": "陈氏把丈夫的事告诉了他。",
+   "hu": "Chen elmondta neki, mi történt a férjével.",
+   "zhf": "s01/174-zh.mp3",
+   "huf": "s01/174-hu.mp3"
+  },
+  {
+   "zh": "她说：“求你救活他吧。”",
+   "hu": "Azt mondta: „Kérlek, támasszd fel.”",
+   "zhf": "s01/175-zh.mp3",
+   "huf": "s01/175-hu.mp3"
+  },
+  {
+   "zh": "乞丐又大笑起来。",
+   "hu": "A koldus újra hangosan felnevetett.",
+   "zhf": "s01/176-zh.mp3",
+   "huf": "s01/176-hu.mp3"
+  },
+  {
+   "zh": "他说：“天下男人都是丈夫。”",
+   "hu": "Azt mondta: „Minden férfi férj lehet.”",
+   "zhf": "s01/177-zh.mp3",
+   "huf": "s01/177-hu.mp3"
+  },
+  {
+   "zh": "“你救活他干什么？”",
+   "hu": "„Minek kelted életre?”",
+   "zhf": "s01/178-zh.mp3",
+   "huf": "s01/178-hu.mp3"
+  },
+  {
+   "zh": "陈氏还是苦苦哀求。",
+   "hu": "Chen továbbra is könyörgött.",
+   "zhf": "s01/179-zh.mp3",
+   "huf": "s01/179-hu.mp3"
+  },
+  {
+   "zh": "他生气地说：“真奇怪！”",
+   "hu": "Mérgesen azt mondta: „Milyen furcsa!”",
+   "zhf": "s01/180-zh.mp3",
+   "huf": "s01/180-hu.mp3"
+  },
+  {
+   "zh": "“人都死了，还来我这里要活命。”",
+   "hu": "„Halott az ember, és mégis tőlem kéri az életet.”",
+   "zhf": "s01/181-zh.mp3",
+   "huf": "s01/181-hu.mp3"
+  },
+  {
+   "zh": "“我是阎王爷吗？”",
+   "hu": "„Tényleg én vagyok a pokol ura?”",
+   "zhf": "s01/182-zh.mp3",
+   "huf": "s01/182-hu.mp3"
+  },
+  {
+   "zh": "他生气地用手里的棍子打陈氏。",
+   "hu": "Haragosan bottal ütötte Chent.",
+   "zhf": "s01/183-zh.mp3",
+   "huf": "s01/183-hu.mp3"
+  },
+  {
+   "zh": "陈氏忍着痛，让他打。",
+   "hu": "Chen elviselte a fájdalmat, és hagyta.",
+   "zhf": "s01/184-zh.mp3",
+   "huf": "s01/184-hu.mp3"
+  },
+  {
+   "zh": "看热闹的人渐渐围了过来。",
+   "hu": "Egyre több néző gyűlt köréjük.",
+   "zhf": "s01/185-zh.mp3",
+   "huf": "s01/185-hu.mp3"
+  },
+  {
+   "zh": "乞丐咳出一大口痰，抓在手里。",
+   "hu": "A koldus egy nagy adag köpetést köhögött ki, és a kezébe fogta.",
+   "zhf": "s01/186-zh.mp3",
+   "huf": "s01/186-hu.mp3"
+  },
+  {
+   "zh": "他把痰举到陈氏嘴边，说：“吃了它！”",
+   "hu": "Chen szája elé tartotta: „Edd meg!”",
+   "zhf": "s01/187-zh.mp3",
+   "huf": "s01/187-hu.mp3"
+  },
+  {
+   "zh": "陈氏的脸一下子红了。",
+   "hu": "Chen arca elvörösödött.",
+   "zhf": "s01/188-zh.mp3",
+   "huf": "s01/188-hu.mp3"
+  },
+  {
+   "zh": "她觉得很为难。",
+   "hu": "Nagyon kényelmetlenül érezte magát.",
+   "zhf": "s01/189-zh.mp3",
+   "huf": "s01/189-hu.mp3"
+  },
+  {
+   "zh": "她想起道士的嘱咐。",
+   "hu": "Eszébe jutott a szerzetes intése.",
+   "zhf": "s01/190-zh.mp3",
+   "huf": "s01/190-hu.mp3"
+  },
+  {
+   "zh": "于是她强忍着，把痰吃了下去。",
+   "hu": "Ezért erőltette, és lenyelte a köpetet.",
+   "zhf": "s01/191-zh.mp3",
+   "huf": "s01/191-hu.mp3"
+  },
+  {
+   "zh": "那口痰进了喉咙，硬硬的，像一团棉花。",
+   "hu": "A köpet a torkába ment, kemény volt, mint egy vatta.",
+   "zhf": "s01/192-zh.mp3",
+   "huf": "s01/192-hu.mp3"
+  },
+  {
+   "zh": "它咯噔咯噔地往下走。",
+   "hu": "Lefelé haladt, egyre lejjebb a nyelőcsövén.",
+   "zhf": "s01/193-zh.mp3",
+   "huf": "s01/193-hu.mp3"
+  },
+  {
+   "zh": "最后停在了她的胸口里。",
+   "hu": "Végül megállt a mellkasában.",
+   "zhf": "s01/194-zh.mp3",
+   "huf": "s01/194-hu.mp3"
+  },
+  {
+   "zh": "乞丐大笑说：“美人爱我啊！”",
+   "hu": "A koldus hangosan felnevetett: „A szépség szeret engem!”",
+   "zhf": "s01/195-zh.mp3",
+   "huf": "s01/195-hu.mp3"
+  },
+  {
+   "zh": "他站起来就走，再也不回头看。",
+   "hu": "Feltápult, és ment tovább, többé nem nézett vissza.",
+   "zhf": "s01/196-zh.mp3",
+   "huf": "s01/196-hu.mp3"
+  },
+  {
+   "zh": "陈氏在后面跟着他。",
+   "hu": "Chen utána ment.",
+   "zhf": "s01/197-zh.mp3",
+   "huf": "s01/197-hu.mp3"
+  },
+  {
+   "zh": "他走进了一座庙里。",
+   "hu": "Egy templomba lépett be.",
+   "zhf": "s01/198-zh.mp3",
+   "huf": "s01/198-hu.mp3"
+  },
+  {
+   "zh": "陈氏追进去找他。",
+   "hu": "Chen utána rohant, és kereste.",
+   "zhf": "s01/199-zh.mp3",
+   "huf": "s01/199-hu.mp3"
+  },
+  {
+   "zh": "可是怎么也找不到。",
+   "hu": "De sehol sem találta.",
+   "zhf": "s01/200-zh.mp3",
+   "huf": "s01/200-hu.mp3"
+  },
+  {
+   "zh": "她前前后后找了个遍。",
+   "hu": "Mindenhol kereste.",
+   "zhf": "s01/201-zh.mp3",
+   "huf": "s01/201-hu.mp3"
+  },
+  {
+   "zh": "可是一点线索也没有。",
+   "hu": "De semmilyen nyomra nem bukkant.",
+   "zhf": "s01/202-zh.mp3",
+   "huf": "s01/202-hu.mp3"
+  },
+  {
+   "zh": "她又惭愧又难过。",
+   "hu": "Szégyenkezett és szomorú volt.",
+   "zhf": "s01/203-zh.mp3",
+   "huf": "s01/203-hu.mp3"
+  },
+  {
+   "zh": "没有办法，她只好回家了。",
+   "hu": "Nem tehetett mást, hazament.",
+   "zhf": "s01/204-zh.mp3",
+   "huf": "s01/204-hu.mp3"
+  },
+  {
+   "zh": "陈氏很伤心，丈夫死得太惨了。",
+   "hu": "Chen nagyon szomorú volt, a férje halála túlságosan kegyetlen volt.",
+   "zhf": "s01/205-zh.mp3",
+   "huf": "s01/205-hu.mp3"
+  },
+  {
+   "zh": "她也很后悔，觉得自己受了羞辱。",
+   "hu": "Ugyanakkor szégyellte is magát, mert megalázták.",
+   "zhf": "s01/206-zh.mp3",
+   "huf": "s01/206-hu.mp3"
+  },
+  {
+   "zh": "她趴在地上大哭。",
+   "hu": "A földön fekve zokogott.",
+   "zhf": "s01/207-zh.mp3",
+   "huf": "s01/207-hu.mp3"
+  },
+  {
+   "zh": "她只想一死了之。",
+   "hu": "Csak meg akart halni.",
+   "zhf": "s01/208-zh.mp3",
+   "huf": "s01/208-hu.mp3"
+  },
+  {
+   "zh": "家里人站在旁边看。",
+   "hu": "A családtagok félre álltak, és nézték.",
+   "zhf": "s01/209-zh.mp3",
+   "huf": "s01/209-hu.mp3"
+  },
+  {
+   "zh": "没有一个人敢靠近。",
+   "hu": "Senki nem mert közel menni.",
+   "zhf": "s01/210-zh.mp3",
+   "huf": "s01/210-hu.mp3"
+  },
+  {
+   "zh": "陈氏抱着丈夫的尸体。",
+   "hu": "Chen átölelte férje holttestét.",
+   "zhf": "s01/211-zh.mp3",
+   "huf": "s01/211-hu.mp3"
+  },
+  {
+   "zh": "她把丈夫的肠子收好。",
+   "hu": "Rendezgette a férje beleit.",
+   "zhf": "s01/212-zh.mp3",
+   "huf": "s01/212-hu.mp3"
+  },
+  {
+   "zh": "她一边收拾一边哭。",
+   "hu": "Közben sírt.",
+   "zhf": "s01/213-zh.mp3",
+   "huf": "s01/213-hu.mp3"
+  },
+  {
+   "zh": "她哭到嗓子都哑了。",
+   "hu": "Annyira sírt, hogy elment a hangja.",
+   "zhf": "s01/214-zh.mp3",
+   "huf": "s01/214-hu.mp3"
+  },
+  {
+   "zh": "突然，她想吐。",
+   "hu": "Hirtelen hányinger tört rá.",
+   "zhf": "s01/215-zh.mp3",
+   "huf": "s01/215-hu.mp3"
+  },
+  {
+   "zh": "她觉得胸口里有个东西堵着。",
+   "hu": "Érezte, hogy valami van a mellkasában.",
+   "zhf": "s01/216-zh.mp3",
+   "huf": "s01/216-hu.mp3"
+  },
+  {
+   "zh": "那个东西一下子冲了出来。",
+   "hu": "A valami hirtelen kitört belőle.",
+   "zhf": "s01/217-zh.mp3",
+   "huf": "s01/217-hu.mp3"
+  },
+  {
+   "zh": "她还没来得及回头。",
+   "hu": "Még meg sem fordult.",
+   "zhf": "s01/218-zh.mp3",
+   "huf": "s01/218-hu.mp3"
+  },
+  {
+   "zh": "那个东西已经掉进了尸体的肚子里。",
+   "hu": "A valami már a holttest hasában volt.",
+   "zhf": "s01/219-zh.mp3",
+   "huf": "s01/219-hu.mp3"
+  },
+  {
+   "zh": "她吓了一跳，低头一看。",
+   "hu": "Megijedt, és lepillantott.",
+   "zhf": "s01/220-zh.mp3",
+   "huf": "s01/220-hu.mp3"
+  },
+  {
+   "zh": "那竟然是王生的心！",
+   "hu": "Az Wang Sheng szíve volt!",
+   "zhf": "s01/221-zh.mp3",
+   "huf": "s01/221-hu.mp3"
+  },
+  {
+   "zh": "心还在肚子里跳动。",
+   "hu": "A szív még mindig dobogott odabent.",
+   "zhf": "s01/222-zh.mp3",
+   "huf": "s01/222-hu.mp3"
+  },
+  {
+   "zh": "它还冒着热气，像烟一样。",
+   "hu": "Meleg gőz szállt fel belőle, mint a füst.",
+   "zhf": "s01/223-zh.mp3",
+   "huf": "s01/223-hu.mp3"
+  },
+  {
+   "zh": "陈氏非常吃惊。",
+   "hu": "Chen nagyon elcsodálkozott.",
+   "zhf": "s01/224-zh.mp3",
+   "huf": "s01/224-hu.mp3"
+  },
+  {
+   "zh": "她马上用两只手把伤口合上。",
+   "hu": "Azonnal két kézzel összefogta a sebet.",
+   "zhf": "s01/225-zh.mp3",
+   "huf": "s01/225-hu.mp3"
+  },
+  {
+   "zh": "她用力按住，不敢松手。",
+   "hu": "Erősen nyomta, nem mert elengedni.",
+   "zhf": "s01/226-zh.mp3",
+   "huf": "s01/226-hu.mp3"
+  },
+  {
+   "zh": "稍微一松，热气就从缝里冒出来。",
+   "hu": "Amint egy kicsit elernesztette, a gőz kiszökött a résen.",
+   "zhf": "s01/227-zh.mp3",
+   "huf": "s01/227-hu.mp3"
+  },
+  {
+   "zh": "她赶紧撕开绸布。",
+   "hu": "Sietve szétszakított egy selyemdarabot.",
+   "zhf": "s01/228-zh.mp3",
+   "huf": "s01/228-hu.mp3"
+  },
+  {
+   "zh": "她用绸布把伤口紧紧包扎起来。",
+   "hu": "És szorosan bekötötte vele a sebet.",
+   "zhf": "s01/229-zh.mp3",
+   "huf": "s01/229-hu.mp3"
+  },
+  {
+   "zh": "她用手抚摸着丈夫的身体。",
+   "hu": "Végigsimította férje testét.",
+   "zhf": "s01/230-zh.mp3",
+   "huf": "s01/230-hu.mp3"
+  },
+  {
+   "zh": "尸体慢慢变暖了。",
+   "hu": "A test fokozatosan felmelegedett.",
+   "zhf": "s01/231-zh.mp3",
+   "huf": "s01/231-hu.mp3"
+  },
+  {
+   "zh": "她给丈夫盖上被子。",
+   "hu": "Betakarta a férjét.",
+   "zhf": "s01/232-zh.mp3",
+   "huf": "s01/232-hu.mp3"
+  },
+  {
+   "zh": "半夜的时候，她又去看。",
+   "hu": "Éjfél körül újra megnézte.",
+   "zhf": "s01/233-zh.mp3",
+   "huf": "s01/233-hu.mp3"
+  },
+  {
+   "zh": "她看见丈夫有呼吸了。",
+   "hu": "Látta, hogy a férje lélegzik.",
+   "zhf": "s01/234-zh.mp3",
+   "huf": "s01/234-hu.mp3"
+  },
+  {
+   "zh": "到了天亮，他真的活过来了。",
+   "hu": "Hajnalra tényleg életre kelt.",
+   "zhf": "s01/235-zh.mp3",
+   "huf": "s01/235-hu.mp3"
+  },
+  {
+   "zh": "他说：“我好像做了一个梦。”",
+   "hu": "Azt mondta: „Mintha álmodtam volna.”",
+   "zhf": "s01/236-zh.mp3",
+   "huf": "s01/236-hu.mp3"
+  },
+  {
+   "zh": "“只是觉得肚子有点隐隐作痛。”",
+   "hu": "„Csak a hasam fájt kissé.”",
+   "zhf": "s01/237-zh.mp3",
+   "huf": "s01/237-hu.mp3"
+  },
+  {
+   "zh": "他们看他的伤口。",
+   "hu": "Megnézték a sebét.",
+   "zhf": "s01/238-zh.mp3",
+   "huf": "s01/238-hu.mp3"
+  },
+  {
+   "zh": "伤口结了痂，像铜钱一样大。",
+   "hu": "A seb begyógyult, egy rézérme nagyságú lett.",
+   "zhf": "s01/239-zh.mp3",
+   "huf": "s01/239-hu.mp3"
+  },
+  {
+   "zh": "没过多久，他完全好了。",
+   "hu": "Nem sokkal később teljesen rendbe jött.",
+   "zhf": "s01/240-zh.mp3",
+   "huf": "s01/240-hu.mp3"
+  },
+  {
+   "zh": "世上的人真糊涂啊。",
+   "hu": "Az emberek a világon valóban bolondok.",
+   "zhf": "s01/241-zh.mp3",
+   "huf": "s01/241-hu.mp3"
+  },
+  {
+   "zh": "明明是妖怪，他们却觉得美丽。",
+   "hu": "Nyilvánvaló szörnyetegnek látják szépnek.",
+   "zhf": "s01/242-zh.mp3",
+   "huf": "s01/242-hu.mp3"
+  },
+  {
+   "zh": "明明是真话，他们却说是假话。",
+   "hu": "Az igazat hazugságnak mondják.",
+   "zhf": "s01/243-zh.mp3",
+   "huf": "s01/243-hu.mp3"
+  },
+  {
+   "zh": "有的人贪图别人的美色。",
+   "hu": "Vannak, akik más szépségére pályáznak.",
+   "zhf": "s01/244-zh.mp3",
+   "huf": "s01/244-hu.mp3"
+  },
+  {
+   "zh": "结果，他的妻子也要吃别人的唾沫。",
+   "hu": "És végül a feleségének is mások nyálát kell megennie.",
+   "zhf": "s01/245-zh.mp3",
+   "huf": "s01/245-hu.mp3"
+  },
+  {
+   "zh": "老天爷的报应总会回来。",
+   "hu": "Az ég büntetése mindig visszatér.",
+   "zhf": "s01/246-zh.mp3",
+   "huf": "s01/246-hu.mp3"
+  },
+  {
+   "zh": "你怎么对别人，最后就会得到什么。",
+   "hu": "Amit másokkal teszel, azt kapod majd vissza.",
+   "zhf": "s01/247-zh.mp3",
+   "huf": "s01/247-hu.mp3"
+  },
+  {
+   "zh": "可是糊涂的人永远不明白。",
+   "hu": "De a bolondok sosem értik meg.",
+   "zhf": "s01/248-zh.mp3",
+   "huf": "s01/248-hu.mp3"
+  }
+ ],
+ "s02": [
+  {
+   "zh": "晋太元年间，武陵有一个人。",
+   "hu": "A Jin-dinasztia Taiyuan-korában élt egy wulingi ember.",
+   "zhf": "s02/000-zh.mp3",
+   "huf": "s02/000-hu.mp3"
+  },
+  {
+   "zh": "他是一个渔夫。",
+   "hu": "Ő halász volt.",
+   "zhf": "s02/001-zh.mp3",
+   "huf": "s02/001-hu.mp3"
+  },
+  {
+   "zh": "他每天去河里打鱼。",
+   "hu": "Minden nap kiment a folyóhoz halászni.",
+   "zhf": "s02/002-zh.mp3",
+   "huf": "s02/002-hu.mp3"
+  },
+  {
+   "zh": "打鱼就是他的工作。",
+   "hu": "A halászat volt a munkája.",
+   "zhf": "s02/003-zh.mp3",
+   "huf": "s02/003-hu.mp3"
+  },
+  {
+   "zh": "有一天，他划着小船，沿着一条小溪往前走。",
+   "hu": "Egy nap egy kicsi hajóval evezett egy patak mentén előre.",
+   "zhf": "s02/004-zh.mp3",
+   "huf": "s02/004-hu.mp3"
+  },
+  {
+   "zh": "他没有固定的目的地。",
+   "hu": "Nem volt kitűzött célja.",
+   "zhf": "s02/005-zh.mp3",
+   "huf": "s02/005-hu.mp3"
+  },
+  {
+   "zh": "他划了很久很久。",
+   "hu": "Nagyon sokáig evezett.",
+   "zhf": "s02/006-zh.mp3",
+   "huf": "s02/006-hu.mp3"
+  },
+  {
+   "zh": "他忘了路有多远。",
+   "hu": "Elfelejtette, milyen messze jár.",
+   "zhf": "s02/007-zh.mp3",
+   "huf": "s02/007-hu.mp3"
+  },
+  {
+   "zh": "他也不管自己走到了哪里。",
+   "hu": "Az sem érdekelte, hová jutott.",
+   "zhf": "s02/008-zh.mp3",
+   "huf": "s02/008-hu.mp3"
+  },
+  {
+   "zh": "忽然，他看见了一片桃树林。",
+   "hu": "Hirtelen egy barackfa-ligetet látott.",
+   "zhf": "s02/009-zh.mp3",
+   "huf": "s02/009-hu.mp3"
+  },
+  {
+   "zh": "桃树长在小溪的两岸。",
+   "hu": "A barackfák a patak két partján nőttek.",
+   "zhf": "s02/010-zh.mp3",
+   "huf": "s02/010-hu.mp3"
+  },
+  {
+   "zh": "林子有几百步那么长。",
+   "hu": "Az erdő több száz lépésnyi hosszú volt.",
+   "zhf": "s02/011-zh.mp3",
+   "huf": "s02/011-hu.mp3"
+  },
+  {
+   "zh": "树上开满了花，粉红粉红的。",
+   "hu": "A fákon virágok nyíltak, rózsaszínek.",
+   "zhf": "s02/012-zh.mp3",
+   "huf": "s02/012-hu.mp3"
+  },
+  {
+   "zh": "林子里没有别的树。",
+   "hu": "Az erdőben nem volt más fa.",
+   "zhf": "s02/013-zh.mp3",
+   "huf": "s02/013-hu.mp3"
+  },
+  {
+   "zh": "岸边长着又香又好看的草。",
+   "hu": "A parton illatos, szép fű nőtt.",
+   "zhf": "s02/014-zh.mp3",
+   "huf": "s02/014-hu.mp3"
+  },
+  {
+   "zh": "花瓣从树上落了下来。",
+   "hu": "A szirmok lehullottak a fákról.",
+   "zhf": "s02/015-zh.mp3",
+   "huf": "s02/015-hu.mp3"
+  },
+  {
+   "zh": "落下的花瓣铺满了地面。",
+   "hu": "A lehullott szirmok beborították a földet.",
+   "zhf": "s02/016-zh.mp3",
+   "huf": "s02/016-hu.mp3"
+  },
+  {
+   "zh": "这里又香又美。",
+   "hu": "Itt minden illatos és szép volt.",
+   "zhf": "s02/017-zh.mp3",
+   "huf": "s02/017-hu.mp3"
+  },
+  {
+   "zh": "渔人从来没有见过这么美的地方。",
+   "hu": "A halász még soha nem látott ilyen szép helyet.",
+   "zhf": "s02/018-zh.mp3",
+   "huf": "s02/018-hu.mp3"
+  },
+  {
+   "zh": "他非常吃惊。",
+   "hu": "Nagyon meglepődött.",
+   "zhf": "s02/019-zh.mp3",
+   "huf": "s02/019-hu.mp3"
+  },
+  {
+   "zh": "他觉得很奇怪，也很喜欢这里。",
+   "hu": "Furcsának találta, de tetszett is neki.",
+   "zhf": "s02/020-zh.mp3",
+   "huf": "s02/020-hu.mp3"
+  },
+  {
+   "zh": "他继续往前划船。",
+   "hu": "Tovább evezett előre.",
+   "zhf": "s02/021-zh.mp3",
+   "huf": "s02/021-hu.mp3"
+  },
+  {
+   "zh": "他想看看这片桃树林到哪里才是尽头。",
+   "hu": "Meg akarta nézni, hol ér véget az erdő.",
+   "zhf": "s02/022-zh.mp3",
+   "huf": "s02/022-hu.mp3"
+  },
+  {
+   "zh": "走着走着，桃树林到了头。",
+   "hu": "Ahogy haladt, az erdőnek egyszer csak vége szakadt.",
+   "zhf": "s02/023-zh.mp3",
+   "huf": "s02/023-hu.mp3"
+  },
+  {
+   "zh": "林子的尽头，正是小溪的源头。",
+   "hu": "Az erdő végén volt a patak forrása.",
+   "zhf": "s02/024-zh.mp3",
+   "huf": "s02/024-hu.mp3"
+  },
+  {
+   "zh": "那里有一座山。",
+   "hu": "Ott egy hegy volt.",
+   "zhf": "s02/025-zh.mp3",
+   "huf": "s02/025-hu.mp3"
+  },
+  {
+   "zh": "山上有一个小小的洞口。",
+   "hu": "A hegyen egy kicsi bejárat volt.",
+   "zhf": "s02/026-zh.mp3",
+   "huf": "s02/026-hu.mp3"
+  },
+  {
+   "zh": "洞口里好像有一点亮光。",
+   "hu": "A bejáratban mintha egy kis fény lett volna.",
+   "zhf": "s02/027-zh.mp3",
+   "huf": "s02/027-hu.mp3"
+  },
+  {
+   "zh": "渔人把船停在岸边。",
+   "hu": "A halász a parton hagyta a hajóját.",
+   "zhf": "s02/028-zh.mp3",
+   "huf": "s02/028-hu.mp3"
+  },
+  {
+   "zh": "他从那个洞口走了进去。",
+   "hu": "A bejáraton át bement.",
+   "zhf": "s02/029-zh.mp3",
+   "huf": "s02/029-hu.mp3"
+  },
+  {
+   "zh": "刚开始，洞里非常窄。",
+   "hu": "Eleinte nagyon szűk volt a járat.",
+   "zhf": "s02/030-zh.mp3",
+   "huf": "s02/030-hu.mp3"
+  },
+  {
+   "zh": "一次只能通过一个人。",
+   "hu": "Egyszerre csak egy ember fért át rajta.",
+   "zhf": "s02/031-zh.mp3",
+   "huf": "s02/031-hu.mp3"
+  },
+  {
+   "zh": "他又往前走了几十步。",
+   "hu": "Még néhány tucat lépést tett előre.",
+   "zhf": "s02/032-zh.mp3",
+   "huf": "s02/032-hu.mp3"
+  },
+  {
+   "zh": "眼前忽然变得又宽阔又明亮。",
+   "hu": "Hirtelen tágas és világos lett előtte.",
+   "zhf": "s02/033-zh.mp3",
+   "huf": "s02/033-hu.mp3"
+  },
+  {
+   "zh": "这里非常明亮，一点也不黑。",
+   "hu": "Itt nagyon világos volt, egyáltalán nem sötét.",
+   "zhf": "s02/034-zh.mp3",
+   "huf": "s02/034-hu.mp3"
+  },
+  {
+   "zh": "里面是一片平坦开阔的土地。",
+   "hu": "Bent egy sík, tágas földterület volt.",
+   "zhf": "s02/035-zh.mp3",
+   "huf": "s02/035-hu.mp3"
+  },
+  {
+   "zh": "有房子，盖得整整齐齐。",
+   "hu": "Házak álltak ott, szépen elrendezve.",
+   "zhf": "s02/036-zh.mp3",
+   "huf": "s02/036-hu.mp3"
+  },
+  {
+   "zh": "有肥沃的田地。",
+   "hu": "Termékeny földek voltak.",
+   "zhf": "s02/037-zh.mp3",
+   "huf": "s02/037-hu.mp3"
+  },
+  {
+   "zh": "有美丽的池塘。",
+   "hu": "Szép tavacskák is voltak.",
+   "zhf": "s02/038-zh.mp3",
+   "huf": "s02/038-hu.mp3"
+  },
+  {
+   "zh": "田地周围种着桑树和竹子。",
+   "hu": "A földek körül eperfák és bambuszok nőttek.",
+   "zhf": "s02/039-zh.mp3",
+   "huf": "s02/039-hu.mp3"
+  },
+  {
+   "zh": "田间的小路纵横交错。",
+   "hu": "A földközi ösvények keresztezték egymást.",
+   "zhf": "s02/040-zh.mp3",
+   "huf": "s02/040-hu.mp3"
+  },
+  {
+   "zh": "到处都能听到鸡叫和狗叫。",
+   "hu": "Mindenhol hallatszott a tyúkok és kutyák hangja.",
+   "zhf": "s02/041-zh.mp3",
+   "huf": "s02/041-hu.mp3"
+  },
+  {
+   "zh": "这是一个很大的村子。",
+   "hu": "Ez egy nagy falu volt.",
+   "zhf": "s02/042-zh.mp3",
+   "huf": "s02/042-hu.mp3"
+  },
+  {
+   "zh": "村里的人来来往往。",
+   "hu": "A falubeliek jöttek-mentek.",
+   "zhf": "s02/043-zh.mp3",
+   "huf": "s02/043-hu.mp3"
+  },
+  {
+   "zh": "他们都在地里干活。",
+   "hu": "Mindannyian a földeken dolgoztak.",
+   "zhf": "s02/044-zh.mp3",
+   "huf": "s02/044-hu.mp3"
+  },
+  {
+   "zh": "男人和女人穿的衣服，跟外面的人完全一样。",
+   "hu": "A férfiak és nők ruhája ugyanolyan volt, mint a kívülről jövőké.",
+   "zhf": "s02/045-zh.mp3",
+   "huf": "s02/045-hu.mp3"
+  },
+  {
+   "zh": "老人和小孩都很快乐。",
+   "hu": "Az öregek és a gyerekek is boldogok voltak.",
+   "zhf": "s02/046-zh.mp3",
+   "huf": "s02/046-hu.mp3"
+  },
+  {
+   "zh": "每个人都高高兴兴的。",
+   "hu": "Mindenki vidám volt.",
+   "zhf": "s02/047-zh.mp3",
+   "huf": "s02/047-hu.mp3"
+  },
+  {
+   "zh": "他们看起来生活得很幸福。",
+   "hu": "Úgy tűnt, boldogan élnek.",
+   "zhf": "s02/048-zh.mp3",
+   "huf": "s02/048-hu.mp3"
+  },
+  {
+   "zh": "他们看见了渔人，都大吃一惊。",
+   "hu": "Amikor meglátták a halászt, mind nagyon meglepődtek.",
+   "zhf": "s02/049-zh.mp3",
+   "huf": "s02/049-hu.mp3"
+  },
+  {
+   "zh": "渔人也吓了一跳。",
+   "hu": "A halászt is megijesztette.",
+   "zhf": "s02/050-zh.mp3",
+   "huf": "s02/050-hu.mp3"
+  },
+  {
+   "zh": "有人问他：“你是从哪里来的？”",
+   "hu": "Valaki megkérdezte tőle: „Honnan jöttél?”",
+   "zhf": "s02/051-zh.mp3",
+   "huf": "s02/051-hu.mp3"
+  },
+  {
+   "zh": "渔人一一回答了他们。",
+   "hu": "A halász sorban mindenkinek válaszolt.",
+   "zhf": "s02/052-zh.mp3",
+   "huf": "s02/052-hu.mp3"
+  },
+  {
+   "zh": "他们就请渔人到自己家里去。",
+   "hu": "Meghívták a halászt a saját házukba.",
+   "zhf": "s02/053-zh.mp3",
+   "huf": "s02/053-hu.mp3"
+  },
+  {
+   "zh": "主人摆上了酒。",
+   "hu": "A gazda bort tett az asztalra.",
+   "zhf": "s02/054-zh.mp3",
+   "huf": "s02/054-hu.mp3"
+  },
+  {
+   "zh": "他们还杀了鸡，做了饭。",
+   "hu": "Csirkét vágtak, és ételt készítettek.",
+   "zhf": "s02/055-zh.mp3",
+   "huf": "s02/055-hu.mp3"
+  },
+  {
+   "zh": "村里的人听说来了一个外人。",
+   "hu": "A falubeliek meghallották, hogy egy idegen jött.",
+   "zhf": "s02/056-zh.mp3",
+   "huf": "s02/056-hu.mp3"
+  },
+  {
+   "zh": "他们都跑来问候他。",
+   "hu": "Mindannyian odafutottak köszönni neki.",
+   "zhf": "s02/057-zh.mp3",
+   "huf": "s02/057-hu.mp3"
+  },
+  {
+   "zh": "大家都想认识这位客人。",
+   "hu": "Mindenki meg akarta ismerni a vendéget.",
+   "zhf": "s02/058-zh.mp3",
+   "huf": "s02/058-hu.mp3"
+  },
+  {
+   "zh": "他们对渔人说。",
+   "hu": "A falubeliek ezt mondták a halásznak.",
+   "zhf": "s02/059-zh.mp3",
+   "huf": "s02/059-hu.mp3"
+  },
+  {
+   "zh": "“我们的祖先为了躲避秦朝的战乱，来到了这里。”",
+   "hu": "„Őseink a Csín-dinasztia háborúi elől menekülve ide kerültek.”",
+   "zhf": "s02/060-zh.mp3",
+   "huf": "s02/060-hu.mp3"
+  },
+  {
+   "zh": "他们带着妻子、孩子和同乡，一起搬进了这个村子。",
+   "hu": "Feleségeikkel, gyerekeikkel és hazársaikkal együtt ide költöztek.",
+   "zhf": "s02/061-zh.mp3",
+   "huf": "s02/061-hu.mp3"
+  },
+  {
+   "zh": "从那以后，他们再也没有出去过。",
+   "hu": "Azóta többé soha nem mentek ki.",
+   "zhf": "s02/062-zh.mp3",
+   "huf": "s02/062-hu.mp3"
+  },
+  {
+   "zh": "他们一直住在这个与世隔绝的地方。",
+   "hu": "Ebben az elszigetelt helyen laktak mindvégig.",
+   "zhf": "s02/063-zh.mp3",
+   "huf": "s02/063-hu.mp3"
+  },
+  {
+   "zh": "他们和外面的人断了来往。",
+   "hu": "Megszakadt a kapcsolatuk a külvilággal.",
+   "zhf": "s02/064-zh.mp3",
+   "huf": "s02/064-hu.mp3"
+  },
+  {
+   "zh": "他们也没有见过一个外人。",
+   "hu": "Egy idegent sem láttak azóta.",
+   "zhf": "s02/065-zh.mp3",
+   "huf": "s02/065-hu.mp3"
+  },
+  {
+   "zh": "他们不知道外面后来变成了什么样子。",
+   "hu": "Nem tudták, mivé lett kint a világ.",
+   "zhf": "s02/066-zh.mp3",
+   "huf": "s02/066-hu.mp3"
+  },
+  {
+   "zh": "他们问渔人：“现在是哪一个朝代？”",
+   "hu": "Megkérdezték a halásztól: „Melyik dinasztia van most?”",
+   "zhf": "s02/067-zh.mp3",
+   "huf": "s02/067-hu.mp3"
+  },
+  {
+   "zh": "他们竟然不知道有汉朝。",
+   "hu": "Még a Han-dinasztiáról sem tudtak.",
+   "zhf": "s02/068-zh.mp3",
+   "huf": "s02/068-hu.mp3"
+  },
+  {
+   "zh": "就更不用说魏朝和晋朝了。",
+   "hu": "Arról pedig, hogy Wei és Jin is volt, még csak nem is hallottak.",
+   "zhf": "s02/069-zh.mp3",
+   "huf": "s02/069-hu.mp3"
+  },
+  {
+   "zh": "渔人把自己知道的事情一件一件地告诉他们。",
+   "hu": "A halász egyenként elmondta nekik mindazt, amit tudott.",
+   "zhf": "s02/070-zh.mp3",
+   "huf": "s02/070-hu.mp3"
+  },
+  {
+   "zh": "他讲了外面发生的许多大事。",
+   "hu": "Sok fontos eseményt mesélt el a külvilágból.",
+   "zhf": "s02/071-zh.mp3",
+   "huf": "s02/071-hu.mp3"
+  },
+  {
+   "zh": "他们从来没有听说过这些事。",
+   "hu": "Ilyesmiről még soha nem hallottak.",
+   "zhf": "s02/072-zh.mp3",
+   "huf": "s02/072-hu.mp3"
+  },
+  {
+   "zh": "他们听了，都感叹不已。",
+   "hu": "Hallgatva mindannyian sóhajtoztak.",
+   "zhf": "s02/073-zh.mp3",
+   "huf": "s02/073-hu.mp3"
+  },
+  {
+   "zh": "他们觉得又惊讶，又惋惜。",
+   "hu": "Egyszerre csodálkoztak és sajnálták.",
+   "zhf": "s02/074-zh.mp3",
+   "huf": "s02/074-hu.mp3"
+  },
+  {
+   "zh": "村里其他的人又请渔人到自己家里去。",
+   "hu": "A falu többi lakója is meghívta a halászt.",
+   "zhf": "s02/075-zh.mp3",
+   "huf": "s02/075-hu.mp3"
+  },
+  {
+   "zh": "每家都拿出了酒和饭菜。",
+   "hu": "Minden háznál bor és étel került az asztalra.",
+   "zhf": "s02/076-zh.mp3",
+   "huf": "s02/076-hu.mp3"
+  },
+  {
+   "zh": "大家对渔人都很友好。",
+   "hu": "Mindenki barátságos volt vele.",
+   "zhf": "s02/077-zh.mp3",
+   "huf": "s02/077-hu.mp3"
+  },
+  {
+   "zh": "渔人在村子里住了几天。",
+   "hu": "A halász néhány napot töltött a faluban.",
+   "zhf": "s02/078-zh.mp3",
+   "huf": "s02/078-hu.mp3"
+  },
+  {
+   "zh": "然后，他向大家告辞，准备离开。",
+   "hu": "Aztán elbúcsúzott mindenkitől, és készült távozni.",
+   "zhf": "s02/079-zh.mp3",
+   "huf": "s02/079-hu.mp3"
+  },
+  {
+   "zh": "村里人对他说。",
+   "hu": "A falubeliek ezt mondták neki.",
+   "zhf": "s02/080-zh.mp3",
+   "huf": "s02/080-hu.mp3"
+  },
+  {
+   "zh": "“这里的事，请不要告诉外面的人。”",
+   "hu": "„Kérlek, ne mondd el kintieknek, mi van itt.”",
+   "zhf": "s02/081-zh.mp3",
+   "huf": "s02/081-hu.mp3"
+  },
+  {
+   "zh": "渔人答应了。",
+   "hu": "A halász megígérte.",
+   "zhf": "s02/082-zh.mp3",
+   "huf": "s02/082-hu.mp3"
+  },
+  {
+   "zh": "渔人走出洞口，找到了自己的船。",
+   "hu": "A halász kijött a bejáraton, és megtalálta a hajóját.",
+   "zhf": "s02/083-zh.mp3",
+   "huf": "s02/083-hu.mp3"
+  },
+  {
+   "zh": "他沿着来时的路往回划。",
+   "hu": "Azon az úton evezett vissza, amerre jött.",
+   "zhf": "s02/084-zh.mp3",
+   "huf": "s02/084-hu.mp3"
+  },
+  {
+   "zh": "一路上，他到处做上记号。",
+   "hu": "Útközben mindenhol jeleket tett.",
+   "zhf": "s02/085-zh.mp3",
+   "huf": "s02/085-hu.mp3"
+  },
+  {
+   "zh": "他想下次还能找到这个地方。",
+   "hu": "Azt akarta, hogy legközelebb is megtalálja ezt a helyet.",
+   "zhf": "s02/086-zh.mp3",
+   "huf": "s02/086-hu.mp3"
+  },
+  {
+   "zh": "回到武陵郡城，渔人去见太守。",
+   "hu": "Visszatérve Wuling városába, a halász a helytartóhoz ment.",
+   "zhf": "s02/087-zh.mp3",
+   "huf": "s02/087-hu.mp3"
+  },
+  {
+   "zh": "他把这件事报告给太守。",
+   "hu": "Elmondta a történetet a helytartónak.",
+   "zhf": "s02/088-zh.mp3",
+   "huf": "s02/088-hu.mp3"
+  },
+  {
+   "zh": "太守听了，马上派人跟他一起去。",
+   "hu": "A helytartó meghallgatta, és azonnal embereket küldött vele.",
+   "zhf": "s02/089-zh.mp3",
+   "huf": "s02/089-hu.mp3"
+  },
+  {
+   "zh": "他们沿着原路去找。",
+   "hu": "Az eredeti úton indultak keresni.",
+   "zhf": "s02/090-zh.mp3",
+   "huf": "s02/090-hu.mp3"
+  },
+  {
+   "zh": "他们想找渔人做的那些记号。",
+   "hu": "Meg akarták találni a halász jeleit.",
+   "zhf": "s02/091-zh.mp3",
+   "huf": "s02/091-hu.mp3"
+  },
+  {
+   "zh": "可是他们迷了路。",
+   "hu": "De eltévedtek.",
+   "zhf": "s02/092-zh.mp3",
+   "huf": "s02/092-hu.mp3"
+  },
+  {
+   "zh": "怎么也找不到原来的路了。",
+   "hu": "Hiába keresték, az eredeti utat nem találták meg.",
+   "zhf": "s02/093-zh.mp3",
+   "huf": "s02/093-hu.mp3"
+  },
+  {
+   "zh": "最后，他们没有找到那个地方。",
+   "hu": "Végül nem találták meg a helyet.",
+   "zhf": "s02/094-zh.mp3",
+   "huf": "s02/094-hu.mp3"
+  },
+  {
+   "zh": "南阳有一个人，叫刘子骥。",
+   "hu": "Nanyangban élt egy Liu Zǐjì nevű ember.",
+   "zhf": "s02/095-zh.mp3",
+   "huf": "s02/095-hu.mp3"
+  },
+  {
+   "zh": "他是一个品德高尚的读书人。",
+   "hu": "Egy nemeslelkű, művelt ember volt.",
+   "zhf": "s02/096-zh.mp3",
+   "huf": "s02/096-hu.mp3"
+  },
+  {
+   "zh": "他听说了桃花源的事。",
+   "hu": "Meghallotta a Barackvirág-forrás történetét.",
+   "zhf": "s02/097-zh.mp3",
+   "huf": "s02/097-hu.mp3"
+  },
+  {
+   "zh": "他非常高兴，马上动身去寻找。",
+   "hu": "Nagyon megörvendezett, és azonnal útra kelt, hogy megkeresse.",
+   "zhf": "s02/098-zh.mp3",
+   "huf": "s02/098-hu.mp3"
+  },
+  {
+   "zh": "可是他找了很久，也没有找到。",
+   "hu": "De sokáig kereste, és nem találta meg.",
+   "zhf": "s02/099-zh.mp3",
+   "huf": "s02/099-hu.mp3"
+  },
+  {
+   "zh": "不久，他就生了病。",
+   "hu": "Nem sokkal rá megbetegedett.",
+   "zhf": "s02/100-zh.mp3",
+   "huf": "s02/100-hu.mp3"
+  },
+  {
+   "zh": "后来，他病死了。",
+   "hu": "Később a betegségben meghalt.",
+   "zhf": "s02/101-zh.mp3",
+   "huf": "s02/101-hu.mp3"
+  },
+  {
+   "zh": "从那以后，再也没有人去寻找桃花源了。",
+   "hu": "Azóta többé senki sem kereste a Barackvirág-forrást.",
+   "zhf": "s02/102-zh.mp3",
+   "huf": "s02/102-hu.mp3"
   }
  ]
 }
