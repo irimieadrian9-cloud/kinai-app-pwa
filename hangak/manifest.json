@@ -1,0 +1,947 @@
+{
+ "_meta": {
+  "generator": "tools/gen_hangak.py",
+  "voices": {
+   "A": {
+    "zh": "zh-CN-XiaoxiaoNeural",
+    "hu": "hu-HU-NoemiNeural"
+   },
+   "B": {
+    "zh": "zh-CN-YunxiNeural",
+    "hu": "hu-HU-TamasNeural"
+   }
+  },
+  "dialogues": 21,
+  "lines": 148
+ },
+ "d01": [
+  {
+   "zh": "老板，来一个煎饼果子。",
+   "hu": "„Uram, egy jianbing guozi-t kérek.”",
+   "zhf": "d01/000-zh.mp3",
+   "huf": "d01/000-hu.mp3"
+  },
+  {
+   "zh": "好嘞，要鸡蛋吗？",
+   "hu": "„Rendben, kérsz tojást?”",
+   "zhf": "d01/001-zh.mp3",
+   "huf": "d01/001-hu.mp3"
+  },
+  {
+   "zh": "要，再加点辣条。",
+   "hu": "„Kérek, és tegyél rá egy kis csípős utcai nassolót is.”",
+   "zhf": "d01/002-zh.mp3",
+   "huf": "d01/002-hu.mp3"
+  },
+  {
+   "zh": "好，一共八块。",
+   "hu": "„Rendben, összesen nyolc kuai.”",
+   "zhf": "d01/003-zh.mp3",
+   "huf": "d01/003-hu.mp3"
+  },
+  {
+   "zh": "我扫这个码付钱。",
+   "hu": "„A kóddal fizetek.”",
+   "zhf": "d01/004-zh.mp3",
+   "huf": "d01/004-hu.mp3"
+  },
+  {
+   "zh": "好了，拿好，小心烫。",
+   "hu": "„Kész, fogd, vigyázz, forró!”",
+   "zhf": "d01/005-zh.mp3",
+   "huf": "d01/005-hu.mp3"
+  }
+ ],
+ "d02": [
+  {
+   "zh": "请问，去西单坐几号线？",
+   "hu": "„Elnézést, melyik vonallal megyek Xidanba?”",
+   "zhf": "d02/000-zh.mp3",
+   "huf": "d02/000-hu.mp3"
+  },
+  {
+   "zh": "坐一号线，前面就是入口。",
+   "hu": "„Az egyes vonallal, a bejárat ott van előbbre.”",
+   "zhf": "d02/001-zh.mp3",
+   "huf": "d02/001-hu.mp3"
+  },
+  {
+   "zh": "到那儿要多长时间？",
+   "hu": "„Mennyi idő odáig?”",
+   "zhf": "d02/002-zh.mp3",
+   "huf": "d02/002-hu.mp3"
+  },
+  {
+   "zh": "大概二十分钟。",
+   "hu": "„Kb. húsz perc.”",
+   "zhf": "d02/003-zh.mp3",
+   "huf": "d02/003-hu.mp3"
+  },
+  {
+   "zh": "谢谢！",
+   "hu": "„Köszönöm!”",
+   "zhf": "d02/004-zh.mp3",
+   "huf": "d02/004-hu.mp3"
+  }
+ ],
+ "d03": [
+  {
+   "zh": "你好，我要一杯美式。",
+   "hu": "„Szia, egy Americano-t kérek.”",
+   "zhf": "d03/000-zh.mp3",
+   "huf": "d03/000-hu.mp3"
+  },
+  {
+   "zh": "冰的还是热的？",
+   "hu": "„Jegeset vagy forrót?”",
+   "zhf": "d03/001-zh.mp3",
+   "huf": "d03/001-hu.mp3"
+  },
+  {
+   "zh": "冰的，少冰。",
+   "hu": "„Jegeset, kevés jéggel.”",
+   "zhf": "d03/002-zh.mp3",
+   "huf": "d03/002-hu.mp3"
+  },
+  {
+   "zh": "好的，中杯还是大杯？",
+   "hu": "„Rendben, közepeset vagy nagyot?”",
+   "zhf": "d03/003-zh.mp3",
+   "huf": "d03/003-hu.mp3"
+  },
+  {
+   "zh": "中杯，一共多少钱？",
+   "hu": "„Közepeset. Mennyi az összesen?”",
+   "zhf": "d03/004-zh.mp3",
+   "huf": "d03/004-hu.mp3"
+  },
+  {
+   "zh": "二十八块。",
+   "hu": "„Huszonnyolc kuai.”",
+   "zhf": "d03/005-zh.mp3",
+   "huf": "d03/005-hu.mp3"
+  }
+ ],
+ "d04": [
+  {
+   "zh": "我回来了，你吃饭了吗？",
+   "hu": "„Itt vagyok, már ettél?”",
+   "zhf": "d04/000-zh.mp3",
+   "huf": "d04/000-hu.mp3"
+  },
+  {
+   "zh": "还没呢，我点个外卖吧。",
+   "hu": "„Még nem, rendelek kaját.”",
+   "zhf": "d04/001-zh.mp3",
+   "huf": "d04/001-hu.mp3"
+  },
+  {
+   "zh": "别点了，楼下有家面馆。",
+   "hu": "„Ne rendelj, lent van egy tésztás hely.”",
+   "zhf": "d04/002-zh.mp3",
+   "huf": "d04/002-hu.mp3"
+  },
+  {
+   "zh": "好啊，我先洗个手。",
+   "hu": "„Rendben, előbb kezet mosok.”",
+   "zhf": "d04/003-zh.mp3",
+   "huf": "d04/003-hu.mp3"
+  },
+  {
+   "zh": "十分钟后走。",
+   "hu": "„Tíz perc múlva indulunk.”",
+   "zhf": "d04/004-zh.mp3",
+   "huf": "d04/004-hu.mp3"
+  }
+ ],
+ "d05": [
+  {
+   "zh": "这件衣服多少钱？",
+   "hu": "„Mennyibe kerül ez a ruha?”",
+   "zhf": "d05/000-zh.mp3",
+   "huf": "d05/000-hu.mp3"
+  },
+  {
+   "zh": "一百九十九。",
+   "hu": "„Száz kilencvenkilenc.”",
+   "zhf": "d05/001-zh.mp3",
+   "huf": "d05/001-hu.mp3"
+  },
+  {
+   "zh": "能便宜点吗？",
+   "hu": "„Lehet olcsóbb?”",
+   "zhf": "d05/002-zh.mp3",
+   "huf": "d05/002-hu.mp3"
+  },
+  {
+   "zh": "那一百八吧，不挣钱了。",
+   "hu": "„Akkor száznyolcvan, ezen már nem keresek.”",
+   "zhf": "d05/003-zh.mp3",
+   "huf": "d05/003-hu.mp3"
+  },
+  {
+   "zh": "好，我要了。",
+   "hu": "„Rendben, kérem.”",
+   "zhf": "d05/004-zh.mp3",
+   "huf": "d05/004-hu.mp3"
+  }
+ ],
+ "d06": [
+  {
+   "zh": "喂，你好，我的外卖到了吗？",
+   "hu": "„Halló, megérkezett a kajám?”",
+   "zhf": "d06/000-zh.mp3",
+   "huf": "d06/000-hu.mp3"
+  },
+  {
+   "zh": "到了，我在楼下。",
+   "hu": "„Megérkeztem, lent vagyok.”",
+   "zhf": "d06/001-zh.mp3",
+   "huf": "d06/001-hu.mp3"
+  },
+  {
+   "zh": "我马上下来，等我两分钟。",
+   "hu": "„Azonnal lejövök, várj két percet.”",
+   "zhf": "d06/002-zh.mp3",
+   "huf": "d06/002-hu.mp3"
+  },
+  {
+   "zh": "好的，车不能停太久。",
+   "hu": "„Rendben, a motor nem állhat sokáig.”",
+   "zhf": "d06/003-zh.mp3",
+   "huf": "d06/003-hu.mp3"
+  },
+  {
+   "zh": "来了来了，谢谢！",
+   "hu": "„Már jövök, köszönöm!”",
+   "zhf": "d06/004-zh.mp3",
+   "huf": "d06/004-hu.mp3"
+  }
+ ],
+ "d07": [
+  {
+   "zh": "哎，好久不见！",
+   "hu": "„Hé, rég nem láttuk egymást!”",
+   "zhf": "d07/000-zh.mp3",
+   "huf": "d07/000-hu.mp3"
+  },
+  {
+   "zh": "是啊，你最近怎么样？",
+   "hu": "„Igen, hogy vagy mostanában?”",
+   "zhf": "d07/001-zh.mp3",
+   "huf": "d07/001-hu.mp3"
+  },
+  {
+   "zh": "还行，就是有点忙。",
+   "hu": "„Úgy-ahogy, csak kicsit elfoglalt vagyok.”",
+   "zhf": "d07/002-zh.mp3",
+   "huf": "d07/002-hu.mp3"
+  },
+  {
+   "zh": "今晚有空吗？一起吃个饭。",
+   "hu": "„Van időd ma este? Együnk valamit együtt.”",
+   "zhf": "d07/003-zh.mp3",
+   "huf": "d07/003-hu.mp3"
+  },
+  {
+   "zh": "好啊，七点见。",
+   "hu": "„Rendben, találkozzunk hétkor.”",
+   "zhf": "d07/004-zh.mp3",
+   "huf": "d07/004-hu.mp3"
+  }
+ ],
+ "d08": [
+  {
+   "zh": "你周末去哪儿了？",
+   "hu": "„Hová mentél a hétvégén?”",
+   "zhf": "d08/000-zh.mp3",
+   "huf": "d08/000-hu.mp3"
+  },
+  {
+   "zh": "去了趟公园，人特别多。",
+   "hu": "„Egy parkban voltam, nagyon sokan voltak.”",
+   "zhf": "d08/001-zh.mp3",
+   "huf": "d08/001-hu.mp3"
+  },
+  {
+   "zh": "天气挺好的。",
+   "hu": "„Elég jó idő volt.”",
+   "zhf": "d08/002-zh.mp3",
+   "huf": "d08/002-hu.mp3"
+  },
+  {
+   "zh": "是啊，春天就是舒服。",
+   "hu": "„Igen, a tavasz az igazán kellemes.”",
+   "zhf": "d08/003-zh.mp3",
+   "huf": "d08/003-hu.mp3"
+  }
+ ],
+ "d09": [
+  {
+   "zh": "走，喝杯咖啡去。",
+   "hu": "„Gyerünk, igyunk egy kávét.”",
+   "zhf": "d09/000-zh.mp3",
+   "huf": "d09/000-hu.mp3"
+  },
+  {
+   "zh": "我手头还有个文件。",
+   "hu": "„Még van egy dokumentum a kezem ügyében.”",
+   "zhf": "d09/001-zh.mp3",
+   "huf": "d09/001-hu.mp3"
+  },
+  {
+   "zh": "十分钟就回来。",
+   "hu": "„Tíz perc és visszajövök.”",
+   "zhf": "d09/002-zh.mp3",
+   "huf": "d09/002-hu.mp3"
+  },
+  {
+   "zh": "那好吧，我马上做完。",
+   "hu": "„Akkor jó, mindjárt befejezem.”",
+   "zhf": "d09/003-zh.mp3",
+   "huf": "d09/003-hu.mp3"
+  }
+ ],
+ "d10": [
+  {
+   "zh": "请问，洗手间在哪儿？",
+   "hu": "„Elnézést, hol a mosdó?”",
+   "zhf": "d10/000-zh.mp3",
+   "huf": "d10/000-hu.mp3"
+  },
+  {
+   "zh": "直走，然后左转。",
+   "hu": "„Menj egyenesen, aztán balra.”",
+   "zhf": "d10/001-zh.mp3",
+   "huf": "d10/001-hu.mp3"
+  },
+  {
+   "zh": "远不远？",
+   "hu": "„Messze van?”",
+   "zhf": "d10/002-zh.mp3",
+   "huf": "d10/002-hu.mp3"
+  },
+  {
+   "zh": "不远，两分钟。",
+   "hu": "„Nincs messze, két perc.”",
+   "zhf": "d10/003-zh.mp3",
+   "huf": "d10/003-hu.mp3"
+  }
+ ],
+ "d11": [
+  {
+   "zh": "一共多少钱？",
+   "hu": "„Mennyi az összesen?”",
+   "zhf": "d11/000-zh.mp3",
+   "huf": "d11/000-hu.mp3"
+  },
+  {
+   "zh": "五十六块。",
+   "hu": "„Ötvenhat kuai.”",
+   "zhf": "d11/001-zh.mp3",
+   "huf": "d11/001-hu.mp3"
+  },
+  {
+   "zh": "可以刷卡吗？",
+   "hu": "„Kártyával lehet fizetni?”",
+   "zhf": "d11/002-zh.mp3",
+   "huf": "d11/002-hu.mp3"
+  },
+  {
+   "zh": "可以，也可以微信。",
+   "hu": "„Igen, vagy WeChat-pénzzel.”",
+   "zhf": "d11/003-zh.mp3",
+   "huf": "d11/003-hu.mp3"
+  },
+  {
+   "zh": "微信吧。",
+   "hu": "„Akkor WeChat.”",
+   "zhf": "d11/004-zh.mp3",
+   "huf": "d11/004-hu.mp3"
+  }
+ ],
+ "d12": [
+  {
+   "zh": "今天真冷啊。",
+   "hu": "„Ma tényleg hideg van.”",
+   "zhf": "d12/000-zh.mp3",
+   "huf": "d12/000-hu.mp3"
+  },
+  {
+   "zh": "是啊，零下五度呢。",
+   "hu": "„Igen, mínusz öt fok.”",
+   "zhf": "d12/001-zh.mp3",
+   "huf": "d12/001-hu.mp3"
+  },
+  {
+   "zh": "明天会下雪吗？",
+   "hu": "„Holnap esni fog a hó?”",
+   "zhf": "d12/002-zh.mp3",
+   "huf": "d12/002-hu.mp3"
+  },
+  {
+   "zh": "天气预报说有小雪。",
+   "hu": "„A meteorológia enyhe havazást mond.”",
+   "zhf": "d12/003-zh.mp3",
+   "huf": "d12/003-hu.mp3"
+  },
+  {
+   "zh": "那我得穿厚点儿。",
+   "hu": "„Akkor vastagabban kell öltöznöm.”",
+   "zhf": "d12/004-zh.mp3",
+   "huf": "d12/004-hu.mp3"
+  }
+ ],
+ "d13": [
+  {
+   "zh": "周末你有什么计划？",
+   "hu": "„Milyen terved van a hétvégére?”",
+   "zhf": "d13/000-zh.mp3",
+   "huf": "d13/000-hu.mp3"
+  },
+  {
+   "zh": "我想去看个电影。",
+   "hu": "„Szeretnék moziba menni.”",
+   "zhf": "d13/001-zh.mp3",
+   "huf": "d13/001-hu.mp3"
+  },
+  {
+   "zh": "什么电影？",
+   "hu": "„Milyen film?”",
+   "zhf": "d13/002-zh.mp3",
+   "huf": "d13/002-hu.mp3"
+  },
+  {
+   "zh": "那部新出的科幻片。",
+   "hu": "„Az új sci-fi.”",
+   "zhf": "d13/003-zh.mp3",
+   "huf": "d13/003-hu.mp3"
+  },
+  {
+   "zh": "带上我吧！",
+   "hu": "„Vigyél magaddal!”",
+   "zhf": "d13/004-zh.mp3",
+   "huf": "d13/004-hu.mp3"
+  }
+ ],
+ "d14": [
+  {
+   "zh": "你常来健身房吗？",
+   "hu": "„Gyakran jössz edzőterembe?”",
+   "zhf": "d14/000-zh.mp3",
+   "huf": "d14/000-hu.mp3"
+  },
+  {
+   "zh": "一周三次。",
+   "hu": "„Hetente háromszor.”",
+   "zhf": "d14/001-zh.mp3",
+   "huf": "d14/001-hu.mp3"
+  },
+  {
+   "zh": "这个机器怎么用？",
+   "hu": "„Hogyan használom ezt a gépet?”",
+   "zhf": "d14/002-zh.mp3",
+   "huf": "d14/002-hu.mp3"
+  },
+  {
+   "zh": "先调重量，别太重。",
+   "hu": "„Előbb állítsd a súlyt, ne legyen túl nehéz.”",
+   "zhf": "d14/003-zh.mp3",
+   "huf": "d14/003-hu.mp3"
+  },
+  {
+   "zh": "好，谢谢。",
+   "hu": "„Rendben, köszönöm.”",
+   "zhf": "d14/004-zh.mp3",
+   "huf": "d14/004-hu.mp3"
+  }
+ ],
+ "d15": [
+  {
+   "zh": "你好，我想剪头发。",
+   "hu": "„Szia, szeretném levágatni a hajam.”",
+   "zhf": "d15/000-zh.mp3",
+   "huf": "d15/000-hu.mp3"
+  },
+  {
+   "zh": "想怎么剪？",
+   "hu": "„Hogyan vágjam?”",
+   "zhf": "d15/001-zh.mp3",
+   "huf": "d15/001-hu.mp3"
+  },
+  {
+   "zh": "短一点，两边推上去。",
+   "hu": "„Rövidebbre, a két oldalát nyírja fel.”",
+   "zhf": "d15/002-zh.mp3",
+   "huf": "d15/002-hu.mp3"
+  },
+  {
+   "zh": "好，先洗一下再剪。",
+   "hu": "„Rendben, előbb megmosom, aztán vágom.”",
+   "zhf": "d15/003-zh.mp3",
+   "huf": "d15/003-hu.mp3"
+  }
+ ],
+ "d16": [
+  {
+   "zh": "这个串怎么卖？",
+   "hu": "„Hogy árulják ezt a nyársat?”",
+   "zhf": "d16/000-zh.mp3",
+   "huf": "d16/000-hu.mp3"
+  },
+  {
+   "zh": "三块钱一串。",
+   "hu": "„Három kuai egy nyárs.”",
+   "zhf": "d16/001-zh.mp3",
+   "huf": "d16/001-hu.mp3"
+  },
+  {
+   "zh": "来十串，多放点辣椒。",
+   "hu": "„Tíz nyársat kérek, több csilit.”",
+   "zhf": "d16/002-zh.mp3",
+   "huf": "d16/002-hu.mp3"
+  },
+  {
+   "zh": "好，坐这儿等五分钟。",
+   "hu": "„Rendben, ülj le, öt perc.”",
+   "zhf": "d16/003-zh.mp3",
+   "huf": "d16/003-hu.mp3"
+  }
+ ],
+ "d17": [
+  {
+   "zh": "师傅，去火车站。",
+   "hu": "„Uram, az állomásra.”",
+   "zhf": "d17/000-zh.mp3",
+   "huf": "d17/000-hu.mp3"
+  },
+  {
+   "zh": "好，上车吧。",
+   "hu": "„Rendben, szálljon be.”",
+   "zhf": "d17/001-zh.mp3",
+   "huf": "d17/001-hu.mp3"
+  },
+  {
+   "zh": "大概多久到？",
+   "hu": "„Kb. mennyi idő alatt érünk oda?”",
+   "zhf": "d17/002-zh.mp3",
+   "huf": "d17/002-hu.mp3"
+  },
+  {
+   "zh": "不堵车的话，二十分钟。",
+   "hu": "„Ha nincs dugó, húsz perc.”",
+   "zhf": "d17/003-zh.mp3",
+   "huf": "d17/003-hu.mp3"
+  },
+  {
+   "zh": "我赶火车，麻烦快点。",
+   "hu": "„Sietségben vagyok, kérem, sietve.”",
+   "zhf": "d17/004-zh.mp3",
+   "huf": "d17/004-hu.mp3"
+  }
+ ],
+ "d18": [
+  {
+   "zh": "鸡蛋在哪儿？",
+   "hu": "„Hol a tojás?”",
+   "zhf": "d18/000-zh.mp3",
+   "huf": "d18/000-hu.mp3"
+  },
+  {
+   "zh": "在最里面，乳制品旁边。",
+   "hu": "„A legbelül, a tejtermékek mellett.”",
+   "zhf": "d18/001-zh.mp3",
+   "huf": "d18/001-hu.mp3"
+  },
+  {
+   "zh": "香蕉多少钱一斤？",
+   "hu": "„Mennyi egy jin banán?”",
+   "zhf": "d18/002-zh.mp3",
+   "huf": "d18/002-hu.mp3"
+  },
+  {
+   "zh": "五块九。",
+   "hu": "„Öt kuai kilenc.”",
+   "zhf": "d18/003-zh.mp3",
+   "huf": "d18/003-hu.mp3"
+  },
+  {
+   "zh": "那来两斤。",
+   "hu": "„Akkor két jint kérek.”",
+   "zhf": "d18/004-zh.mp3",
+   "huf": "d18/004-hu.mp3"
+  }
+ ],
+ "d19": [
+  {
+   "zh": "你加我微信吧。",
+   "hu": "„Vegyél fel WeChat-en.”",
+   "zhf": "d19/000-zh.mp3",
+   "huf": "d19/000-hu.mp3"
+  },
+  {
+   "zh": "好，我扫你。",
+   "hu": "„Rendben, leolvasom a kódodat.”",
+   "zhf": "d19/001-zh.mp3",
+   "huf": "d19/001-hu.mp3"
+  },
+  {
+   "zh": "好了，我通过了。",
+   "hu": "„Kész, elfogadtam.”",
+   "zhf": "d19/002-zh.mp3",
+   "huf": "d19/002-hu.mp3"
+  },
+  {
+   "zh": "我给你备注一下。",
+   "hu": "„Rárakom a nevedet (jegyzetbe).”",
+   "zhf": "d19/003-zh.mp3",
+   "huf": "d19/003-hu.mp3"
+  },
+  {
+   "zh": "行，回头聊。",
+   "hu": "„Oké, később beszélünk.”",
+   "zhf": "d19/004-zh.mp3",
+   "huf": "d19/004-hu.mp3"
+  }
+ ],
+ "d20": [
+  {
+   "zh": "你最近怎么老加班？",
+   "hu": "„Miért dolgozol mostanában mindig túl?”",
+   "zhf": "d20/000-zh.mp3",
+   "huf": "d20/000-hu.mp3"
+  },
+  {
+   "zh": "项目太赶了，天天十点下班。",
+   "hu": "„A projekt nagyon szoros, minden nap tízig dolgozom.”",
+   "zhf": "d20/001-zh.mp3",
+   "huf": "d20/001-hu.mp3"
+  },
+  {
+   "zh": "这也太卷了。",
+   "hu": "„Ez már túl nagy a hajtás.”",
+   "zhf": "d20/002-zh.mp3",
+   "huf": "d20/002-hu.mp3"
+  },
+  {
+   "zh": "是啊，我都想躺平了。",
+   "hu": "„Igen, már azt fontolgatom, hogy feladom.”",
+   "zhf": "d20/003-zh.mp3",
+   "huf": "d20/003-hu.mp3"
+  },
+  {
+   "zh": "周末好好休息吧。",
+   "hu": "„Pihenj jól a hétvégén.”",
+   "zhf": "d20/004-zh.mp3",
+   "huf": "d20/004-hu.mp3"
+  }
+ ],
+ "d21": [
+  {
+   "zh": "不好意思，这个位子有人吗？",
+   "hu": "„Elnézést, foglalt ez a hely?”",
+   "zhf": "d21/000-zh.mp3",
+   "huf": "d21/000-hu.mp3"
+  },
+  {
+   "zh": "没有，你坐吧。",
+   "hu": "„Nincs, ülj le nyugodtan.”",
+   "zhf": "d21/001-zh.mp3",
+   "huf": "d21/001-hu.mp3"
+  },
+  {
+   "zh": "谢谢。你也是一个人来喝咖啡？",
+   "hu": "„Köszönöm. Te is egyedül jöttél kávét inni?”",
+   "zhf": "d21/002-zh.mp3",
+   "huf": "d21/002-hu.mp3"
+  },
+  {
+   "zh": "对啊，今天不忙。你呢？",
+   "hu": "„Igen, ma nem vagyok elfoglalt. Te?”",
+   "zhf": "d21/003-zh.mp3",
+   "huf": "d21/003-hu.mp3"
+  },
+  {
+   "zh": "我在等朋友，她迟到了。",
+   "hu": "„Egy barátnőmre várok, elkésett.”",
+   "zhf": "d21/004-zh.mp3",
+   "huf": "d21/004-hu.mp3"
+  },
+  {
+   "zh": "那你先点杯喝的，这家的拿铁不错。",
+   "hu": "„Akkor rendelj előbb valamit — ennek a helynek a lattéja jó.”",
+   "zhf": "d21/005-zh.mp3",
+   "huf": "d21/005-hu.mp3"
+  },
+  {
+   "zh": "是吗？那我试试。你常来这儿？",
+   "hu": "„Tényleg? Akkor kipróbálom. Gyakran jössz ide?”",
+   "zhf": "d21/006-zh.mp3",
+   "huf": "d21/006-hu.mp3"
+  },
+  {
+   "zh": "每周三下午都在。对了，我叫李明。",
+   "hu": "„Minden szerdán délután itt vagyok. Egyébként Li Mingnek hívnak.”",
+   "zhf": "d21/007-zh.mp3",
+   "huf": "d21/007-hu.mp3"
+  },
+  {
+   "zh": "我叫王雪。你说话很标准，你是哪里人？",
+   "hu": "„Wang Xue vagyok. Nagyon szabályosan beszélsz — honnan származol?”",
+   "zhf": "d21/008-zh.mp3",
+   "huf": "d21/008-hu.mp3"
+  },
+  {
+   "zh": "我是匈牙利人，来中国三年了。你的名字很好听。",
+   "hu": "„Magyar vagyok, három éve élek Kínában. A neved nagyon szépen hangzik.”",
+   "zhf": "d21/009-zh.mp3",
+   "huf": "d21/009-hu.mp3"
+  },
+  {
+   "zh": "谢谢，你的中文才厉害呢。对了，我朋友说她来不了了。",
+   "hu": "„Köszönöm, a kínaiad meg aztán ügyes. Egyébként a barátnőm azt mondta, nem tud jönni.”",
+   "zhf": "d21/010-zh.mp3",
+   "huf": "d21/010-hu.mp3"
+  },
+  {
+   "zh": "那你一个人喝咖啡多无聊。要不，我们一起？",
+   "hu": "„Akkor milyen unalmas egyedül kávézni. Hogy lenne, együtt?”",
+   "zhf": "d21/011-zh.mp3",
+   "huf": "d21/011-hu.mp3"
+  },
+  {
+   "zh": "好啊，反正我也没事。你平时都干什么？",
+   "hu": "„Rendben, úgy sincs dolgom. Mit szoktál csinálni?”",
+   "zhf": "d21/012-zh.mp3",
+   "huf": "d21/012-hu.mp3"
+  },
+  {
+   "zh": "我喜欢拍照，也喜欢研究东西是怎么工作的。",
+   "hu": "„Szeretek fényképezni, és szeretem megérteni, hogyan működnek a dolgok.”",
+   "zhf": "d21/013-zh.mp3",
+   "huf": "d21/013-hu.mp3"
+  },
+  {
+   "zh": "怎么工作的？听起来很理科。",
+   "hu": "„Hogyan működnek? Úgy hangzik, reál típusú vagy.”",
+   "zhf": "d21/014-zh.mp3",
+   "huf": "d21/014-hu.mp3"
+  },
+  {
+   "zh": "差不多。不过我觉得，搞明白一个原理，比记住答案有意思。",
+   "hu": "„Valahogy igen. De szerintem megérteni egy elvet érdekesebb, mint megjegyzni a választ.”",
+   "zhf": "d21/015-zh.mp3",
+   "huf": "d21/015-hu.mp3"
+  },
+  {
+   "zh": "你说话真有意思。那你拍照拍什么？",
+   "hu": "„Érdekesen beszélsz. És mit fényképezel?”",
+   "zhf": "d21/016-zh.mp3",
+   "huf": "d21/016-hu.mp3"
+  },
+  {
+   "zh": "街上的人，还有你刚才点单时的表情。",
+   "hu": "„Az utcán lévő embereket — és a te arcodat, amikor rendeltél.”",
+   "zhf": "d21/017-zh.mp3",
+   "huf": "d21/017-hu.mp3"
+  },
+  {
+   "zh": "哎，你嘴真甜。",
+   "hu": "„Jaj, de édes a szád.”",
+   "zhf": "d21/018-zh.mp3",
+   "huf": "d21/018-hu.mp3"
+  },
+  {
+   "zh": "我说的是真的。你笑起来特别好看。",
+   "hu": "„Azt mondom, ami igaz. Különösen szépen mosolyogsz.”",
+   "zhf": "d21/019-zh.mp3",
+   "huf": "d21/019-hu.mp3"
+  },
+  {
+   "zh": "……你这样我都不知道说什么了。加个微信吧？",
+   "hu": "„…Így már nem is tudom, mit mondjak. Bemutatkozol WeChaten?”",
+   "zhf": "d21/020-zh.mp3",
+   "huf": "d21/020-hu.mp3"
+  },
+  {
+   "zh": "好啊，我扫你还是你扫我？",
+   "hu": "„Rendben, én olvaslak be, vagy te engem?”",
+   "zhf": "d21/021-zh.mp3",
+   "huf": "d21/021-hu.mp3"
+  },
+  {
+   "zh": "我扫你吧。……好了，我叫小雪。",
+   "hu": "„Én olvaslak be. ……Kész, a kicsi Xue-nek hívnak.”",
+   "zhf": "d21/022-zh.mp3",
+   "huf": "d21/022-hu.mp3"
+  },
+  {
+   "zh": "收到了。这周末有空吗？我知道一家很好的面馆。",
+   "hu": "„Megkaptam. Van időd a hétvégén? Ismerek egy nagyon jó tésztahelyet.”",
+   "zhf": "d21/023-zh.mp3",
+   "huf": "d21/023-hu.mp3"
+  },
+  {
+   "zh": "你这是约我吗？",
+   "hu": "„Ez egy randimeghívás?”",
+   "zhf": "d21/024-zh.mp3",
+   "huf": "d21/024-hu.mp3"
+  },
+  {
+   "zh": "对，我就是在约你。周六中午，有时间吗？",
+   "hu": "„Igen, éppen randizlak. Szombat délben van időd?”",
+   "zhf": "d21/025-zh.mp3",
+   "huf": "d21/025-hu.mp3"
+  },
+  {
+   "zh": "哟，这么直接。行啊，周六见。",
+   "hu": "„Jaj, ilyen egyenes. Rendben, szombaton találkozunk.”",
+   "zhf": "d21/026-zh.mp3",
+   "huf": "d21/026-hu.mp3"
+  },
+  {
+   "zh": "那说定了。你想吃什么，我提前订位。",
+   "hu": "„Akkor megvan. Mit szeretnél enni? Előre foglalok asztalt.”",
+   "zhf": "d21/027-zh.mp3",
+   "huf": "d21/027-hu.mp3"
+  },
+  {
+   "zh": "你定吧，我不挑。不过我爱吃辣。",
+   "hu": "„Döntsd el te, nem válogatok. De szeretem a csípőst.”",
+   "zhf": "d21/028-zh.mp3",
+   "huf": "d21/028-hu.mp3"
+  },
+  {
+   "zh": "好，那我找一家川菜。周六十一点半，我来接你？",
+   "hu": "„Rendben, keresek egy szecsuáni helyet. Szombat tizenegy félkor érted jöjjek?”",
+   "zhf": "d21/029-zh.mp3",
+   "huf": "d21/029-hu.mp3"
+  },
+  {
+   "zh": "好啊。那你到了给我发消息。",
+   "hu": "„Rendben. Ha odaértél, írj.”",
+   "zhf": "d21/030-zh.mp3",
+   "huf": "d21/030-hu.mp3"
+  },
+  {
+   "zh": "一定。周六见，路上小心。",
+   "hu": "„Biztos. Szombaton találkozunk, vigyázz magadra.”",
+   "zhf": "d21/031-zh.mp3",
+   "huf": "d21/031-hu.mp3"
+  },
+  {
+   "zh": "来得真早。",
+   "hu": "„Milyen korán jöttél.”",
+   "zhf": "d21/032-zh.mp3",
+   "huf": "d21/032-hu.mp3"
+  },
+  {
+   "zh": "当然，跟你见面不能迟到。",
+   "hu": "„Persze, veled nem lehet elkésni.”",
+   "zhf": "d21/033-zh.mp3",
+   "huf": "d21/033-hu.mp3"
+  },
+  {
+   "zh": "哈哈，你今天穿得也很好看。",
+   "hu": "„Haha, ma te is nagyon jól nézel ki.”",
+   "zhf": "d21/034-zh.mp3",
+   "huf": "d21/034-hu.mp3"
+  },
+  {
+   "zh": "谢谢，我特意选的。你比上次还漂亮。",
+   "hu": "„Köszönöm, kifejezetten ezért választottam. Szebb vagy, mint legutóbb.”",
+   "zhf": "d21/035-zh.mp3",
+   "huf": "d21/035-hu.mp3"
+  },
+  {
+   "zh": "哈哈，你再说我脸都红了。",
+   "hu": "„Haha, ha még egyszer mondod, elpirulok.”",
+   "zhf": "d21/036-zh.mp3",
+   "huf": "d21/036-hu.mp3"
+  },
+  {
+   "zh": "那我不说了——不过是真的。",
+   "hu": "„Akkor nem mondom tovább — de igaz.”",
+   "zhf": "d21/037-zh.mp3",
+   "huf": "d21/037-hu.mp3"
+  },
+  {
+   "zh": "快吃吧，面都凉了。",
+   "hu": "„Egyél, mert kihűl a tésztád.”",
+   "zhf": "d21/038-zh.mp3",
+   "huf": "d21/038-hu.mp3"
+  },
+  {
+   "zh": "好。……你有没有觉得，我们挺聊得来的？",
+   "hu": "„Rendben. ……Nem úgy érzed, hogy jól el tudunk beszélgetni?”",
+   "zhf": "d21/039-zh.mp3",
+   "huf": "d21/039-hu.mp3"
+  },
+  {
+   "zh": "嗯，跟你说话不累。",
+   "hu": "„Igen, veled nem fárasztó beszélni.”",
+   "zhf": "d21/040-zh.mp3",
+   "huf": "d21/040-hu.mp3"
+  },
+  {
+   "zh": "我也是。下次我们去看展吧，有个摄影展。",
+   "hu": "„Én is. Legközelebb nézzünk meg egy kiállítást — van egy fotókiállítás.”",
+   "zhf": "d21/041-zh.mp3",
+   "huf": "d21/041-hu.mp3"
+  },
+  {
+   "zh": "好啊……不过我先说好，我这个人慢热。",
+   "hu": "„Rendben… de előre szóljak, lassan melegedek át.”",
+   "zhf": "d21/042-zh.mp3",
+   "huf": "d21/042-hu.mp3"
+  },
+  {
+   "zh": "没关系，我不着急。慢慢来，反而更舒服。",
+   "hu": "„Nem baj, nem sietek. Lassan — az még kényelmesebb is.”",
+   "zhf": "d21/043-zh.mp3",
+   "huf": "d21/043-hu.mp3"
+  },
+  {
+   "zh": "谢谢你懂。那下次……就下次吧。",
+   "hu": "„Köszönöm, hogy érted. Akkor legközelebb… legyen legközelebb.”",
+   "zhf": "d21/044-zh.mp3",
+   "huf": "d21/044-hu.mp3"
+  },
+  {
+   "zh": "说定了。那下次去看展，周六还是周日？",
+   "hu": "„Megvan. A kiállítás legközelebb — szombat vagy vasárnap?”",
+   "zhf": "d21/045-zh.mp3",
+   "huf": "d21/045-hu.mp3"
+  },
+  {
+   "zh": "周六吧，我周六有空。",
+   "hu": "„Szombat, szombaton van időm.”",
+   "zhf": "d21/046-zh.mp3",
+   "huf": "d21/046-hu.mp3"
+  },
+  {
+   "zh": "好，周六见。那我送你到地铁站？",
+   "hu": "„Rendben, szombaton találkozunk. Elkísérlek a metróig?”",
+   "zhf": "d21/047-zh.mp3",
+   "huf": "d21/047-hu.mp3"
+  },
+  {
+   "zh": "不用啦，我自己回去就行。你到家也发个消息。",
+   "hu": "„Nem kell, egyedül megyek. Te is írj, ha hazaértél.”",
+   "zhf": "d21/048-zh.mp3",
+   "huf": "d21/048-hu.mp3"
+  },
+  {
+   "zh": "好，路上小心。到家告诉我一声。",
+   "hu": "„Rendben, vigyázz magadra. Hazaérve szólj egy szót.”",
+   "zhf": "d21/049-zh.mp3",
+   "huf": "d21/049-hu.mp3"
+  },
+  {
+   "zh": "嗯，周六见！",
+   "hu": "„Igen, szombaton találkozunk!”",
+   "zhf": "d21/050-zh.mp3",
+   "huf": "d21/050-hu.mp3"
+  }
+ ]
+}
