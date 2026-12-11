@@ -9241,7 +9241,7 @@ a{color:var(--accent);}
   var REGISTERS = { 'semleges': 1, 'durva': 1, 'internet': 1 };
   var REGIONS = { 'országos': 1, 'dongbei': 1, 'peking': 1, 'sanghaj': 1 };
 
-  var EMPTY = { version: 1, dialogues: [], slang: [] };
+  var EMPTY = { version: 1, dialogues: [], slang: [], stories: [] };
 
   var CONTENT = EMPTY;
   var contentSource = 'üres';   // 'beágyazott' | 'üres'
@@ -9251,7 +9251,7 @@ a{color:var(--accent);}
   function n(v) { return (typeof v === 'number' && isFinite(v)) ? v : null; }
 
   function normalize(raw) {
-    var out = { version: 1, dialogues: [], slang: [] };
+    var out = { version: 1, dialogues: [], slang: [], stories: [] };
     if (!raw || typeof raw !== 'object') { return out; }
 
     out.version = n(raw.version) === null ? 1 : n(raw.version);
@@ -9311,6 +9311,7 @@ a{color:var(--accent);}
         });
       }
     }
+    out.stories = normalizeStories(readStoriesInline());
     return out;
   }
 
@@ -9324,6 +9325,74 @@ a{color:var(--accent);}
     } catch (e) { return null; }
   }
 
+  /* A történetek külön beágyazott JSON blokkja (nincs külső fetch).
+     Csak a szerkezetet ellenőrizzük, kínai szöveget nem nyúlunk. */
+  function readStoriesInline() {
+    try {
+      var el = document.getElementById('tartalom-tortenetek');
+      if (!el) { return null; }
+      var txt = (el.textContent || '').replace(/^\s+|\s+$/g, '');
+      if (!txt) { return null; }
+      return JSON.parse(txt);
+    } catch (e) { return null; }
+  }
+
+  function normalizeStories(raw) {
+    var out = [];
+    if (!raw || typeof raw !== 'object') { return out; }
+    var arr = raw.stories;
+    if (Object.prototype.toString.call(arr) !== '[object Array]') { return out; }
+    for (var i = 0; i < arr.length; i++) {
+      var st = arr[i];
+      if (!st || typeof st !== 'object') { continue; }
+      var id = s(st.id);
+      var zh = s(st.zh);
+      if (!id || !zh) { continue; }
+      var sections = [];
+      if (Object.prototype.toString.call(st.sections) === '[object Array]') {
+        for (var j = 0; j < st.sections.length; j++) {
+          var sec = st.sections[j];
+          if (!sec || typeof sec !== 'object') { continue; }
+          var lines = [];
+          if (Object.prototype.toString.call(sec.lines) === '[object Array]') {
+            for (var k = 0; k < sec.lines.length; k++) {
+              var ln = sec.lines[k];
+              if (!ln || typeof ln !== 'object') { continue; }
+              var lzh = s(ln.zh);
+              if (!lzh) { continue; }
+              lines.push({ n: n(ln.n), zh: lzh, py: s(ln.py), hu: s(ln.hu) });
+            }
+          }
+          if (!lines.length) { continue; }
+          sections.push({ id: s(sec.id), t: s(sec.t), lines: lines });
+        }
+      }
+      if (!sections.length) { continue; }
+      var glossary = [];
+      if (Object.prototype.toString.call(st.glossary) === '[object Array]') {
+        for (var g = 0; g < st.glossary.length; g++) {
+          var it = st.glossary[g];
+          if (!it || typeof it !== 'object') { continue; }
+          var w = s(it.w);
+          if (!w) { continue; }
+          var at = [];
+          if (Object.prototype.toString.call(it.at) === '[object Array]') {
+            for (var q = 0; q < it.at.length; q++) {
+              var num = n(it.at[q]);
+              if (num !== null) { at.push(num); }
+            }
+          }
+          glossary.push({ w: w, p: s(it.p), m: s(it.m), at: at, q: s(it.q) });
+        }
+      }
+      out.push({
+        id: id, zh: zh, py: s(st.py), hu: s(st.hu), note: s(st.note),
+        sections: sections, glossary: glossary
+      });
+    }
+    return out;
+  }
+
   function applyContent(raw, source, warning) {
     CONTENT = normalize(raw);
     contentSource = source;
@@ -9332,7 +9401,8 @@ a{color:var(--accent);}
   }
 
   function hasContent(norm) {
-    return !!(norm && (norm.dialogues.length > 0 || norm.slang.length > 0));
+    return !!(norm && (norm.dialogues.length > 0 || norm.slang.length > 0 ||
+      (norm.stories && norm.stories.length > 0)));
   }
 
   /* A tartalom kizárólag az index.html ágyazott JSON blokkjából jön:
@@ -9343,6 +9413,17 @@ a{color:var(--accent);}
 
     if (hasContent(inlineNorm)) {
       applyContent(inline, 'beágyazott', '');
+      return;
+    }
+
+    /* Csak a történetblokk lenne meg (nincs párbeszéd/szleng) → akkor is
+       betöltjük, üres párbeszéd-listával. */
+    var onlyStories = normalizeStories(readStoriesInline());
+    if (onlyStories.length) {
+      CONTENT = { version: 1, dialogues: [], slang: [], stories: onlyStories };
+      contentSource = 'beágyazott';
+      contentWarning = '';
+      render();
       return;
     }
 
@@ -9361,7 +9442,8 @@ a{color:var(--accent);}
     if (!p || typeof p !== 'object') { p = {}; }
     var d = (p.dialogues && typeof p.dialogues === 'object') ? p.dialogues : {};
     var sl = (p.slang && typeof p.slang === 'object') ? p.slang : {};
-    return { dialogues: d, slang: sl };
+    var sto = (p.stories && typeof p.stories === 'object') ? p.stories : {};
+    return { dialogues: d, slang: sl, stories: sto };
   })();
 
   function saveProgress() { lsSet('kinai.progress', progress); }
@@ -9376,6 +9458,93 @@ a{color:var(--accent);}
   function getSlang(id) {
     for (var i = 0; i < CONTENT.slang.length; i++) {
       if (CONTENT.slang[i].id === id) { return CONTENT.slang[i]; }
+    }
+    return null;
+  }
+
+  /* ---------- történetek ---------- */
+
+  function getStory(id) {
+    if (!CONTENT.stories) { return null; }
+    for (var i = 0; i < CONTENT.stories.length; i++) {
+      if (CONTENT.stories[i].id === id) { return CONTENT.stories[i]; }
+    }
+    return null;
+  }
+
+  /* A történet szekciói egyetlen sorlistává — minden soron ott a szekció-
+     cím, hogy a lejátszó és a lapozás a párbeszédekével azonos úton menjen. */
+  function storyFlat(st) {
+    if (st._flat) { return st._flat; }
+    var out = [];
+    for (var i = 0; i < st.sections.length; i++) {
+      var sec = st.sections[i];
+      for (var j = 0; j < sec.lines.length; j++) {
+        var l = sec.lines[j];
+        out.push({ n: l.n, zh: l.zh, py: l.py, hu: l.hu, sec: sec.t });
+      }
+    }
+    st._flat = out;
+    return out;
+  }
+
+  function countStoryLinesTotal() {
+    var t = 0;
+    if (!CONTENT.stories) { return 0; }
+    for (var i = 0; i < CONTENT.stories.length; i++) {
+      t += storyFlat(CONTENT.stories[i]).length;
+    }
+    return t;
+  }
+
+  function countStoryLinesDone() {
+    var c = 0;
+    if (!CONTENT.stories) { return 0; }
+    for (var i = 0; i < CONTENT.stories.length; i++) {
+      var st = CONTENT.stories[i];
+      var rec = progress.stories[st.id];
+      var total = storyFlat(st).length;
+      if (rec && rec.done === true) { c += total; }
+      else if (rec && typeof rec.line === 'number') { c += Math.min(rec.line, total); }
+    }
+    return c;
+  }
+
+  function markStoryLine(id, line) {
+    var rec = progress.stories[id] || {};
+    rec.line = line;
+    progress.stories[id] = rec;
+    saveProgress();
+  }
+
+  function markStoryDone(id) {
+    var rec = progress.stories[id] || {};
+    rec.done = true;
+    rec.line = 0;
+    progress.stories[id] = rec;
+    saveProgress();
+  }
+
+  function resumeStoryLine(st) {
+    var rec = progress.stories[st.id];
+    if (!rec || rec.done === true) { return 0; }
+    var l = typeof rec.line === 'number' ? Math.floor(rec.line) : 0;
+    if (l < 0) { l = 0; }
+    var total = storyFlat(st).length;
+    if (l > total) { l = total; }
+    return l;
+  }
+
+  /* A jelenleg aktív nézet tartalma (párbeszéd VAGY történet) — innen
+     dolgozik a lejátszó és a lapozás, ezért mennek mindkettőn ugyanúgy. */
+  function activeContent() {
+    if (state.view === 'story') {
+      var st = getStory(state.storyId);
+      return st ? { id: st.id, lines: storyFlat(st), story: true } : null;
+    }
+    if (state.view === 'dialogue') {
+      var d = getDialogue(state.dialogueId);
+      return d ? { id: d.id, lines: d.lines, story: false } : null;
     }
     return null;
   }
@@ -9428,6 +9597,8 @@ a{color:var(--accent);}
   var state = {
     view: 'home',
     dialogueId: null,
+    storyId: null,
+    storyGloss: false,
     lineIndex: 0,
     deck: null,
     deckRound: 'all',
@@ -9448,6 +9619,15 @@ a{color:var(--accent);}
       var d = getDialogue(state.dialogueId);
       state.lineIndex = d ? resumeLine(d) : 0;
       state.flipped = false;
+    } else if (h === '/tortenetek') {
+      state.view = 'stories';
+    } else if (h.indexOf('/tortenetek/') === 0) {
+      state.view = 'story';
+      state.storyId = decodeURIComponent(h.slice('/tortenetek/'.length));
+      var sto = getStory(state.storyId);
+      state.lineIndex = sto ? resumeStoryLine(sto) : 0;
+      state.storyGloss = false;
+      state.flipped = false;
     } else if (h === '/szleng') {
       state.view = 'slang';
       if (!state.deck) { buildDeck(); }
@@ -9464,7 +9644,7 @@ a{color:var(--accent);}
     }
 
     // A lejátszás csak a párbeszéd nézetben élhet.
-    if (state.view !== 'dialogue') { playStop(); }
+    if (state.view !== 'dialogue' && state.view !== 'story') { playStop(); }
 
     render();
     window.scrollTo(0, 0);
@@ -9765,11 +9945,11 @@ a{color:var(--accent);}
     }
 
     var tok = player.token;
-    var d = getDialogue(state.dialogueId);
-    if (!d) { playStop(); return; }
-    if (state.lineIndex >= d.lines.length) { playStop(); return; }
+    var a = activeContent();
+    if (!a) { playStop(); return; }
+    if (state.lineIndex >= a.lines.length) { playStop(); return; }
 
-    var l = d.lines[state.lineIndex];
+    var l = a.lines[state.lineIndex];
 
     var alive = function () {
       return player.playing && !player.paused && tok === player.token;
@@ -9786,7 +9966,7 @@ a{color:var(--accent);}
 
     /* Előre legenerált hang: ha a manifestben megvan a sor, MP3-ból szól,
        különben a régi élő speechSynthesis úton — ahogy eddig is. */
-    var entry = PreAudio.entryFor(d.id, l.zh, l.hu);
+    var entry = PreAudio.entryFor(a.id, l.zh, l.hu);
 
     var speakHu = function () {
       if (!alive()) { return; }
@@ -9892,7 +10072,11 @@ a{color:var(--accent);}
     html += '<p class="lead">Kínai párbeszédek és szlengkártyák — teljesen offline, ' +
       'külső hálózati kérés nélkül.</p>';
 
-    if (dTotal === 0 && sTotal === 0) {
+    var tTotal = CONTENT.stories ? CONTENT.stories.length : 0;
+    var tLines = countStoryLinesTotal();
+    var tDone = countStoryLinesDone();
+
+    if (dTotal === 0 && sTotal === 0 && tTotal === 0) {
       html += emptyContent();
     }
 
@@ -9917,6 +10101,24 @@ a{color:var(--accent);}
       '</span>' +
       '<span class="entry-arrow">›</span>' +
       '</a>';
+
+    if (tTotal > 0) {
+      var tPct = tLines ? Math.round(tDone / tLines * 100) : 0;
+      var names = [];
+      for (var ti = 0; ti < CONTENT.stories.length; ti++) {
+        names.push(CONTENT.stories[ti].zh + ' — ' + CONTENT.stories[ti].hu);
+      }
+      html += '<a class="entry" href="#/tortenetek">' +
+        '<span class="entry-ico">📖</span>' +
+        '<span class="entry-body">' +
+          '<span class="entry-title">Történetek</span>' +
+          '<span class="entry-sub">' + esc(names.join(' · ')) + '</span>' +
+          '<span class="entry-sub">' + tDone + ' / ' + tLines + ' sor</span>' +
+          '<span class="bar"><i style="width:' + tPct + '%"></i></span>' +
+        '</span>' +
+        '<span class="entry-arrow">›</span>' +
+        '</a>';
+    }
 
     html += '<div class="card">' +
       '<div class="kv"><span>Téma</span><b>' + esc(themeLabel()) + '</b></div>' +
@@ -10062,6 +10264,157 @@ a{color:var(--accent);}
       '<a class="btn primary" href="#/parbeszedek">Listához</a>' +
       '</div>';
     html += '</div>';
+    return html;
+  }
+
+  /* ---------- történetek ---------- */
+
+  function viewStories() {
+    if (!CONTENT.stories || CONTENT.stories.length === 0) {
+      return emptyContent();
+    }
+    var html = '<p class="lead">' + CONTENT.stories.length + ' történet · ' +
+      countStoryLinesDone() + ' / ' + countStoryLinesTotal() + ' sor</p>';
+    for (var i = 0; i < CONTENT.stories.length; i++) {
+      var st = CONTENT.stories[i];
+      var total = storyFlat(st).length;
+      var rec = progress.stories[st.id];
+      var done = !!(rec && rec.done === true);
+      var line = (rec && typeof rec.line === 'number') ? Math.min(rec.line, total) : 0;
+      if (done) { line = total; }
+      var pct = total ? Math.round(line / total * 100) : 0;
+      html += '<a class="entry" href="#/tortenetek/' + encodeURIComponent(st.id) + '">' +
+        '<span class="entry-ico">' + (done ? '✅' : '📖') + '</span>' +
+        '<span class="entry-body">' +
+          '<span class="entry-title">' + esc(st.zh + ' — ' + st.hu) + '</span>' +
+          '<span class="entry-sub">' +
+            (st.py ? esc(st.py) + ' · ' : '') + total + ' sor · ' +
+            st.sections.length + ' szekció' +
+            (done ? ' · kész' : (line > 0 ? ' · ' + line + '. sornál tart' : '')) +
+          '</span>' +
+          '<span class="bar"><i style="width:' + pct + '%"></i></span>' +
+        '</span>' +
+        '<span class="entry-arrow">›</span>' +
+        '</a>';
+    }
+    html += '<div class="btnrow"><a class="btn" href="#/">Főoldal</a></div>';
+    return html;
+  }
+
+  function viewStoryGlossary(st, finished) {
+    if (finished) { markStoryDone(st.id); }
+    var flat = storyFlat(st);
+    var html = '<div class="card">';
+    html += '<p class="step">' + (finished
+      ? flat.length + ' / ' + flat.length + ' · a történet kész 🎉'
+      : 'Szójegyzék · ' + st.glossary.length + ' tétel') + '</p>';
+
+    if (!st.glossary.length) {
+      html += '<p class="lead">Ehhez a történethez nincs szójegyzék.</p>';
+    } else {
+      html += '<p class="h2">Szójegyzék (' + st.glossary.length + ' szó)</p>' +
+        '<ul class="glist">';
+      for (var i = 0; i < st.glossary.length; i++) {
+        var g = st.glossary[i];
+        var at = (g.at && g.at.length)
+          ? '<span class="gnote">előfordul: ' + g.at.join(', ') + '. sor</span>' : '';
+        var q = g.q ? '<span class="gnote">❓ ' + esc(g.q) + '</span>' : '';
+        html += '<li class="gitem">' +
+          '<span class="gmain">' +
+            '<span class="ghan" lang="zh-Hans">' + esc(g.w) + '</span>' +
+            (g.p ? '<span class="gpy">' + esc(g.p) + '</span>' : '') +
+            (g.m ? '<span class="ghu">' + esc(g.m) + '</span>' : '') +
+            at + q +
+          '</span>' +
+          '<button class="btn small" type="button" data-speak ' +
+            'data-speak-lang="zh-CN" data-text="' + esc(g.w) + '" ' +
+            'aria-label="Felolvasás kínaiul">🔊</button>' +
+          '</li>';
+      }
+      html += '</ul>';
+      html += '<p class="notice" data-voice-notice hidden></p>';
+    }
+
+    html += '<div class="btnrow">';
+    if (!finished) {
+      html += '<button class="btn" type="button" data-action="story-glossary">' +
+        'Vissza a sorhoz</button>';
+    }
+    html += '<button class="btn" type="button" data-action="restart-dialogue">' +
+      'Újrakezdés</button>' +
+      '<a class="btn primary" href="#/tortenetek">Listához</a>' +
+      '</div>';
+    html += '</div>';
+    return html;
+  }
+
+  function viewStory() {
+    var st = getStory(state.storyId);
+    if (!st) {
+      return '<div class="card"><p>Nincs ilyen történet.</p>' +
+        '<div class="btnrow"><a class="btn primary" href="#/tortenetek">' +
+        'Vissza a listához</a></div></div>';
+    }
+
+    var head = '<div class="metaline">' +
+      '<span class="tag">' + esc(st.zh) + '</span>' +
+      '<span class="tag">' + esc(st.hu) + '</span>' +
+      (st.py ? '<span class="tag">' + esc(st.py) + '</span>' : '') +
+      '</div>';
+
+    var flat = storyFlat(st);
+
+    if (state.storyGloss) {
+      return head + viewStoryGlossary(st, false);
+    }
+    if (state.lineIndex >= flat.length) {
+      return head + viewStoryGlossary(st, true);
+    }
+
+    var i = state.lineIndex;
+    var l = flat[i];
+
+    var html = head;
+    if (i === 0 || flat[i - 1].sec !== l.sec) {
+      html += '<p class="h2">' + esc(l.sec) + '</p>';
+    }
+    html += '<div class="card">';
+    html += '<p class="step">' + (i + 1) + ' / ' + flat.length +
+      (l.n ? ' · ' + l.n + '. sor' : '') + '</p>';
+    html += '<div class="linebox">';
+    html += '<span class="sp">' + (l.n ? l.n + '. sor' : '') + '</span>';
+    html += '<p class="han" lang="zh-Hans">' + esc(l.zh) + '</p>';
+    html += '<p class="py">' + esc(l.py) + '</p>';
+    html += '<p class="hu">' + esc(l.hu) + '</p>';
+    html += '</div>';
+    html += speakRow(l.zh, l.hu);
+    html += '</div>';
+
+    var playingNow = playIsOn();
+    html += '<div class="btnrow">' +
+      '<button class="btn primary" type="button" data-action="play" ' +
+        'data-speak-lang="zh-CN" aria-pressed="' + (playingNow ? 'true' : 'false') + '">' +
+        (playingNow ? '⏸ Szünet' : '▶ Lejátszás') + '</button>' +
+      '<button class="btn" type="button" data-action="story-glossary">' +
+        'Szójegyzék</button>' +
+      '</div>';
+
+    html += '<div class="btnrow tight">' +
+      '<button class="btn small" type="button" data-action="restart-line">' +
+        'Az elejéről</button>' +
+      '</div>';
+
+    html += '<div class="navbar">' +
+      '<button class="btn" type="button" data-action="prev"' +
+        (i === 0 ? ' disabled' : '') + '>← Előző</button>' +
+      '<button class="btn primary" type="button" data-action="next">' +
+        (i === flat.length - 1 ? 'Szójegyzék →' : 'Következő →') +
+      '</button>' +
+      '</div>';
+
+    html += '<div class="btnrow tight">' +
+      '<a class="btn small" href="#/tortenetek">Listához</a></div>';
+
     return html;
   }
 
@@ -10257,6 +10610,8 @@ a{color:var(--accent);}
     home: 'Kínai tanulás',
     dialogues: 'Párbeszédek',
     dialogue: 'Párbeszéd',
+    stories: 'Történetek',
+    story: 'Történet',
     slang: 'Szleng',
     voices: 'Hangbeállítások'
   };
@@ -10268,6 +10623,8 @@ a{color:var(--accent);}
     if (state.view === 'home') { html = viewHome(); }
     else if (state.view === 'dialogues') { html = viewDialogueList(); }
     else if (state.view === 'dialogue') { html = viewDialogue(); }
+    else if (state.view === 'stories') { html = viewStories(); }
+    else if (state.view === 'story') { html = viewStory(); }
     else if (state.view === 'slang') { html = viewSlang(); }
     else if (state.view === 'voices') { html = viewVoices(); }
     else { html = viewHome(); }
@@ -10278,6 +10635,10 @@ a{color:var(--accent);}
     if (state.view === 'dialogue') {
       var d = getDialogue(state.dialogueId);
       if (d) { title = d.title; }
+    }
+    if (state.view === 'story') {
+      var sto = getStory(state.storyId);
+      if (sto) { title = sto.zh + ' — ' + sto.hu; }
     }
     $('pageTitle').textContent = title;
     $('backBtn').hidden = (state.view === 'home');
@@ -10302,10 +10663,11 @@ a{color:var(--accent);}
   /* A „Következő” lépés egyetlen forrása: ezt hívja a manuális gomb
      ÉS a soros lejátszás is, így a nézet mindkét esetben ugyanúgy lapoz. */
   function stepNext() {
-    var d = getDialogue(state.dialogueId);
-    if (!d) { render(); return; }
-    if (state.lineIndex < d.lines.length) { state.lineIndex++; }
-    markDialogueLine(d.id, Math.min(state.lineIndex, d.lines.length));
+    var a = activeContent();
+    if (!a) { render(); return; }
+    if (state.lineIndex < a.lines.length) { state.lineIndex++; }
+    var li = Math.min(state.lineIndex, a.lines.length);
+    if (a.story) { markStoryLine(a.id, li); } else { markDialogueLine(a.id, li); }
     render();
   }
 
@@ -10320,8 +10682,11 @@ a{color:var(--accent);}
 
     if (action === 'prev') {
       if (state.lineIndex > 0) { state.lineIndex--; }
-      d = getDialogue(state.dialogueId);
-      if (d) { markDialogueLine(d.id, state.lineIndex); }
+      d = activeContent();
+      if (d) {
+        if (d.story) { markStoryLine(d.id, state.lineIndex); }
+        else { markDialogueLine(d.id, state.lineIndex); }
+      }
       render();
       playResync();
       return;
@@ -10335,8 +10700,11 @@ a{color:var(--accent);}
 
     if (action === 'restart-line') {
       state.lineIndex = 0;
-      d = getDialogue(state.dialogueId);
-      if (d) { markDialogueLine(d.id, 0); }
+      d = activeContent();
+      if (d) {
+        if (d.story) { markStoryLine(d.id, 0); }
+        else { markDialogueLine(d.id, 0); }
+      }
       render();
       playResync();
       return;
@@ -10344,16 +10712,25 @@ a{color:var(--accent);}
 
     if (action === 'restart-dialogue') {
       state.lineIndex = 0;
-      d = getDialogue(state.dialogueId);
+      state.storyGloss = false;
+      d = activeContent();
       if (d) {
-        var rec = progress.dialogues[d.id] || {};
+        var bag = d.story ? progress.stories : progress.dialogues;
+        var rec = bag[d.id] || {};
         rec.done = false;
         rec.line = 0;
-        progress.dialogues[d.id] = rec;
+        bag[d.id] = rec;
         saveProgress();
       }
       render();
       playResync();
+      return;
+    }
+
+    if (action === 'story-glossary') {
+      playStop();
+      state.storyGloss = !state.storyGloss;
+      render();
       return;
     }
 
@@ -10458,8 +10835,10 @@ a{color:var(--accent);}
       var sTxt = speakEl.getAttribute('data-text');
       var sLang = speakEl.getAttribute('data-speak-lang');
       // Előre legenerált hang, ha a manifestben megvan; különben élő TTS.
-      var sFile = (state.view === 'dialogue' && state.dialogueId)
-        ? PreAudio.fileFor(state.dialogueId, sTxt, (sLang === 'hu-HU') ? 'hu' : 'zh')
+      var act = (state.view === 'dialogue' || state.view === 'story')
+        ? activeContent() : null;
+      var sFile = act
+        ? PreAudio.fileFor(act.id, sTxt, (sLang === 'hu-HU') ? 'hu' : 'zh')
         : null;
       if (sFile) {
         PreAudio.playButton(sFile, null, function () {
