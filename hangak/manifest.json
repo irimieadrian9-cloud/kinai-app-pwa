@@ -1024,8 +1024,8 @@
    "huf": "s01/011-hu.mp3"
   },
   {
-   "zh": "王生心里很高兴，因为他一个人住。",
-   "hu": "Wang Sheng megörült, mert egyedül élt.",
+   "zh": "王生心里很高兴，因为他的书房没有别人。",
+   "hu": "Wang Sheng megörült, mert a tanulószobájában nem volt senki más.",
    "zhf": "s01/012-zh.mp3",
    "huf": "s01/012-hu.mp3"
   },
@@ -1595,13 +1595,13 @@
   },
   {
    "zh": "他说：“我本来可怜它。”",
-   "hu": "Azt mondta: „Szánalomra méltattam.",
+   "hu": "Azt mondta: „Szánalomra méltattam. ❓",
    "zhf": "s01/107-zh.mp3",
    "huf": "s01/107-hu.mp3"
   },
   {
    "zh": "“这个鬼东西竟敢这样！”",
-   "hu": "És ez a szörnyeteg mégis ezt merte tenni!”",
+   "hu": "És ez a szörnyeteg mégis ezt merte tenni!” ❓",
    "zhf": "s01/108-zh.mp3",
    "huf": "s01/108-hu.mp3"
   },
@@ -1733,55 +1733,55 @@
   },
   {
    "zh": "老妇人在屋里，吓得脸都白了。",
-   "hu": "Az öregasszony a szobában fehér lett az ijedtségtől.",
+   "hu": "Az öregasszony a szobában fehér lett az ijedtségtől. ❓",
    "zhf": "s01/130-zh.mp3",
    "huf": "s01/130-hu.mp3"
   },
   {
    "zh": "她慌慌张张地跑出门，想逃走。",
-   "hu": "Riadtan kiszaladt az ajtón, hogy elmeneküljön.",
+   "hu": "Riadtan kiszaladt az ajtón, hogy elmeneküljön. ❓",
    "zhf": "s01/131-zh.mp3",
    "huf": "s01/131-hu.mp3"
   },
   {
    "zh": "道士在后面追。",
-   "hu": "A szerzetes utána rohant.",
+   "hu": "A szerzetes utána rohant. ❓",
    "zhf": "s01/132-zh.mp3",
    "huf": "s01/132-hu.mp3"
   },
   {
    "zh": "他一剑打在老妇人身上。",
-   "hu": "Egy csapást mért az öregasszonyra.",
+   "hu": "Egy csapást mért az öregasszonyra. ❓",
    "zhf": "s01/133-zh.mp3",
    "huf": "s01/133-hu.mp3"
   },
   {
    "zh": "老妇人摔倒了。",
-   "hu": "Az öregasszony a földre esett.",
+   "hu": "Az öregasszony a földre esett. ❓",
    "zhf": "s01/134-zh.mp3",
    "huf": "s01/134-hu.mp3"
   },
   {
    "zh": "她身上的人皮一下子裂开，掉了下来。",
-   "hu": "Az emberi bőr hirtelen szétszakadt és lehullott róla.",
+   "hu": "Az emberi bőr hirtelen szétszakadt és lehullott róla. ❓",
    "zhf": "s01/135-zh.mp3",
    "huf": "s01/135-hu.mp3"
   },
   {
    "zh": "她变成了一个可怕的恶鬼。",
-   "hu": "Egy szörnyű démonná változott.",
+   "hu": "Egy szörnyű démonná változott. ❓",
    "zhf": "s01/136-zh.mp3",
    "huf": "s01/136-hu.mp3"
   },
   {
    "zh": "她躺在地上，像猪一样嚎叫。",
-   "hu": "A földön fekve, mint a disznó, ordított.",
+   "hu": "A földön fekve, mint a disznó, ordított. ❓",
    "zhf": "s01/137-zh.mp3",
    "huf": "s01/137-hu.mp3"
   },
   {
    "zh": "道士用木剑砍下了她的头。",
-   "hu": "A szerzetes levágta a fejét a fa karddal.",
+   "hu": "A szerzetes levágta a fejét a fa karddal. ❓",
    "zhf": "s01/138-zh.mp3",
    "huf": "s01/138-hu.mp3"
   },
@@ -1853,7 +1853,7 @@
   },
   {
    "zh": "卷的时候还发出声音。",
-   "hu": "Közben sercegő hang hallatszott.",
+   "hu": "Közben sercegő hang hallatszott. ❓",
    "zhf": "s01/150-zh.mp3",
    "huf": "s01/150-hu.mp3"
   },
@@ -2015,13 +2015,13 @@
   },
   {
    "zh": "他说：“天下男人都是丈夫。”",
-   "hu": "Azt mondta: „Minden férfi férj lehet.”",
+   "hu": "Azt mondta: „Minden férfi férj lehet.” ❓",
    "zhf": "s01/177-zh.mp3",
    "huf": "s01/177-hu.mp3"
   },
   {
    "zh": "“你救活他干什么？”",
-   "hu": "„Minek kelted életre?”",
+   "hu": "„Minek kelted életre?” ❓",
    "zhf": "s01/178-zh.mp3",
    "huf": "s01/178-hu.mp3"
   },
@@ -2069,7 +2069,7 @@
   },
   {
    "zh": "乞丐咳出一大口痰，抓在手里。",
-   "hu": "A koldus egy nagy adag köpetést köhögött ki, és a kezébe fogta.",
+   "hu": "A koldus egy nagy adag köpetést köhögött ki, és a kezébe fogta. ❓",
    "zhf": "s01/186-zh.mp3",
    "huf": "s01/186-hu.mp3"
   },
@@ -2111,7 +2111,7 @@
   },
   {
    "zh": "它咯噔咯噔地往下走。",
-   "hu": "Lefelé haladt, egyre lejjebb a nyelőcsövén.",
+   "hu": "Lefelé haladt, egyre lejjebb a nyelőcsövén. ❓",
    "zhf": "s01/193-zh.mp3",
    "huf": "s01/193-hu.mp3"
   },
@@ -2201,7 +2201,7 @@
   },
   {
    "zh": "她只想一死了之。",
-   "hu": "Csak meg akart halni.",
+   "hu": "Csak meg akart halni. ❓",
    "zhf": "s01/208-zh.mp3",
    "huf": "s01/208-hu.mp3"
   },
@@ -2417,13 +2417,13 @@
   },
   {
    "zh": "有的人贪图别人的美色。",
-   "hu": "Vannak, akik más szépségére pályáznak.",
+   "hu": "Vannak, akik más szépségére pályáznak. ❓",
    "zhf": "s01/244-zh.mp3",
    "huf": "s01/244-hu.mp3"
   },
   {
    "zh": "结果，他的妻子也要吃别人的唾沫。",
-   "hu": "És végül a feleségének is mások nyálát kell megennie.",
+   "hu": "És végül a feleségének is mások nyálát kell megennie. ❓",
    "zhf": "s01/245-zh.mp3",
    "huf": "s01/245-hu.mp3"
   },
@@ -2503,7 +2503,7 @@
   },
   {
    "zh": "忽然，他看见了一片桃树林。",
-   "hu": "Hirtelen egy barackfa-ligetet látott.",
+   "hu": "Hirtelen egy barackfa-ligetet látott. ❓",
    "zhf": "s02/009-zh.mp3",
    "huf": "s02/009-hu.mp3"
   },
@@ -2533,7 +2533,7 @@
   },
   {
    "zh": "岸边长着又香又好看的草。",
-   "hu": "A parton illatos, szép fű nőtt.",
+   "hu": "A parton illatos, szép fű nőtt. ❓",
    "zhf": "s02/014-zh.mp3",
    "huf": "s02/014-hu.mp3"
   },
@@ -2971,7 +2971,7 @@
   },
   {
    "zh": "回到武陵郡城，渔人去见太守。",
-   "hu": "Visszatérve Wuling városába, a halász a helytartóhoz ment.",
+   "hu": "Visszatérve Wuling városába, a halász a helytartóhoz ment. ❓",
    "zhf": "s02/087-zh.mp3",
    "huf": "s02/087-hu.mp3"
   },
@@ -3025,7 +3025,7 @@
   },
   {
    "zh": "他是一个品德高尚的读书人。",
-   "hu": "Egy nemeslelkű, művelt ember volt.",
+   "hu": "Egy nemeslelkű, művelt ember volt. ❓",
    "zhf": "s02/096-zh.mp3",
    "huf": "s02/096-hu.mp3"
   },
