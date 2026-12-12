@@ -105,6 +105,14 @@ a{color:var(--accent);}
 .btnrow{display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;}
 .btnrow > .btn{flex:1 1 140px;}
 .btnrow.tight > .btn{flex:1 1 auto;}
+.viewswitch{display:flex; gap:6px; margin-top:10px;}
+.viewswitch-btn{
+  flex:1 1 0; min-height:44px; padding:8px 12px; border-radius:12px;
+  border:1px solid var(--line); background:var(--card2); color:var(--muted);
+  font-family:inherit; font-size:.9rem; font-weight:600; cursor:pointer;
+}
+.viewswitch-btn:active{transform:translateY(1px);}
+.viewswitch-btn.is-on{background:var(--accent); border-color:var(--accent); color:var(--accent-t);}
 
 /* ---------- belépő kártyák ---------- */
 .entry{
@@ -862,9 +870,9 @@ a{color:var(--accent);}
       },
       {
        "n": 13,
-       "zh": "王生心里很高兴，因为他一个人住。",
-       "py": "Wáng Shēng xīn lǐ hěn gāoxìng, yīnwèi tā yí ge rén zhù.",
-       "hu": "Wang Sheng megörült, mert egyedül élt."
+       "zh": "王生心里很高兴，因为他的书房没有别人。",
+       "py": "Wáng Shēng xīn lǐ hěn gāoxìng, yīnwèi tā de shūfáng méiyǒu biérén.",
+       "hu": "Wang Sheng megörült, mert a tanulószobájában nem volt senki más."
       },
       {
        "n": 14,
@@ -1474,14 +1482,14 @@ a{color:var(--accent);}
        "n": 108,
        "zh": "他说：“我本来可怜它。”",
        "py": "Tā shuō: “Wǒ běnlái kělián tā.”",
-       "hu": "Azt mondta: „Szánalomra méltattam.",
+       "hu": "Azt mondta: „Szánalomra méltattam. ❓",
        "q": "A 鬼子 szót 鬼东西-ként adtam vissza (szörnyeteg); eredetileg a démon gúnyneve is lehetne, a pontos árnyalat nem ellenőrizhető."
       },
       {
        "n": 109,
        "zh": "“这个鬼东西竟敢这样！”",
        "py": "“Zhège guǐ dōngxi jìng gǎn zhèyàng!”",
-       "hu": "És ez a szörnyeteg mégis ezt merte tenni!”",
+       "hu": "És ez a szörnyeteg mégis ezt merte tenni!” ❓",
        "q": "A 鬼子 szót 鬼东西-ként adtam vissza (szörnyeteg); eredetileg a démon gúnyneve is lehetne, a pontos árnyalat nem ellenőrizhető."
       },
       {
@@ -1622,63 +1630,63 @@ a{color:var(--accent);}
        "n": 131,
        "zh": "老妇人在屋里，吓得脸都白了。",
        "py": "Lǎo fùrén zài wū li, xià de liǎn dōu bái le.",
-       "hu": "Az öregasszony a szobában fehér lett az ijedtségtől.",
+       "hu": "Az öregasszony a szobában fehér lett az ijedtségtől. ❓",
        "q": "Az eredetiben 妪 (yù, vénasszony) szerepel; a könnyebb olvasat kedvéért 老妇人 (lǎo fùrén) szót használtam."
       },
       {
        "n": 132,
        "zh": "她慌慌张张地跑出门，想逃走。",
        "py": "Tā huānghuāngzhāngzhāng de pǎo chū mén, xiǎng táo zǒu.",
-       "hu": "Riadtan kiszaladt az ajtón, hogy elmeneküljön.",
+       "hu": "Riadtan kiszaladt az ajtón, hogy elmeneküljön. ❓",
        "q": "Az eredetiben 妪 (yù, vénasszony) szerepel; a könnyebb olvasat kedvéért 老妇人 (lǎo fùrén) szót használtam."
       },
       {
        "n": 133,
        "zh": "道士在后面追。",
        "py": "Dàoshì zài hòumiàn zhuī.",
-       "hu": "A szerzetes utána rohant.",
+       "hu": "A szerzetes utána rohant. ❓",
        "q": "Az eredetiben 妪 (yù, vénasszony) szerepel; a könnyebb olvasat kedvéért 老妇人 (lǎo fùrén) szót használtam."
       },
       {
        "n": 134,
        "zh": "他一剑打在老妇人身上。",
        "py": "Tā yí jiàn dǎ zài lǎo fùrén shēnshang.",
-       "hu": "Egy csapást mért az öregasszonyra.",
+       "hu": "Egy csapást mért az öregasszonyra. ❓",
        "q": "Az eredetiben 妪 (yù, vénasszony) szerepel; a könnyebb olvasat kedvéért 老妇人 (lǎo fùrén) szót használtam."
       },
       {
        "n": 135,
        "zh": "老妇人摔倒了。",
        "py": "Lǎo fùrén shuāi dǎo le.",
-       "hu": "Az öregasszony a földre esett.",
+       "hu": "Az öregasszony a földre esett. ❓",
        "q": "Az eredetiben 妪 (yù, vénasszony) szerepel; a könnyebb olvasat kedvéért 老妇人 (lǎo fùrén) szót használtam."
       },
       {
        "n": 136,
        "zh": "她身上的人皮一下子裂开，掉了下来。",
        "py": "Tā shēnshang de rénpí yíxiàzi liè kāi, diào le xiàlai.",
-       "hu": "Az emberi bőr hirtelen szétszakadt és lehullott róla.",
+       "hu": "Az emberi bőr hirtelen szétszakadt és lehullott róla. ❓",
        "q": "Az eredetiben 妪 (yù, vénasszony) szerepel; a könnyebb olvasat kedvéért 老妇人 (lǎo fùrén) szót használtam."
       },
       {
        "n": 137,
        "zh": "她变成了一个可怕的恶鬼。",
        "py": "Tā biànchéng le yí ge kěpà de èguǐ.",
-       "hu": "Egy szörnyű démonná változott.",
+       "hu": "Egy szörnyű démonná változott. ❓",
        "q": "Az eredetiben 妪 (yù, vénasszony) szerepel; a könnyebb olvasat kedvéért 老妇人 (lǎo fùrén) szót használtam."
       },
       {
        "n": 138,
        "zh": "她躺在地上，像猪一样嚎叫。",
        "py": "Tā tǎng zài dìshang, xiàng zhū yíyàng háojiào.",
-       "hu": "A földön fekve, mint a disznó, ordított.",
+       "hu": "A földön fekve, mint a disznó, ordított. ❓",
        "q": "Az eredetiben 妪 (yù, vénasszony) szerepel; a könnyebb olvasat kedvéért 老妇人 (lǎo fùrén) szót használtam."
       },
       {
        "n": 139,
        "zh": "道士用木剑砍下了她的头。",
        "py": "Dàoshì yòng mùjiàn kǎn xià le tā de tóu.",
-       "hu": "A szerzetes levágta a fejét a fa karddal.",
+       "hu": "A szerzetes levágta a fejét a fa karddal. ❓",
        "q": "Az eredetiben 妪 (yù, vénasszony) szerepel; a könnyebb olvasat kedvéért 老妇人 (lǎo fùrén) szót használtam."
       },
       {
@@ -1751,7 +1759,7 @@ a{color:var(--accent);}
        "n": 151,
        "zh": "卷的时候还发出声音。",
        "py": "Juǎn de shíhou hái fāchū shēngyīn.",
-       "hu": "Közben sercegő hang hallatszott.",
+       "hu": "Közben sercegő hang hallatszott. ❓",
        "q": "Az eredeti 如卷画轴声 (mint egy képtekercs feltekerésének hangja) egyszerűsítve; a hasonlat HSK 2–3 szintre egyszerűsítve."
       },
       {
@@ -1922,14 +1930,14 @@ a{color:var(--accent);}
        "n": 178,
        "zh": "他说：“天下男人都是丈夫。”",
        "py": "Tā shuō: “Tiānxià nánrén dōu shì zhàngfu.”",
-       "hu": "Azt mondta: „Minden férfi férj lehet.”",
+       "hu": "Azt mondta: „Minden férfi férj lehet.” ❓",
        "q": "Az eredeti 人尽夫也，活之何为 szójátékát 天下男人都是丈夫 / 你救活他干什么 alakra fordítottam; a koldus tréfás-logikai értelmezése bizonytalan."
       },
       {
        "n": 179,
        "zh": "“你救活他干什么？”",
        "py": "“Nǐ jiùhuó tā gàn shénme?”",
-       "hu": "„Minek kelted életre?”",
+       "hu": "„Minek kelted életre?” ❓",
        "q": "Az eredeti 人尽夫也，活之何为 szójátékát 天下男人都是丈夫 / 你救活他干什么 alakra fordítottam; a koldus tréfás-logikai értelmezése bizonytalan."
       },
       {
@@ -1978,7 +1986,7 @@ a{color:var(--accent);}
        "n": 187,
        "zh": "乞丐咳出一大口痰，抓在手里。",
        "py": "Qǐgài ké chū yí dà kǒu tán, zhuā zài shǒu lǐ.",
-       "hu": "A koldus egy nagy adag köpetést köhögött ki, és a kezébe fogta.",
+       "hu": "A koldus egy nagy adag köpetést köhögött ki, és a kezébe fogta. ❓",
        "q": "Az eredeti 咯痰唾盈把 (annyi köpet, amennyi egy marokba fér) 一大口痰-ként szerepel; a 盈把 pontos visszaadása HSK 2–3-on nehéz."
       },
       {
@@ -2021,7 +2029,7 @@ a{color:var(--accent);}
        "n": 194,
        "zh": "它咯噔咯噔地往下走。",
        "py": "Tā gédēng gédēng de wǎng xià zǒu.",
-       "hu": "Lefelé haladt, egyre lejjebb a nyelőcsövén.",
+       "hu": "Lefelé haladt, egyre lejjebb a nyelőcsövén. ❓",
        "q": "A 咯噔咯噔 (gédēng gédēng) hangutánzó szó az én találmányom; az eredetiben csak 格格而下 áll (kattogva lefelé)."
       },
       {
@@ -2120,7 +2128,7 @@ a{color:var(--accent);}
        "n": 209,
        "zh": "她只想一死了之。",
        "py": "Tā zhǐ xiǎng yì sǐ le zhī.",
-       "hu": "Csak meg akart halni.",
+       "hu": "Csak meg akart halni. ❓",
        "q": "Az 一死了之 (egy halállal mindent elintézni) állapotnév a HSK 3 fölött van; az eredeti 但愿即死 miatt tartottam meg."
       },
       {
@@ -2345,14 +2353,14 @@ a{color:var(--accent);}
        "n": 245,
        "zh": "有的人贪图别人的美色。",
        "py": "Yǒu de rén tāntú biérén de měisè.",
-       "hu": "Vannak, akik más szépségére pályáznak.",
+       "hu": "Vannak, akik más szépségére pályáznak. ❓",
        "q": "Az eredeti 爱人之色而渔之，妻亦将食人之唾而甘之矣 összevonva; a 甘之 (és édesnek találja) kimaradt."
       },
       {
        "n": 246,
        "zh": "结果，他的妻子也要吃别人的唾沫。",
        "py": "Jiéguǒ, tā de qīzi yě yào chī biérén de tuòmo.",
-       "hu": "És végül a feleségének is mások nyálát kell megennie.",
+       "hu": "És végül a feleségének is mások nyálát kell megennie. ❓",
        "q": "Az eredeti 爱人之色而渔之，妻亦将食人之唾而甘之矣 összevonva; a 甘之 (és édesnek találja) kimaradt."
       },
       {
@@ -2777,6 +2785,7 @@ a{color:var(--accent);}
      "p": "shūfáng",
      "m": "tanulószoba, könyvszoba",
      "at": [
+      13,
       16,
       45,
       75
@@ -5952,7 +5961,705 @@ a{color:var(--accent);}
       249
      ]
     }
-   ]
+   ],
+   "orig": {
+    "lines": 107,
+    "sections": [
+     {
+      "id": "s01-o1",
+      "t": "I. bekezdés",
+      "lines": [
+       {
+        "n": 1,
+        "zh": "太原王生早行，遇一女郎，抱襆獨奔，甚艱于步。",
+        "py": "Tàiyuán Wáng Shēng zǎo xíng, yù yì nǚláng, bào fú dú bēn, shèn jiān yú bù.",
+        "hu": "„Taiyuanbeli Wang Sheng korán útra kelt, és találkozott egy leánnyal, aki a csomagjával egyedül futott, lépteivel alig bírt.\""
+       },
+       {
+        "n": 2,
+        "zh": "急走趁之，乃二八姝麗。",
+        "py": "jí zǒu chèn zhī, nǎi èr bā shū lì.",
+        "hu": "„Sietve utána iramodott, s kiderült: tizenhat éves szépség.\""
+       },
+       {
+        "n": 3,
+        "zh": "心相愛樂，問：「何夙夜踽踽獨行？」",
+        "py": "xīn xiāng ài lè, wèn: ‚hé sù yè jǔ jǔ dú xíng?'",
+        "hu": "„Szíve szerelmes örömmel viseltetett iránta, és megkérdezte: ‚Miért járkálsz éjjel-nappal egymagad, magányosan?'\""
+       },
+       {
+        "n": 4,
+        "zh": "女曰：「行道之人，不能解愁懮，何勞相問。」",
+        "py": "nǚ yuē: „xíng dào zhī rén, bù néng jiě chóu yōu, hé láo xiāng wèn.\"",
+        "hu": "„A lány mondta: ‚Az úton járó ember nem oldhatja meg más bánatát-baját; minek fárasztod magad a kérdeződéssel.'\""
+       },
+       {
+        "n": 5,
+        "zh": "生曰：「卿何愁懮？或可效力，不辭也。」",
+        "py": "shēng yuē: „qīng hé chóu yōu? huò kě xiào lì, bù cí yě.\"",
+        "hu": "„Sheng mondta: ‚Milyen bánatod-bajod van? Talán tudok segíteni, nem vonakodom.'\""
+       },
+       {
+        "n": 6,
+        "zh": "女黯然曰：「父母貪賂，鬻妾朱門。嫡妒甚，朝詈而夕楚辱之，所弗堪也，將遠遁耳。」",
+        "py": "nǚ àn rán yuē: „fù mǔ tān lù, yù qiè zhū mén. dí dù shèn, zhāo lì ér xī chǔ rǔ zhī, suǒ fú kān yě, jiāng yuǎn dùn ěr.\"",
+        "hu": "„A lány elborulva mondta: ‚Szüleim mohók voltak a pénzért, eladtak engem (mint ágyast) egy vörös kapujú (nemesi) házhoz. A főfeleség irigysége hatalmas: reggel szidalmaz, este bottal kínoz és megaláz — ezt nem bírom el, messze menekülök hát.'\""
+       },
+       {
+        "n": 7,
+        "zh": "問：「何之？」",
+        "py": "wèn: ‚hé zhī?'",
+        "hu": "„Megkérdezte: ‚Hová mész?'\""
+       },
+       {
+        "n": 8,
+        "zh": "曰：「在亡之人，烏有定所。」",
+        "py": "yuē: „zài wáng zhī rén, wū yǒu dìng suǒ.\"",
+        "hu": "„(A lány) mondta: ‚A menekülő embernek hol lenne állandó lakóhelye?'\""
+       },
+       {
+        "n": 9,
+        "zh": "生言：「敝廬不遠，即煩枉顧。」",
+        "py": "shēng yán: „bì lú bù yuǎn, jí fán wǎng gù.\"",
+        "hu": "„Sheng mondta: ‚Nyomorult kunyhóm nincs messze; kérlek, fáraszd magad hozzám (térj be).'\""
+       },
+       {
+        "n": 10,
+        "zh": "女喜，從之。",
+        "py": "nǚ xǐ, cóng zhī.",
+        "hu": "„A lány megörült, és követte őt.\""
+       },
+       {
+        "n": 11,
+        "zh": "生代攜襆物，導與同歸。",
+        "py": "shēng dài xié fú wù, dǎo yǔ tóng guī.",
+        "hu": "„Sheng helyette vitte a csomagját, vezette őt, és együtt tértek haza.\""
+       },
+       {
+        "n": 12,
+        "zh": "女顧室無人，問：「君何無家口？」",
+        "py": "nǚ gù shì wú rén, wèn: „jūn hé wú jiā kǒu?\"",
+        "hu": "„A lány körülnézett, a szobában nem volt senki, és megkérdezte: ‚Uram, miért nincs családod (feleséged, gyereked)?'\""
+       },
+       {
+        "n": 13,
+        "zh": "答云：「齋耳。」",
+        "py": "dá yún: „zhāi ěr.\"",
+        "hu": "„(Ő) így felelt: ‚Csak a tanulmányi szobám (lakosztályom).'\""
+       },
+       {
+        "n": 14,
+        "zh": "女曰：「此所良佳。",
+        "py": "nǚ yuē: „cǐ suǒ liáng jiā.\"",
+        "hu": "„A lány mondta: ‚Ez a hely igen jó.'\""
+       },
+       {
+        "n": 15,
+        "zh": "如憐妾而活之，須秘密，勿泄。」",
+        "py": "rú lián qiè ér huó zhī, xū mì mì, wù xiè.",
+        "hu": "„Ha megszán engem és életben tart, titokban kell lennie — ne áruld el.\""
+       },
+       {
+        "n": 16,
+        "zh": "生諾之，乃與寢合，使匿密室，過數日而人不知也。",
+        "py": "shēng nuò zhī, nǎi yǔ qǐn hé, shǐ nì mì shì, guò shù rì ér rén bù zhī yě.",
+        "hu": "„Sheng megígérte neki, majd vele házasságot (nemi érintkezést) létesített, elrejtette egy titkos szobában, és több nap telt el úgy, hogy senki sem tudott róla.\""
+       },
+       {
+        "n": 17,
+        "zh": "生微告妻。",
+        "py": "shēng wēi gào qī.",
+        "hu": "„Sheng titokban (alig észrevehetően) elmondta a feleségének.\""
+       },
+       {
+        "n": 18,
+        "zh": "妻陳疑為大家媵妾，勸遣之。生不聽。",
+        "py": "qī Chén yí wéi dà jiā yìng qiè, quàn qiǎn zhī. Shēng bù tīng.",
+        "hu": "„Chen, a felesége, úgy gondolta, hogy egy nagy ház ágyasa (a menyasszonyt kísérő rabszolganő), és rábeszélte, hogy küldje el. Sheng nem hallgatott rá.\""
+       }
+      ]
+     },
+     {
+      "id": "s01-o2",
+      "t": "II. bekezdés",
+      "lines": [
+       {
+        "n": 19,
+        "zh": "偶適市，遇一道士，顧生而愕。",
+        "py": "ǒu shì shì, yù yí dào shì, gù shēng ér è.",
+        "hu": "„Egyszer a piacra ment, ahol találkozott egy táncsival (taoista szerzetessel); az ránézett Shengre, és elcsodálkozott.\""
+       },
+       {
+        "n": 20,
+        "zh": "問：「何所遇？」",
+        "py": "wèn: ‚hé suǒ yù?'",
+        "hu": "„Megkérdezte: ‚Mivel találkoztál?'\""
+       },
+       {
+        "n": 21,
+        "zh": "答言：「無之。」",
+        "py": "dá yán: „wú zhī.\"",
+        "hu": "„(Sheng) így felelt: ‚Semmivel.'\""
+       },
+       {
+        "n": 22,
+        "zh": "道士曰：「君身邪氣縈繞，何言無？」",
+        "py": "dào shì yuē: „jūn shēn xié qì yíng rào, hé yán wú?\"",
+        "hu": "„A táncsi mondta: ‚Testedet gonosz lélek körülfonta — hogyan mondhatod, hogy semmi?'\"",
+        "q": "邪氣 — szó szerint „gonosz qi/lég\"; a magyarban „gonosz lélek (erő)\"-ként oldottam fel."
+       },
+       {
+        "n": 23,
+        "zh": "生又力白。",
+        "py": "shēng yòu lì bái.",
+        "hu": "„Sheng ismét hevesen tagadta (ártatlanságát).\""
+       },
+       {
+        "n": 24,
+        "zh": "道士乃去，曰：「惑哉！世固有死將臨而不悟者。」",
+        "py": "dào shì nǎi qù, yuē: „huò zāi! shì gù yǒu sǐ jiāng lín ér bù wù zhě.\"",
+        "hu": "„A táncsi aztán távozott, így szólván: ‚Mily megtévesztett! Valóban vannak a világon olyanok, akik nem ébrednek rá, hogy a halál már rajtuk ül.'\""
+       },
+       {
+        "n": 25,
+        "zh": "生以其言異，頗疑女；",
+        "py": "shēng yǐ qí yán yì, pō yí nǚ;",
+        "hu": "„Sheng, mivel szavai különösek voltak, kissé gyanakodni kezdett a lányra;\""
+       },
+       {
+        "n": 26,
+        "zh": "轉思明明麗人，何至為妖，意道士借魘禳以獵食者。",
+        "py": "zhuǎn sī míng míng lì rén, hé zhì wéi yāo, yì dào shì jiè yǎn ráng yǐ liè shí zhě.",
+        "hu": "„de aztán arra gondolt: nyilvánvalóan szép asszony, hogyan lenne szörnyeteg; úgy vélte, a táncsi az exorcizmus (rítus) mögé bújva vadászik a megélhetésre (csaló).\""
+       },
+       {
+        "n": 27,
+        "zh": "無何，至齋門，門內杜，不得入；",
+        "py": "wú hé, zhì zhāi mén, mén nèi dù, bù dé rù;",
+        "hu": "„Nem sokkal rá a tanulmányi szoba kapujához ért; belülről eltorlaszolták, nem tudott bemenni;\""
+       },
+       {
+        "n": 28,
+        "zh": "心疑所作，乃窬垝垣，則室門亦閉。",
+        "py": "xīn yí suǒ zuò, nǎi yú guǐ yuán, zé shì mén yì bì.",
+        "hu": "„szíve gyanakodott a történtekre, ezért átmászott a romos kerítésen — a szoba ajtaja is zárva volt.\""
+       },
+       {
+        "n": 29,
+        "zh": "躡跡而窗窺之，見一獰鬼，面翠色，齒巉巉如鋸；",
+        "py": "niè jì ér chuāng kuī zhī, jiàn yì níng guǐ, miàn cuì sè, chǐ chán chán rú jù;",
+        "hu": "„Lopakodva belest az ablakon, és látott egy rettentő démont, zöld arccal, fűrészszerűen hegyes fogakkal;\""
+       },
+       {
+        "n": 30,
+        "zh": "鋪人皮于榻上，執彩筆而繪之；",
+        "py": "pū rén pí yú tà shàng, zhí cǎi bǐ ér huì zhī;",
+        "hu": "„kiterített egy emberi bőrt az ágyra, színes ecsetet fogott, és festette azt;\""
+       },
+       {
+        "n": 31,
+        "zh": "已而擲筆，舉皮如振衣狀，披于身，遂化為女子。",
+        "py": "yǐ ér zhì bǐ, jǔ pí rú zhèn yī zhuàng, pī yú shēn, suì huà wéi nǚ zǐ.",
+        "hu": "„aztán eldobta az ecsetet, felemelte a bőrt, mintha ruhát rázna ki, magára terítette, és így nővé változott.\""
+       },
+       {
+        "n": 32,
+        "zh": "睹此狀，大懼，獸伏而出。",
+        "py": "dǔ cǐ zhuàng, dà jù, shòu fú ér chū.",
+        "hu": "„Ezt látva nagyon megijedt, és fenekestül (állatként meghúzódva) kimenekült.\""
+       }
+      ]
+     },
+     {
+      "id": "s01-o3",
+      "t": "III. bekezdés",
+      "lines": [
+       {
+        "n": 33,
+        "zh": "急追道士，不知所往；",
+        "py": "jí zhuī dào shì, bù zhī suǒ wǎng;",
+        "hu": "„Sietve utána eredt a táncsinak, de nem tudta, hová tűnt;\""
+       },
+       {
+        "n": 34,
+        "zh": "遍跡之，遇于野，長跪乞救。",
+        "py": "biàn jì zhī, yù yú yě, cháng guì qǐ jiù.",
+        "hu": "„mindenütt kereste, a mezőn találkozott vele, térdre rogyva könyörgött, hogy segítsen.\""
+       },
+       {
+        "n": 35,
+        "zh": "道士曰：「請遣除之。此物亦良苦，甫能覓代者，予亦不忍傷其生。」",
+        "py": "dào shì yuē: „qǐng qiǎn chú zhī. cǐ wù yì liáng kǔ, fǔ néng mì dài zhě, yǔ yì bù rěn shāng qí shēng.\"",
+        "hu": "„A táncsi mondta: ‚Kérem, bocsásson az elűzésétől (nem teszem meg). Ennek a lénynek is megvan a maga szenvedése: alig talált maga helyett valakit, én meg nem tudom elvenni az életét.'\"",
+        "q": "— Kutatás (2026-12-11) megállapította: a 請 udvarias kérő formula („kérem, űzze el\" / „engedje, hogy elűzzem\"), NEM elutasítás; a vonakodás a mondat második felében van (予亦不忍伤其生 = „én sem akarnám elvenni az életét\"). A 請遣除之 mondat tulajdonosa vitatott: a 白鹿书院 kiadás szerint Wang kér, a szómagyarázatos kiadás szerint a 道士 válaszol — a mi forrásunk (Wikisource) a 道士 szavának adja, ehhez igazodik ez a fordítás. Források: bailushuyuan.org, naver blog, Gutenberg (Giles), Cathay Tales, Jade Wisdom."
+       },
+       {
+        "n": 36,
+        "zh": "乃以蠅拂授生，令掛寢門，臨別，約會于青帝廟。",
+        "py": "nǎi yǐ yíng fú shòu shēng, lìng guà qǐn mén, lín bié, yuē huì yú Qīngdì Miào.",
+        "hu": "„Aztán egy szúnyogűző szőrseprűt adott Shengnek, hogy akassza a hálószoba ajtajára; búcsúzóul megbeszéltek egy találkozót a Qīngdì-templomban (a Kék Császár temploma).\""
+       },
+       {
+        "n": 37,
+        "zh": "生歸，不敢入齋，乃寢內室，懸拂焉。",
+        "py": "shēng guī, bù gǎn rù zhāi, nǎi qǐn nèi shì, xuán fú yān.",
+        "hu": "„Sheng hazatért, nem mert bemenni a tanulmányi szobába, inkább a belső szobában aludt, és ott függesztette fel a seprűt.\""
+       },
+       {
+        "n": 38,
+        "zh": "一更許，聞門外戢戢有聲。",
+        "py": "yì gēng xǔ, wén mén wài jí jí yǒu shēng.",
+        "hu": "„Az első őr (körülbelül este tíz óra) táján halk csörgő-zörgő hangot hallott az ajtón kívül.\""
+       },
+       {
+        "n": 39,
+        "zh": "自不敢窺。",
+        "py": "zì bù gǎn kuī.",
+        "hu": "„Maga nem mert kitekinteni.\""
+       },
+       {
+        "n": 40,
+        "zh": "但見女子來，望拂子不敢進；",
+        "py": "dàn jiàn nǚ zǐ lái, wàng fú zǐ bù gǎn jìn;",
+        "hu": "„Csak azt látta, hogy a lány jön; a seprűt látva nem mert közelebb lépni;\""
+       },
+       {
+        "n": 41,
+        "zh": "立而切齒，良久乃去。",
+        "py": "lì ér qiè chǐ, liáng jiǔ nǎi qù.",
+        "hu": "„Állt, és fogait szorította, jó darabig, aztán távozott.\""
+       },
+       {
+        "n": 42,
+        "zh": "少時復來，罵曰：「道士嚇我。終不然，寧入口而吐之耶！」",
+        "py": "shǎo shí fù lái, mà yuē: „dào shì xià wǒ. zhōng bù rán, nìng rù kǒu ér tǔ zhī yé!\"",
+        "hu": "„Kis idő múlva újra jött, és így szidta: ‚A táncsi megijesztett. Vajon inkább a számba veszem, és kiköpöm?!' (ti. nem hátrálok meg, bemegyek.)\"",
+        "q": "— Kutatás (2026-12-11) megállapította: a 終不然 = „nem tűröm, hogy így legyen\" (nemtűrés), a 宁 (nìng) tagadó rhetorikai kérdés („hiszen?\"); a mondat értelme: „Nem hagyom magam! Hiszen már a számba került — kiköpném?\" — a zsákmányt nem adja vissza. Giles, Cathay Tales és Jade Wisdom fordítása egyezik ezzel."
+       },
+       {
+        "n": 43,
+        "zh": "取拂碎之，壞寢門而入，徑登生床，裂生腹，掬生心而去。",
+        "py": "qǔ fú suì zhī, huài qǐn mén ér rù, jìng dēng shēng chuáng, liè shēng fù, jū shēng xīn ér qù.",
+        "hu": "„Kivette a seprűt, összetörte, betörte a hálószoba ajtaját és bement, egyenesen Sheng ágyára lépett, felhasította Sheng hasát, kikapta a szívét, és távozott.\""
+       }
+      ]
+     },
+     {
+      "id": "s01-o4",
+      "t": "IV. bekezdés",
+      "lines": [
+       {
+        "n": 44,
+        "zh": "妻號，婢入燭之，生已死，腔血狼藉。",
+        "py": "qī háo, bì rù zhú zhī, shēng yǐ sǐ, qiāng xuè láng jí.",
+        "hu": "„A feleség felkiáltott; egy szolgáló bement, gyertyát gyújtott — Sheng már halott volt, a testüreg vértől elborulva.\""
+       },
+       {
+        "n": 45,
+        "zh": "陳駭涕不敢聲，明日，使弟二郎奔告道士，",
+        "py": "Chén hài tì bù gǎn shēng, míng rì, shǐ dì Èr Láng bèn gào dào shì,",
+        "hu": "„Chen rémületében sírt, de nem mert hangot adni; másnap a testvér, Èr Láng, elszaladt a táncsihoz, hogy értesítse,"
+       },
+       {
+        "n": 46,
+        "zh": "道士怒曰：「我固憐之，鬼子乃敢爾！」",
+        "py": "dào shì nù yuē: „wǒ gù lián zhī, guǐ zǐ nǎi gǎn ěr!\"",
+        "hu": "„A táncsi haragosan mondta: ‚Én megszántam, és a szörnyeteg mégis meg merte ezt tenni!'\""
+       },
+       {
+        "n": 47,
+        "zh": "即從生弟來，女子已失所在，",
+        "py": "jí cóng shēng dì lái, nǚ zǐ yǐ shī suǒ zài,",
+        "hu": "„Azonnal Sheng testvérével tartott; a lány már sehol sem volt,"
+       },
+       {
+        "n": 48,
+        "zh": "既而仰首四望，曰：「幸遁未遠。」",
+        "py": "jì ér yǎng shǒu sì wàng, yuē: „xìng dùn wèi yuǎn.\"",
+        "hu": "„azután felemelte a fejét, körbenézett, és mondta: ‚Szerencsére nem menekült messzire.'\""
+       },
+       {
+        "n": 49,
+        "zh": "問：「南院誰家？」",
+        "py": "wèn: „nán yuàn shuí jiā?\"",
+        "hu": "„Megkérdezte: ‚Kié a déli udvar (szárnyépület)?'\""
+       },
+       {
+        "n": 50,
+        "zh": "二郎曰：「小生所舍也。」",
+        "py": "Èr Láng yuē: „xiǎo shēng suǒ shè yě.\"",
+        "hu": "„Èr Láng mondta: ‚Az én lakásom (ott lakom).'\""
+       },
+       {
+        "n": 51,
+        "zh": "道士曰：「現在君所。」",
+        "py": "dào shì yuē: „xiàn zài jūn suǒ.\"",
+        "hu": "„A táncsi mondta: ‚Éppen a te helyeden (lakásodban) van.'\""
+       },
+       {
+        "n": 52,
+        "zh": "二郎愕然，以為未有。",
+        "py": "Èr Láng è rán, yǐ wéi wèi yǒu.",
+        "hu": "„Èr Láng megdöbbent, úgy gondolta, hogy ilyen nincs.\""
+       },
+       {
+        "n": 53,
+        "zh": "道士問曰：「曾否有不識者一人來？」",
+        "py": "dào shì wèn yuē: „céng fǒu yǒu bù shí zhě yì rén lái?\"",
+        "hu": "„A táncsi megkérdezte: ‚Jött-e ide egy ismeretlen személy?'\""
+       },
+       {
+        "n": 54,
+        "zh": "答曰：「仆赴青帝廟，良不知。當歸問之。」",
+        "py": "dá yuē: „pū fù Qīngdì Miào, liáng bù zhī. dāng guī wèn zhī.\"",
+        "hu": "„(Èr Láng) így felelt: ‚Én a Qīngdì-templomba mentem, tényleg nem tudom. Haza kell mennem, megkérdezem.'\"",
+        "q": "仆 — 謙稱 („én\"), olvasása pū; a forrásban 仆 áll, nem 僕."
+       },
+       {
+        "n": 55,
+        "zh": "去，少頃而返，曰：「果有之。晨間一嫗來，欲傭為僕家操作，室人止之，尚在也。」",
+        "py": "qù, shǎo qǐng ér fǎn, yuē: „guǒ yǒu zhī. chén jiān yí yù lái, yù yōng wéi pú jiā cāo zuò, shì rén zhǐ zhī, shàng zài yě.\"",
+        "hu": "„Elment, kis idő múlva visszatért, és mondta: ‚Valóban van ilyen. Reggel egy öregasszony jött, hogy a mi házunknál dolgozzon szolgálóként; a feleségem visszatartotta, még mindig itt van.'\""
+       },
+       {
+        "n": 56,
+        "zh": "道士曰：「即是物矣。」遂與俱往。",
+        "py": "dào shì yuē: „jí shì wù yǐ.\" suì yǔ jù wǎng.",
+        "hu": "„A táncsi mondta: ‚Az a lény.' Aztán együtt elindultak.\""
+       },
+       {
+        "n": 57,
+        "zh": "仗木劍，立庭心，呼曰：「孽魅！償我拂子來！」",
+        "py": "zhàng mù jiàn, lì tíng xīn, hū yuē: „niè mèi! cháng wǒ fú zǐ lái!\"",
+        "hu": "„Fakardra támaszkodva a udvar közepébe állt, és felkiáltott: ‚Bűnös szellem! Add vissza a seprűmet!'\""
+       },
+       {
+        "n": 58,
+        "zh": "嫗在室，惶遽無色，出門欲遯，道士逐擊之。",
+        "py": "yù zài shì, huáng jù wú sè, chū mén yù dùn, dào shì zhú jī zhī.",
+        "hu": "„Az öregasszony a szobában volt, rémülten, színe vesztve; ki akart menekülni az ajtón, a táncsi utána rohant és megütötte.\""
+       },
+       {
+        "n": 59,
+        "zh": "嫗仆，人皮劃然而脫，化為厲鬼，臥嗥如豬。",
+        "py": "yù pū, rén pí huà rán ér tuō, huà wéi lì guǐ, wò háo rú zhū.",
+        "hu": "„Az öregasszony elesett; az emberi bőr élesen lehasadt, félelmetes démonná változott, és a földön fekve úgy bőgött, mint a disznó.\"",
+        "q": "劃然 — olvasat: huà rán („élesen, hasadva\"); lehetséges huá rán is."
+       },
+       {
+        "n": 60,
+        "zh": "道士以木劍梟其首；身變作濃煙，匝地作堆。",
+        "py": "dào shì yǐ mù jiàn xiāo qí shǒu; shēn biàn zuò nóng yān, zā dì zuò duī.",
+        "hu": "„A táncsi fakarddal levágta a fejét; a teste sűrű füstté változott, és halommá torlódott a földön.\""
+       },
+       {
+        "n": 61,
+        "zh": "道士出一葫蘆，撥其塞，置煙中，飗飗然如口吸氣，瞬息煙盡。",
+        "py": "dào shì chū yì hú lú, bō qí sāi, zhì yān zhōng, liú liú rán rú kǒu xī qì, shùn xī yān jìn.",
+        "hu": "„A táncsi elővett egy tököt (korsót), kihúzta a dugóját, a füstbe helyezte; fújó-sípoló hanggal, mintha szájjal szívna levegőt, egy szempillantás alatt a füst elfogyott.\"",
+        "q": "飗飗 — olvasat: liú liú (fújó-sípoló hang); a ritka 飗 karakter olvasata bizonytalan."
+       },
+       {
+        "n": 62,
+        "zh": "道士塞口入囊，共視人皮，眉目手足，無不備具。",
+        "py": "dào shì sāi kǒu rù náng, gòng shì rén pí, méi mù shǒu zú, wú bù bèi jù.",
+        "hu": "„A táncsi bedugta a dugót, és a zsákba tette; együtt nézték az emberi bőrt — szemöldök, szem, kéz, láb, minden hiánytalanul megvolt.\""
+       },
+       {
+        "n": 63,
+        "zh": "道士捲之，如捲畫軸聲，亦囊之，乃別欲去。",
+        "py": "dào shì juǎn zhī, rú juǎn huà zhóu shēng, yì nǎng zhī, nǎi bié yù qù.",
+        "hu": "„A táncsi felgöngyölte, festménytekercset göngyölő hangjával, azt is a zsákba tette, majd elköszönt, és távozni készült.\""
+       }
+      ]
+     },
+     {
+      "id": "s01-o5",
+      "t": "V. bekezdés",
+      "lines": [
+       {
+        "n": 64,
+        "zh": "陳氏拜迎于門，哭求回生之法，道士謝不能；",
+        "py": "Chén shì bài yíng yú mén, kū qiú huí shēng zhī fǎ, dào shì xiè bù néng;",
+        "hu": "„Chen a kapunál meghajolt, hogy üdvözölje, sírva könyörgött az életre visszahozás módjáért; a táncsi elnézést kért, hogy nem tudja (segíteni);\""
+       },
+       {
+        "n": 65,
+        "zh": "陳益悲，伏地不起。",
+        "py": "Chén yì bēi, fú dì bù qǐ.",
+        "hu": "„Chen még szomorúbb lett, a földön feküdt, és nem kelt fel.\""
+       },
+       {
+        "n": 66,
+        "zh": "道士沉思曰：「我術淺，誠不能起死，我指一人，或能之，往求必合有效。」",
+        "py": "dào shì chén sī yuē: „wǒ shù qiǎn, chéng bù néng qǐ sǐ, wǒ zhǐ yì rén, huò néng zhī, wǎng qiú bì hé yǒu xiào.\"",
+        "hu": "„A táncsi elgondolkodva mondta: ‚Művészetem sekély, valóban nem tudok halottat feltámasztani. Megmutatok egy embert, ő talán tudja; ha elmész hozzá könyörögni, bizonyosan hatásos lesz.'\""
+       },
+       {
+        "n": 67,
+        "zh": "問：「何人？」",
+        "py": "wèn: „hé rén?\"",
+        "hu": "„Megkérdezte: ‚Ki az?'\""
+       },
+       {
+        "n": 68,
+        "zh": "曰：「市上有瘋者，時臥糞土中。試叩而哀之。倘狂辱夫人，夫人勿怒也。」",
+        "py": "yuē: \"shì shàng yǒu fēng zhě, shí wò fèn tǔ zhōng. shì kòu ér āi zhī. tǎng kuáng rǔ fū rén, fū rén wù nù yě.\"",
+        "hu": "„(A táncsi) mondta: ‚A piacon van egy őrült, gyakran trágyában és földben fekszik. Próbáld megkönyörögni rajta. Ha őrülten megsért, asszonyom, ne haragudj rá.'\""
+       },
+       {
+        "n": 69,
+        "zh": "二郎亦習知之，乃別道士，與嫂俱往；",
+        "py": "Èr Láng yì xí zhī zhī, nǎi bié dào shì, yǔ sǎo jù wǎng;",
+        "hu": "„Èr Láng is jól ismerte őt, így elköszönt a táncsitól, és sógornőjével együtt elindult;"
+       },
+       {
+        "n": 70,
+        "zh": "見乞人顛歌道上，鼻涕三尺，穢不可近。",
+        "py": "jiàn qǐ rén diān gē dào shàng, bí tì sān chǐ, huì bù kě jìn.",
+        "hu": "„látták, ahogy a koldus őrjöngve énekel az úton, három rőfnyi orrvízzel, olyan piszkosan, hogy nem lehetett közel menni hozzá.\""
+       },
+       {
+        "n": 71,
+        "zh": "陳膝行而前。",
+        "py": "Chén xī xíng ér qián.",
+        "hu": "„Chen térdelt és így haladt előre.\""
+       },
+       {
+        "n": 72,
+        "zh": "乞人笑曰：「佳人愛我乎？」",
+        "py": "qǐ rén xiào yuē: \"jiā rén ài wǒ hū?\"",
+        "hu": "„A koldus nevetve mondta: ‚Szeret engem a szépasszony?'\""
+       },
+       {
+        "n": 73,
+        "zh": "陳告之故。",
+        "py": "Chén gào zhī gù.",
+        "hu": "„Chen elmondta neki az okot (a történteket).\""
+       },
+       {
+        "n": 74,
+        "zh": "又大笑曰：「人盡夫也，活之何為？」",
+        "py": "yòu dà xiào yuē: \"rén jìn fū yě, huó zhī hé wéi?\"",
+        "hu": "„Megint hangosan nevetett: ‚Minden férfi lehet férj — minek támasztanád vissza az életre?'\""
+       },
+       {
+        "n": 75,
+        "zh": "陳固哀之。",
+        "py": "Chén gù āi zhī.",
+        "hu": "„Chen továbbra is könyörgött neki.\""
+       },
+       {
+        "n": 76,
+        "zh": "乃曰：「異哉！人死而乞活于我，我閻摩耶？」",
+        "py": "nǎi yuē: \"yì zāi! rén sǐ ér qǐ huó yú wǒ, wǒ Yán mó yé?\"",
+        "hu": "„Aztán mondta: ‚Mily különös! Az ember meghal, és tőlem kéri az életet — én lennék Yama (a halál istene)?'\""
+       },
+       {
+        "n": 77,
+        "zh": "怒以杖擊陳。",
+        "py": "nù yǐ zhàng jī Chén.",
+        "hu": "„Haragjában bottal megütötte Chent.\""
+       },
+       {
+        "n": 78,
+        "zh": "陳忍痛受之。",
+        "py": "Chén rěn tòng shòu zhī.",
+        "hu": "„Chen eltűrte a fájdalmat, és elviselte.\""
+       },
+       {
+        "n": 79,
+        "zh": "市人漸集如堵。",
+        "py": "shì rén jiàn jí rú dǔ.",
+        "hu": "„A piaci emberek lassan gyűltek, mint egy fal (tömeg).\""
+       },
+       {
+        "n": 80,
+        "zh": "乞人咯痰唾盈把，舉向陳吻曰：「食之！」",
+        "py": "qǐ rén ké tán tuò yíng bǎ, jǔ xiàng Chén wěn yuē: \"shí zhī!\"",
+        "hu": "„A koldus köhögve egy maréknyi köpetet és nyálat ürített, az Chen szája elé emelte, és mondta: ‚Edd meg!'\"",
+        "q": "咯 — olvasat: ké („köhögve kiürít\"); lehetséges kǎ olvasat is (咯痰)."
+       },
+       {
+        "n": 81,
+        "zh": "陳紅漲于面，有難色；",
+        "py": "Chén hóng zhàng yú miàn, yǒu nán sè;",
+        "hu": "„Chen arca elvörösödött, vonakodó képet vágott;"
+       },
+       {
+        "n": 82,
+        "zh": "既思道士之囑，遂強啖焉。",
+        "py": "jì sī dào shì zhī zhǔ, suì qiǎng dàn yān.",
+        "hu": "„de amikor a táncsi intésére gondolt, mégis kényszerítette magát, hogy lenyelje.\""
+       },
+       {
+        "n": 83,
+        "zh": "覺入喉中，硬如團絮，格格而下，停結胸間。",
+        "py": "jué rù hóu zhōng, yìng rú tuán xù, gé gé ér xià, tíng jié xiōng jiān.",
+        "hu": "„Úgy érezte, ahogy a torkára ment: kemény volt, mint egy gombóc gyapjú, kattogva csúszott lefelé, és megállt, megkötött a mellkasában.\""
+       },
+       {
+        "n": 84,
+        "zh": "乞人大笑曰：「佳人愛我哉！」",
+        "py": "qǐ rén dà xiào yuē: \"jiā rén ài wǒ zāi!\"",
+        "hu": "„A koldus hangosan nevetett: ‚A szépasszony szeret engem!'\""
+       },
+       {
+        "n": 85,
+        "zh": "遂起，行已不顧。",
+        "py": "suì qǐ, xíng yǐ bù gù.",
+        "hu": "„Aztán felkelt, és anélkül továbbment, hogy visszatekintett volna.\""
+       },
+       {
+        "n": 86,
+        "zh": "尾之，入于廟中。",
+        "py": "wěi zhī, rù yú miào zhōng.",
+        "hu": "„Utána mentek, és egy templomba lépett be.\""
+       },
+       {
+        "n": 87,
+        "zh": "追而求之，不知所在；",
+        "py": "zhuī ér qiú zhī, bù zhī suǒ zài;",
+        "hu": "„Utána rohantak, keresték, de nem tudták, hol van;"
+       },
+       {
+        "n": 88,
+        "zh": "前後冥搜，殊無端兆，慚恨而歸。",
+        "py": "qián hòu míng sōu, shū wú duān zhào, cán hèn ér guī.",
+        "hu": "„elől-hátul alaposan kutattak, de semmilyen nyomra nem bukkantak, szégyenben és haraggal tértek haza.\""
+       }
+      ]
+     },
+     {
+      "id": "s01-o6",
+      "t": "VI. bekezdés",
+      "lines": [
+       {
+        "n": 89,
+        "zh": "既悼夫亡之慘，又悔食唾之羞，俯仰哀啼，但願即死；",
+        "py": "jì dào fū wáng zhī cǎn, yòu huǐ shí tuò zhī xiū, fǔ yǎng āi tí, dàn yuàn jí sǐ;",
+        "hu": "„Egyrészt gyászolta férje halálának szörnyűségét, másrészt bánta a nyál evésének szégyenét; felfelé-lefelé nézve sírt, csak azt kívánta, hogy azonnal meghaljon;"
+       },
+       {
+        "n": 90,
+        "zh": "方欲展血斂尸，家人竚望，無敢近者。",
+        "py": "fāng yù zhǎn xuè liàn shī, jiā rén zhù wàng, wú gǎn jìn zhě.",
+        "hu": "„éppen a vért elterítve készült a holttestet elrendezni, a családtagok távolról nézték, senki sem mert közel menni.\""
+       },
+       {
+        "n": 91,
+        "zh": "陳抱尸收腸，且理且哭。",
+        "py": "Chén bào shī shōu cháng, qiě lǐ qiě kū.",
+        "hu": "„Chen átölelte a holttestet, összegyűjtötte a beleket, egyszerre rendezte és sírt.\""
+       },
+       {
+        "n": 92,
+        "zh": "哭極聲嘶，頓欲嘔，覺鬲中結物，突奔而出，不及回首，已落腔中。",
+        "py": "kū jí shēng sī, dùn yù ǒu, jué gé zhōng jié wù, tū bēn ér chū, bù jí huí shǒu, yǐ luò qiāng zhōng.",
+        "hu": "„Míg sírt, a hangja rekedt lett, hirtelen hányinger tört rá; érezte, hogy a rekeszizmában (gyomrában) egy megkötött csomó kirobban kifelé — még vissza sem fordult, már a testüregben volt.\"",
+        "q": "鬲 — olvasat: gé (rekeszizom/mellkas, azaz 膈); a 鬲 edény-értelme szerint lì is lehetne, itt azonban testrész."
+       },
+       {
+        "n": 93,
+        "zh": "驚而視之，乃人心也。",
+        "py": "jīng ér shì zhī, nǎi rén xīn yě.",
+        "hu": "„Megdöbbenve ránézett — emberi szív volt.\""
+       },
+       {
+        "n": 94,
+        "zh": "在腔中突突猶躍，熱氣騰蒸如煙然。",
+        "py": "zài qiāng zhōng tū tū yóu yuè, rè qì téng zhēng rú yān rán.",
+        "hu": "„A testüregben még mindig dobbant és lüktetett, a forró gőz pedig füst módjára gomolygott fel.\""
+       },
+       {
+        "n": 95,
+        "zh": "大異之。",
+        "py": "dà yì zhī.",
+        "hu": "„Nagyon elcsodálkozott ezen.\""
+       },
+       {
+        "n": 96,
+        "zh": "急以兩手合腔，極力抱擠，少懈，則氣氤氳自縫中出，乃裂繒帛急束之。",
+        "py": "jí yǐ liǎng shǒu hé qiāng, jí lì bào jǐ, shǎo xiè, zé qì yīn yūn zì fèng zhōng chū, nǎi liè zēng bó jí shù zhī.",
+        "hu": "„Sietve összefogta a testüregét a két kezével, minden erejével szorította; amikor egy kicsit lazított, gőz szivárgott ki a varrásból, így szétszakított egy selyem- és vászonanyagot, és szorosan megkötötte.\""
+       },
+       {
+        "n": 97,
+        "zh": "以手撫尸，漸溫。",
+        "py": "yǐ shǒu fǔ shī, jiàn wēn.",
+        "hu": "„Kézzel végigsimította a holttestet — fokozatosan melegedni kezdett.\""
+       },
+       {
+        "n": 98,
+        "zh": "覆以衾裯。",
+        "py": "fù yǐ qīn chóu.",
+        "hu": "„Takaróval betakarta.\""
+       },
+       {
+        "n": 99,
+        "zh": "中夜啟視，有鼻息矣。",
+        "py": "zhōng yè qǐ shì, yǒu bí xī yě.",
+        "hu": "„Éjfélkor kinyitotta és megnézte — volt már orrlélegzés (élt).\""
+       },
+       {
+        "n": 100,
+        "zh": "天明，竟活。",
+        "py": "tiān míng, jìng huó.",
+        "hu": "„Hajnalban végre életben volt.\""
+       },
+       {
+        "n": 101,
+        "zh": "為言：「恍惚若夢，但覺腹隱痛耳。」",
+        "py": "wèi yán: \"huǎng hū ruò mèng, dàn jué fù yǐn tòng ěr.\"",
+        "hu": "„Így szólt: ‚Homályos volt, mint egy álom; csak a hasam szúró fájdalmát éreztem.'\""
+       },
+       {
+        "n": 102,
+        "zh": "視破處，痂結如錢，尋愈。",
+        "py": "shì pò chù, jiā jié rú qián, xún yù.",
+        "hu": "„Megnézték a sebet — pénzérme nagyságú varrat képződött rajta —, és hamarosan meggyógyult.\""
+       }
+      ]
+     },
+     {
+      "id": "s01-o7",
+      "t": "異史氏曰 — a szerkesztő megjegyzése (nem a történet része)",
+      "lines": [
+       {
+        "n": 103,
+        "zh": "異史氏曰：「愚哉世人！明明妖也，而以為美。",
+        "py": "Yì shǐ shì yuē: \"yú zāi shì rén! míng míng yāo yě, ér yǐ wéi měi.\"",
+        "hu": "„A különös krónikás mondja: ‚Mily ostobák a világ emberei! Nyilvánvalóan démon, mégis szépségnek tartják.'\""
+       },
+       {
+        "n": 104,
+        "zh": "迷哉愚人！明明忠也，而以為妄。",
+        "py": "mí zāi yú rén! míng míng zhōng yě, ér yǐ wéi wàng.",
+        "hu": "„Mily megtévesztettek a bolondok! Nyilvánvalóan hűség (az igaz beszéd), mégis hazugságnak tartják.'\""
+       },
+       {
+        "n": 105,
+        "zh": "然愛人之色而漁之，妻亦將食人之唾而甘之矣。",
+        "py": "rán ài rén zhī sè ér yú zhī, qī yì jiāng shí rén zhī tuò ér gān zhī yǐ.",
+        "hu": "„Ám aki más szépségét szereti, és prédául ejti, annak felesége is meg fogja enni más nyálát, és édesnek találja majd.'\"",
+        "q": "漁之 — „prédául ejti\" (halászni, lesni → kihasználni); az átvitt értelmezés bizonytalan árnyalatú."
+       },
+       {
+        "n": 106,
+        "zh": "天道好還，無往不復，但愚而迷者不寤耳。",
+        "py": "tiān dào hào huán, wú wǎng bù fù, dàn yú ér mí zhě bù wù ěr.",
+        "hu": "„Az Ég útja szereti a viszonzást: ami elmegy, az visszatér — csak a bolond és megtévesztett nem ébred rá.'\""
+       },
+       {
+        "n": 107,
+        "zh": "可哀也夫！」",
+        "py": "kě āi yě fú!\"",
+        "hu": "„Mily szánandó!'\""
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "s02",
@@ -6034,7 +6741,7 @@ a{color:var(--accent);}
        "n": 10,
        "zh": "忽然，他看见了一片桃树林。",
        "py": "Hūrán, tā kànjiàn le yí piàn táolín.",
-       "hu": "Hirtelen egy barackfa-ligetet látott."
+       "hu": "Hirtelen egy barackfa-ligetet látott. ❓"
       },
       {
        "n": 11,
@@ -6064,7 +6771,7 @@ a{color:var(--accent);}
        "n": 15,
        "zh": "岸边长着又香又好看的草。",
        "py": "Ànbiān zhǎngzhe yòu xiāng yòu hǎokàn de cǎo.",
-       "hu": "A parton illatos, szép fű nőtt.",
+       "hu": "A parton illatos, szép fű nőtt. ❓",
        "q": "A forrásban 芳华鲜美 / 芳草鲜美 változat-különbség (virág / fű); az átírás a 芳草 (illatos fű) olvasatot követi."
       },
       {
@@ -6527,7 +7234,7 @@ a{color:var(--accent);}
        "n": 88,
        "zh": "回到武陵郡城，渔人去见太守。",
        "py": "Huídào Wǔlíng jùnchéng, yúrén qù jiàn tàishǒu.",
-       "hu": "Visszatérve Wuling városába, a halász a helytartóhoz ment.",
+       "hu": "Visszatérve Wuling városába, a halász a helytartóhoz ment. ❓",
        "q": "Az eredetiben csak a 及郡下 áll (a járás székhelyére érve); a 武陵郡城 városnevet a szöveg nem mondja ki."
       },
       {
@@ -6590,7 +7297,7 @@ a{color:var(--accent);}
        "n": 97,
        "zh": "他是一个品德高尚的读书人。",
        "py": "Tā shì yí ge pǐndé gāoshàng de dúshūrén.",
-       "hu": "Egy nemeslelkű, művelt ember volt.",
+       "hu": "Egy nemeslelkű, művelt ember volt. ❓",
        "q": "Az eredeti 高尚士 (nemes, erkölcsös ember / remete) szót 品德高尚的读书人-ként adtam vissza; a remete (隐士) árnyalata nincs benne."
       },
       {
@@ -8842,7 +9549,353 @@ a{color:var(--accent);}
       103
      ]
     }
-   ]
+   ],
+   "orig": {
+    "lines": 50,
+    "sections": [
+     {
+      "id": "s02-o1",
+      "t": "I. bekezdés",
+      "lines": [
+       {
+        "n": 1,
+        "zh": "晉太元中，武陵人捕魚爲業。",
+        "py": "Jìn Tàiyuán zhōng, Wǔlíng rén bǔyú wéi yè.",
+        "hu": "„A Jin-dinasztia Tajjüan-korában egy wulingbeli ember halászattal foglalkozott (élete fenntartásául).”"
+       },
+       {
+        "n": 2,
+        "zh": "緣溪行，忘路之遠近。",
+        "py": "Yuán xī xíng, wàng lù zhī yuǎn jìn.",
+        "hu": "„A patak mentén haladt, és elfeledkezett az út hosszáról (hogy mennyit tett meg).”"
+       },
+       {
+        "n": 3,
+        "zh": "忽逢桃花林，夾岸數百步，中無雜樹，",
+        "py": "Hū féng táohuā lín, jiā àn shù bǎi bù, zhōng wú zá shù,",
+        "hu": "„Hirtelen őszibarackfa-erdőre bukkant, amely több száz lépésnyire húzódott mindkét parton; nem volt köztük egyetlen egyéb fa sem,”"
+       },
+       {
+        "n": 4,
+        "zh": "芳華鮮美，落英繽紛。",
+        "py": "Fāng huá xiān měi, luò yīng bīnfēn.",
+        "hu": "„illatos virágaik frissek és szépek voltak, a lehullott virágok pedig bőségben szóródtak szét.”",
+        "q": "— 芳華鮮美: a forrás (維基文庫) szövege **芳華** (huá, „virág”), a közismert kiadások és a gushiwen.cn viszont **芳草** (cǎo, „fű”) olvasatot ad; a két változat csak egy karakterrel tér el, itt a forrás olvasható. — queries: 芳華鮮美 芳草鮮美 桃花源記 版本 異文"
+       },
+       {
+        "n": 5,
+        "zh": "漁人甚異之。",
+        "py": "Yúrén shèn yì zhī.",
+        "hu": "„A halász nagyon különösnek találta ezt.”"
+       },
+       {
+        "n": 6,
+        "zh": "復前行，欲窮其林。",
+        "py": "Fù qián xíng, yù qióng qí lín.",
+        "hu": "„Tovább ment előre, mivel meg akarta járni az erdő végéig.”"
+       }
+      ]
+     },
+     {
+      "id": "s02-o2",
+      "t": "II. bekezdés",
+      "lines": [
+       {
+        "n": 7,
+        "zh": "林盡水源，便得一山，",
+        "py": "Lín jìn shuǐyuán, biàn dé yī shān,",
+        "hu": "„Az erdő ott ért véget, ahol a víz eredt (a forrásnál); rögtön talált is egy hegyet,”"
+       },
+       {
+        "n": 8,
+        "zh": "山有小口，髣髴若有光。",
+        "py": "Shān yǒu xiǎokǒu, fǎngfú ruò yǒu guāng.",
+        "hu": "„a hegy oldalában egy kis nyílás volt, mintha valami fény derengett volna benne.”"
+       },
+       {
+        "n": 9,
+        "zh": "便捨船，從口入，",
+        "py": "Biàn shě chuán, cóng kǒu rù,",
+        "hu": "„Azonnal otthagyta a csónakot, és a nyíláson át bement,”"
+       },
+       {
+        "n": 10,
+        "zh": "初極狹，纔通人。",
+        "py": "Chū jí xiá, cái tōng rén.",
+        "hu": "„eleinte szűk volt, csak éppen egy ember fért el benne.”"
+       },
+       {
+        "n": 11,
+        "zh": "復行數十步，豁然開朗。",
+        "py": "Fù xíng shù shí bù, huò rán kāilǎng.",
+        "hu": "„Még néhány tucat lépést tett, és hirtelen tágas, világos lett a táj.”"
+       },
+       {
+        "n": 12,
+        "zh": "土地平曠，屋舍儼然。",
+        "py": "Tǔdì píngkuàng, wūshè yǎnrán.",
+        "hu": "„A föld sík és tágas volt, a házak szabályosan álltak.”"
+       },
+       {
+        "n": 13,
+        "zh": "有良田、美池、桑竹之屬。",
+        "py": "Yǒu liángtián, měichí, sāngzhú zhī shǔ.",
+        "hu": "„Voltak termékeny földek, szép tavacskák, eperfák, bambuszok és hasonlók.”"
+       },
+       {
+        "n": 14,
+        "zh": "阡陌交通，鷄犬相聞。",
+        "py": "Qiānmò jiāotōng, jī quǎn xiāng wén.",
+        "hu": "„A földutak keresztbe-kasul összefutottak, a tyúkok és kutyák hangja hallatszott egymástól.”"
+       },
+       {
+        "n": 15,
+        "zh": "其中往來種作，男女衣著，悉如外人。",
+        "py": "Qízhōng wǎnglái zhòngzuò, nánnǚ yīzhuó, xī rú wàirén.",
+        "hu": "„Akik ott járkáltak és földet műveltek, a férfiak és nők mind úgy voltak felöltözve, mint a külvilág emberei.”"
+       },
+       {
+        "n": 16,
+        "zh": "黃髮垂髫，並怡然自樂。",
+        "py": "Huángfà chuítiáo, bìng yírán zì lè.",
+        "hu": "„Az ősz hajú öregek és a hajadonfogú gyerekek egyaránt derűsen, önmagukban boldogan éltek.”"
+       }
+      ]
+     },
+     {
+      "id": "s02-o3",
+      "t": "III. bekezdés",
+      "lines": [
+       {
+        "n": 17,
+        "zh": "見漁人，乃大驚，問所從來，具答之。",
+        "py": "Jiàn yúrén, nǎi dà jīng, wèn suǒ cónglái, jù dá zhī.",
+        "hu": "„Meglátták a halászt, nagyon meglepődtek, megkérdezték, honnan jött, és ő mindenre részletesen válaszolt nekik.”"
+       },
+       {
+        "n": 18,
+        "zh": "便要還家，爲設酒殺鷄作食。",
+        "py": "Biàn yāo huán jiā, wèi shè jiǔ shā jī zuò shí.",
+        "hu": "„Azután meghívták őt a (maguk) házához: neki bort készítettek, csirkét vágtak, ételt főztek.”",
+        "q": "— 爲設酒: 爲 itt „ért, neki” (wèi), de olvasható vonzatos igei olvasatként is (wéi); a fordítás a wèi („neki”) olvasatot követi. — queries: 桃花源記 便要還家 爲設酒 讀音 wèi wéi"
+       },
+       {
+        "n": 19,
+        "zh": "村中聞有此人，咸來問訊。",
+        "py": "Cūn zhōng wén yǒu cǐ rén, xián lái wèn xùn.",
+        "hu": "„A faluban, amikor meghallották, hogy ilyen ember van, mindannyian eljöttek érdeklődni.”"
+       },
+       {
+        "n": 20,
+        "zh": "自云先世避秦時亂，",
+        "py": "Zì yún xiānshì bì Qín shí luàn,",
+        "hu": "„Maguktól elmondták, hogy őseik a Qin-kor zavaraiban menekültek,”"
+       },
+       {
+        "n": 21,
+        "zh": "率妻子邑人來此絶境，不復出焉，遂與外人間隔。",
+        "py": "Shuài qīzǐ yìrén lái cǐ juéjìng, bù fù chū yān, suì yǔ wàirén jiàngé.",
+        "hu": "„s vezették feleségeiket, gyermekeiket és falubelieiket erre a megközelíthetetlen helyre; többé nem mentek ki, így elszakadtak a külvilágtól.”"
+       },
+       {
+        "n": 22,
+        "zh": "問今是何世，乃不知有漢，無論魏晉。",
+        "py": "Wèn jīn shì hé shì, nǎi bù zhī yǒu Hàn, wúlùn Wèi Jìn.",
+        "hu": "„Megkérdezték, melyik korban élünk most; nem is tudtak a Han-dinasztiáról, nemhogy a Wei-ről és a Jinről.”"
+       },
+       {
+        "n": 23,
+        "zh": "此人一一爲具言所聞，皆歎惋。",
+        "py": "Cǐ rén yīyī wèi jù yán suǒ wén, jiē tànwǎn.",
+        "hu": "„A halász egyenként, részletesen elmondta nekik mindazt, amit hallott; mindannyian sóhajtoztak és sajnálkoztak.”",
+        "q": "— 爲具言: ugyanaz a 爲-értelmezés, mint a 18. mondatban; itt is wèi („nekik”) olvasattal fordítva. — queries: 桃花源記 一一爲具言 讀音"
+       },
+       {
+        "n": 24,
+        "zh": "餘人各復延至其家，皆出酒食。",
+        "py": "Yúrén gè fù yán zhì qí jiā, jiē chū jiǔshí.",
+        "hu": "„A többiek ismét meghívták őt magukhoz, s mindannyian felszolgáltak bort és ételt.”"
+       },
+       {
+        "n": 25,
+        "zh": "停數日，辭去。",
+        "py": "Tíng shù rì, cí qù.",
+        "hu": "„Néhány napig ott maradt, majd elköszönt és távozott.”"
+       },
+       {
+        "n": 26,
+        "zh": "此中人語云：「不足爲外人道也。」",
+        "py": "Cǐ zhōngrén yù yún: 「bùzú wèi wàirén dào yě.」",
+        "hu": "„A helyiek megmondták (neki): ‚Nem érdemes (nincs rá szükség), hogy a külvilág embereinek elmondd.'”",
+        "q": "— 語云: 語 itt „mond, megmond (valakinek)” — yù (去聲), nem yǔ; a fordítás yù olvasatot használ. — queries: 桃花源記 此中人語云 語 yù yǔ"
+       }
+      ]
+     },
+     {
+      "id": "s02-o4",
+      "t": "IV. bekezdés",
+      "lines": [
+       {
+        "n": 27,
+        "zh": "既出，得其船，便扶向路，處處誌之。",
+        "py": "Jì chū, dé qí chuán, biàn fú xiàng lù, chùchù zhì zhī.",
+        "hu": "„Miután kijött, megtalálta a csónakját, és az addigi úton haladt vissza, mindenüten jelöléseket tett.”"
+       },
+       {
+        "n": 28,
+        "zh": "及郡下，詣太守，説如此。",
+        "py": "Jí jùn xià, yì Tàishǒu, shuō rúcǐ.",
+        "hu": "„A megyeszékhelyre érve felkereste a megyeispánt, és elmondta neki a történteket.”"
+       },
+       {
+        "n": 29,
+        "zh": "太守即遣人隨其往，尋向所誌，",
+        "py": "Tàishǒu jí qiǎn rén suí qí wǎng, xún xiàng suǒ zhì,",
+        "hu": "„A megyeispán rögtön embereket küldött vele, hogy megkeressék az addigi jelöléseket,”"
+       },
+       {
+        "n": 30,
+        "zh": "遂迷，不復得路。",
+        "py": "Suì mí, bù fù dé lù.",
+        "hu": "„végül eltévedtek, és többé nem találták meg az utat.”"
+       }
+      ]
+     },
+     {
+      "id": "s02-o5",
+      "t": "V. bekezdés",
+      "lines": [
+       {
+        "n": 31,
+        "zh": "南陽劉子驥，高尚士也。",
+        "py": "Nányáng Liú Zǐjì, gāoshàng shì yě.",
+        "hu": "„A nanyangi Liú Zǐjì egy nemes, magas erkölcsű tudós volt.”"
+       },
+       {
+        "n": 32,
+        "zh": "聞之，欣然規往。",
+        "py": "Wén zhī, xīnrán guī wǎng.",
+        "hu": "„Amint meghallotta, örömmel tervezte, hogy útra kel oda.”"
+       },
+       {
+        "n": 33,
+        "zh": "未果，尋病終。",
+        "py": "Wèi guǒ, xún bìng zhōng.",
+        "hu": "„Terve nem valósult meg, hamarosan betegségben meghalt.”"
+       },
+       {
+        "n": 34,
+        "zh": "後遂無問津者。",
+        "py": "Hòu suì wú wèn jīn zhě.",
+        "hu": "„Azután már nem akadt senki, aki utána kérdezett (volna) az útnak.”"
+       }
+      ]
+     },
+     {
+      "id": "s02-o6",
+      "t": "A kísérő vers: 《桃花源詩》",
+      "lines": [
+       {
+        "n": 35,
+        "zh": "嬴氏亂天紀，賢者避其世。",
+        "py": "Yíng shì luàn tiān jì, xiánzhě bì qí shì.",
+        "hu": "„Az Ying-klán megzavarta a Mennyország rendjét; a bölcsek elmenekültek (a romló) kor elől.”"
+       },
+       {
+        "n": 36,
+        "zh": "黃綺之商山，伊人亦云逝。",
+        "py": "Huáng Qǐ zhī Shāngshān, yīrén yì yún shì.",
+        "hu": "„Huang és Qi a Sangshan-hegyre vonultak; ők is elhagyták (a világot).”"
+       },
+       {
+        "n": 37,
+        "zh": "往迹寖復湮，來逕遂蕪廢。",
+        "py": "Wǎng jì jìn fù yān, lái jìng suì wú fèi.",
+        "hu": "„A régi nyomok lassan ismét elenyésztek, a jövő útja pedig elvadult és elpusztult.”"
+       },
+       {
+        "n": 38,
+        "zh": "相命肆農耕，日入從所憩。",
+        "py": "Xiāng mìng sì nóng gēng, rì rù cóng suǒ qì.",
+        "hu": "„Egymást buzdítva a földművelésnek szentelték magukat; napnyugtakor nyugovóra tértek, amerre kedvük tartotta.”"
+       },
+       {
+        "n": 39,
+        "zh": "桑竹垂餘蔭，菽稷隨時藝。",
+        "py": "Sāngzhú chuí yú yīn, shū jì suí shí yì.",
+        "hu": "„Az eperfák és bambuszok árnyékot hajtanak; a babot és kölest az évszaknak megfelelően vetik.”",
+        "q": "— 餘蔭: 蔭 főnévi olvasata yīn („árnyék”), de a hagyományos olvasás gyakran yìn; itt yīn-nel szedve. — queries: 桃花源詩 桑竹垂餘蔭 蔭 讀音 yīn yìn"
+       },
+       {
+        "n": 40,
+        "zh": "春蠶收長絲，秋熟靡王稅。",
+        "py": "Chūn cán shōu cháng sī, qiū shú mí wáng shuì.",
+        "hu": "„Tavasszal a selyemhernyók hosszú selymet adnak, ősszel az érésnél nincs királyi adó.”"
+       },
+       {
+        "n": 41,
+        "zh": "荒路曖交通，鷄犬互鳴吠。",
+        "py": "Huāng lù ài jiāotōng, jī quǎn hù míng fèi.",
+        "hu": "„A kopár utak homályosan kereszteződnek, a tyúkok és kutyák egymásnak csiripelnek és ugatnak.”"
+       },
+       {
+        "n": 42,
+        "zh": "俎豆猶古法，衣裳無新製。",
+        "py": "Zǔdòu yóu gǔ fǎ, yīshang wú xīn zhì.",
+        "hu": "„Az áldozati edények még a régi szokást követik, a ruháknak nincs új szabása.”"
+       },
+       {
+        "n": 43,
+        "zh": "童孺縱行歌，斑白歡遊詣。",
+        "py": "Tóngrú zòng xíng gē, bānbái huān yóu yì.",
+        "hu": "„A gyerekek szabadon járkálva énekelnek, az ősz hajúak örömmel sétálnak, vendégeskednek.”"
+       },
+       {
+        "n": 44,
+        "zh": "草榮識節和，木衰知風厲。",
+        "py": "Cǎo róng shí jié hé, mù shuāi zhī fēng lì.",
+        "hu": "„A fű kivirágzásából felismerik az évszak enyhe harmóniáját, a fa hervadásából tudják, hogy a szél megélesedett (a hideg szelek jönnek).”"
+       },
+       {
+        "n": 45,
+        "zh": "雖無紀曆誌，四時自成歲。",
+        "py": "Suī wú jì lì zhì, sì shí zì chéng suì.",
+        "hu": "„Bár nincs krónika- és naptár-feljegyzés, a négy évszak magától teszi ki az esztendőt.”"
+       },
+       {
+        "n": 46,
+        "zh": "怡然有餘樂，于何勞智慧。",
+        "py": "Yírán yǒu yú lè, yú hé láo zhìhuì.",
+        "hu": "„Derűsen bőven van örömük; miért fárasztanák (magukat) ésszel és bölcsességgel?”"
+       },
+       {
+        "n": 47,
+        "zh": "奇蹟隱五百，一朝敞神界。",
+        "py": "Qíjì yǐn wǔ bǎi, yī zhāo chǎng shénjiè.",
+        "hu": "„A csodás hely ötszáz éven át rejtve volt, egyetlen reggelen feltárult az isteni világ.”"
+       },
+       {
+        "n": 48,
+        "zh": "淳薄既異源，旋復還幽蔽。",
+        "py": "Chún bó jì yì yuán, xuán fù huán yōu bì.",
+        "hu": "„A tiszta és a sekélyes más forrásból fakad, s hamarosan ismét a titkos, rejtett világba tér vissza.”"
+       },
+       {
+        "n": 49,
+        "zh": "借問游方士，焉測塵囂外？",
+        "py": "Jièwèn yóu fāngshì, yān cè chénxiāo wài?",
+        "hu": "„Kérdezzük meg a világ járó-kelő bölcsét: hogyan mérné fel a por és a zaj világán kívülit?”"
+       },
+       {
+        "n": 50,
+        "zh": "願言躡輕風，高舉尋吾契。",
+        "py": "Yuàn yán niè qīngfēng, gāo jǔ xún wú qì.",
+        "hu": "„Szívesen lépnék a könnyű szélre, magasra emelkedve keresném társamat (akivel szövetségem van).”"
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }
@@ -9337,6 +10390,30 @@ a{color:var(--accent);}
     } catch (e) { return null; }
   }
 
+  /* Egy szekciótömb normalizálása — az átírásnál és az eredetinél ugyanaz
+     a menet, és a `q` (KÉRDÉSES megjegyzés) is végigmegy a sorokon. */
+  function normalizeSections(rawSecs) {
+    var sections = [];
+    if (Object.prototype.toString.call(rawSecs) !== '[object Array]') { return sections; }
+    for (var j = 0; j < rawSecs.length; j++) {
+      var sec = rawSecs[j];
+      if (!sec || typeof sec !== 'object') { continue; }
+      var lines = [];
+      if (Object.prototype.toString.call(sec.lines) === '[object Array]') {
+        for (var k = 0; k < sec.lines.length; k++) {
+          var ln = sec.lines[k];
+          if (!ln || typeof ln !== 'object') { continue; }
+          var lzh = s(ln.zh);
+          if (!lzh) { continue; }
+          lines.push({ n: n(ln.n), zh: lzh, py: s(ln.py), hu: s(ln.hu), q: s(ln.q) });
+        }
+      }
+      if (!lines.length) { continue; }
+      sections.push({ id: s(sec.id), t: s(sec.t), lines: lines });
+    }
+    return sections;
+  }
+
   function normalizeStories(raw) {
     var out = [];
     if (!raw || typeof raw !== 'object') { return out; }
@@ -9348,26 +10425,16 @@ a{color:var(--accent);}
       var id = s(st.id);
       var zh = s(st.zh);
       if (!id || !zh) { continue; }
-      var sections = [];
-      if (Object.prototype.toString.call(st.sections) === '[object Array]') {
-        for (var j = 0; j < st.sections.length; j++) {
-          var sec = st.sections[j];
-          if (!sec || typeof sec !== 'object') { continue; }
-          var lines = [];
-          if (Object.prototype.toString.call(sec.lines) === '[object Array]') {
-            for (var k = 0; k < sec.lines.length; k++) {
-              var ln = sec.lines[k];
-              if (!ln || typeof ln !== 'object') { continue; }
-              var lzh = s(ln.zh);
-              if (!lzh) { continue; }
-              lines.push({ n: n(ln.n), zh: lzh, py: s(ln.py), hu: s(ln.hu) });
-            }
-          }
-          if (!lines.length) { continue; }
-          sections.push({ id: s(sec.id), t: s(sec.t), lines: lines });
+      var sections = normalizeSections(st.sections);
+      if (!sections.length) { continue; }
+      /* az eredeti (klasszikus) szöveg külön nézete — ha nincs, marad az átírás */
+      var orig = null;
+      if (st.orig && typeof st.orig === 'object') {
+        var origSections = normalizeSections(st.orig.sections);
+        if (origSections.length) {
+          orig = { lines: n(st.orig.lines), sections: origSections };
         }
       }
-      if (!sections.length) { continue; }
       var glossary = [];
       if (Object.prototype.toString.call(st.glossary) === '[object Array]') {
         for (var g = 0; g < st.glossary.length; g++) {
@@ -9387,7 +10454,7 @@ a{color:var(--accent);}
       }
       out.push({
         id: id, zh: zh, py: s(st.py), hu: s(st.hu), note: s(st.note),
-        sections: sections, glossary: glossary
+        sections: sections, glossary: glossary, orig: orig
       });
     }
     return out;
@@ -9474,17 +10541,33 @@ a{color:var(--accent);}
 
   /* A történet szekciói egyetlen sorlistává — minden soron ott a szekció-
      cím, hogy a lejátszó és a lapozás a párbeszédekével azonos úton menjen. */
+  /* Nézetfüggő: az „Eredeti” nézet az `orig` szekcióiból lapoz, az „Átírás”
+     a megszokott `sections`-ből — külön gyorsítótárral, hogy a váltás ne
+     építse újra a listát. */
+  function storyViewIsOrig(st) {
+    return state.storyView === 'orig' && !!(st && st.orig && st.orig.sections);
+  }
+
+  /* A halapozás kulcsa nézetenként külön — az `id` a PreAudio-manifest-
+     kereséshez marad érintetlen. */
+  function storyKey(st) {
+    return storyViewIsOrig(st) ? st.id + ':orig' : st.id;
+  }
+
   function storyFlat(st) {
-    if (st._flat) { return st._flat; }
+    var useOrig = storyViewIsOrig(st);
+    var cacheKey = useOrig ? '_flatOrig' : '_flat';
+    if (st[cacheKey]) { return st[cacheKey]; }
+    var secs = useOrig ? st.orig.sections : st.sections;
     var out = [];
-    for (var i = 0; i < st.sections.length; i++) {
-      var sec = st.sections[i];
+    for (var i = 0; i < secs.length; i++) {
+      var sec = secs[i];
       for (var j = 0; j < sec.lines.length; j++) {
         var l = sec.lines[j];
-        out.push({ n: l.n, zh: l.zh, py: l.py, hu: l.hu, sec: sec.t });
+        out.push({ n: l.n, zh: l.zh, py: l.py, hu: l.hu, q: l.q, sec: sec.t });
       }
     }
-    st._flat = out;
+    st[cacheKey] = out;
     return out;
   }
 
@@ -9502,7 +10585,7 @@ a{color:var(--accent);}
     if (!CONTENT.stories) { return 0; }
     for (var i = 0; i < CONTENT.stories.length; i++) {
       var st = CONTENT.stories[i];
-      var rec = progress.stories[st.id];
+      var rec = progress.stories[storyKey(st)];
       var total = storyFlat(st).length;
       if (rec && rec.done === true) { c += total; }
       else if (rec && typeof rec.line === 'number') { c += Math.min(rec.line, total); }
@@ -9518,15 +10601,17 @@ a{color:var(--accent);}
   }
 
   function markStoryDone(id) {
-    var rec = progress.stories[id] || {};
+    var st = getStory(id);
+    var key = st ? storyKey(st) : id;
+    var rec = progress.stories[key] || {};
     rec.done = true;
     rec.line = 0;
-    progress.stories[id] = rec;
+    progress.stories[key] = rec;
     saveProgress();
   }
 
   function resumeStoryLine(st) {
-    var rec = progress.stories[st.id];
+    var rec = progress.stories[storyKey(st)];
     if (!rec || rec.done === true) { return 0; }
     var l = typeof rec.line === 'number' ? Math.floor(rec.line) : 0;
     if (l < 0) { l = 0; }
@@ -9540,7 +10625,7 @@ a{color:var(--accent);}
   function activeContent() {
     if (state.view === 'story') {
       var st = getStory(state.storyId);
-      return st ? { id: st.id, lines: storyFlat(st), story: true } : null;
+      return st ? { id: st.id, key: storyKey(st), lines: storyFlat(st), story: true } : null;
     }
     if (state.view === 'dialogue') {
       var d = getDialogue(state.dialogueId);
@@ -9599,6 +10684,8 @@ a{color:var(--accent);}
     dialogueId: null,
     storyId: null,
     storyGloss: false,
+    /* nézet: az eredeti (klasszikus) szöveg az alapértelmezés */
+    storyView: (lsGet('kinai.storyView', 'orig') === 'atiras') ? 'atiras' : 'orig',
     lineIndex: 0,
     deck: null,
     deckRound: 'all',
@@ -10283,7 +11370,7 @@ a{color:var(--accent);}
     for (var i = 0; i < CONTENT.stories.length; i++) {
       var st = CONTENT.stories[i];
       var total = storyFlat(st).length;
-      var rec = progress.stories[st.id];
+      var rec = progress.stories[storyKey(st)];
       var done = !!(rec && rec.done === true);
       var line = (rec && typeof rec.line === 'number') ? Math.min(rec.line, total) : 0;
       if (done) { line = total; }
@@ -10294,7 +11381,7 @@ a{color:var(--accent);}
           '<span class="entry-title">' + esc(st.zh + ' — ' + st.hu) + '</span>' +
           '<span class="entry-sub">' +
             (st.py ? esc(st.py) + ' · ' : '') + total + ' sor · ' +
-            st.sections.length + ' szekció' +
+            (storyViewIsOrig(st) ? st.orig.sections.length : st.sections.length) + ' szekció' +
             (done ? ' · kész' : (line > 0 ? ' · ' + line + '. sornál tart' : '')) +
           '</span>' +
           '<span class="bar"><i style="width:' + pct + '%"></i></span>' +
@@ -10314,7 +11401,11 @@ a{color:var(--accent);}
       ? flat.length + ' / ' + flat.length + ' · a történet kész 🎉'
       : 'Szójegyzék · ' + st.glossary.length + ' tétel') + '</p>';
 
-    if (!st.glossary.length) {
+    /* eredeti nézet + kész történet: csak a befejező-kártya */
+    var onlyDone = finished && state.storyView === 'orig';
+    if (onlyDone) {
+      /* szándékosan üres: a szójegyzék ilyenkor nem jelenik meg */
+    } else if (!st.glossary.length) {
       html += '<p class="lead">Ehhez a történethez nincs szójegyzék.</p>';
     } else {
       html += '<p class="h2">Szójegyzék (' + st.glossary.length + ' szó)</p>' +
@@ -10361,11 +11452,22 @@ a{color:var(--accent);}
         'Vissza a listához</a></div></div>';
     }
 
+    var isOrig = storyViewIsOrig(st);
     var head = '<div class="metaline">' +
       '<span class="tag">' + esc(st.zh) + '</span>' +
       '<span class="tag">' + esc(st.hu) + '</span>' +
       (st.py ? '<span class="tag">' + esc(st.py) + '</span>' : '') +
       '</div>';
+    if (st.orig) {
+      head += '<div class="viewswitch" role="group" aria-label="Nézet">' +
+        '<button class="viewswitch-btn' + (isOrig ? ' is-on' : '') + '"' +
+          ' type="button" data-action="story-view" data-view="orig"' +
+          ' aria-pressed="' + (isOrig ? 'true' : 'false') + '">Eredeti</button>' +
+        '<button class="viewswitch-btn' + (isOrig ? '' : ' is-on') + '"' +
+          ' type="button" data-action="story-view" data-view="atiras"' +
+          ' aria-pressed="' + (isOrig ? 'false' : 'true') + '">Átírás</button>' +
+        '</div>';
+    }
 
     var flat = storyFlat(st);
 
@@ -10396,12 +11498,16 @@ a{color:var(--accent);}
     html += '</div>';
 
     var playingNow = playIsOn();
+    /* eredeti nézetben nincs szójegyzék-gomb — a szójegyzék útvonal
+       továbbra is él (#/tortenetek/<id>/szojegyzek, finished=false-sal) */
+    var glossBtn = isOrig ? '' :
+      '<a class="btn" href="#/tortenetek/' + encodeURIComponent(st.id) + '/szojegyzek"' +
+        ' data-action="story-glossary">Szójegyzék</a>';
     html += '<div class="btnrow">' +
       '<button class="btn primary" type="button" data-action="play" ' +
         'data-speak-lang="zh-CN" aria-pressed="' + (playingNow ? 'true' : 'false') + '">' +
         (playingNow ? '⏸ Szünet' : '▶ Lejátszás') + '</button>' +
-      '<a class="btn" href="#/tortenetek/' + encodeURIComponent(st.id) + '/szojegyzek"' +
-        ' data-action="story-glossary">Szójegyzék</a>' +
+      glossBtn +
       '</div>';
 
     html += '<div class="btnrow tight">' +
@@ -10413,7 +11519,7 @@ a{color:var(--accent);}
       '<button class="btn" type="button" data-action="prev"' +
         (i === 0 ? ' disabled' : '') + '>← Előző</button>' +
       '<button class="btn primary" type="button" data-action="next">' +
-        (i === flat.length - 1 ? 'Szójegyzék →' : 'Következő →') +
+        (i === flat.length - 1 ? (isOrig ? 'Befejezés →' : 'Szójegyzék →') : 'Következő →') +
       '</button>' +
       '</div>';
 
@@ -10672,7 +11778,7 @@ a{color:var(--accent);}
     if (!a) { render(); return; }
     if (state.lineIndex < a.lines.length) { state.lineIndex++; }
     var li = Math.min(state.lineIndex, a.lines.length);
-    if (a.story) { markStoryLine(a.id, li); } else { markDialogueLine(a.id, li); }
+    if (a.story) { markStoryLine(a.key || a.id, li); } else { markDialogueLine(a.id, li); }
     render();
   }
 
@@ -10689,7 +11795,7 @@ a{color:var(--accent);}
       if (state.lineIndex > 0) { state.lineIndex--; }
       d = activeContent();
       if (d) {
-        if (d.story) { markStoryLine(d.id, state.lineIndex); }
+        if (d.story) { markStoryLine(d.key || d.id, state.lineIndex); }
         else { markDialogueLine(d.id, state.lineIndex); }
       }
       render();
@@ -10707,7 +11813,7 @@ a{color:var(--accent);}
       state.lineIndex = 0;
       d = activeContent();
       if (d) {
-        if (d.story) { markStoryLine(d.id, 0); }
+        if (d.story) { markStoryLine(d.key || d.id, 0); }
         else { markDialogueLine(d.id, 0); }
       }
       render();
@@ -10721,14 +11827,32 @@ a{color:var(--accent);}
       d = activeContent();
       if (d) {
         var bag = d.story ? progress.stories : progress.dialogues;
-        var rec = bag[d.id] || {};
+        var bkey = d.key || d.id;
+        var rec = bag[bkey] || {};
         rec.done = false;
         rec.line = 0;
-        bag[d.id] = rec;
+        bag[bkey] = rec;
         saveProgress();
       }
       render();
       playResync();
+      return;
+    }
+
+    /* nézetváltás: Eredeti ↔ Átírás — a halapozás az új nézethez igazodik */
+    if (action === 'story-view') {
+      var nv = el.getAttribute('data-view');
+      if (nv !== 'orig' && nv !== 'atiras') { return; }
+      if (nv !== state.storyView) {
+        state.storyView = nv;
+        lsSet('kinai.storyView', nv);
+        var vst = getStory(state.storyId);
+        if (vst) {
+          state.lineIndex = Math.min(resumeStoryLine(vst), storyFlat(vst).length);
+        }
+      }
+      playStop();
+      render();
       return;
     }
 
