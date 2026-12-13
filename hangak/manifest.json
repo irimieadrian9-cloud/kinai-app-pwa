@@ -13,12 +13,12 @@
   },
   "dialogues": 21,
   "stories": 5,
-  "story_lines": 1391,
+  "story_lines": 1111,
   "narrator": {
    "zh": "zh-CN-XiaoxiaoNeural",
    "hu": "hu-HU-NoemiNeural"
   },
-  "lines": 1539
+  "lines": 1259
  },
  "d01": [
   {
@@ -7109,2109 +7109,429 @@
  "s04": [
   {
    "zh": "正月一日，是三元之日也，謂之端月。",
-   "hu": "„Az első hónap első napja a három kezdet napja; úgy hívják: a kezdő hónap.\"",
+   "hu": "Az első hónap első napja a három kezdet napja; ezért nevezik kezdő hónapnak.",
    "zhf": "s04/000-zh.mp3",
    "huf": "s04/000-hu.mp3"
   },
   {
-   "zh": "【按︰《史記》云︰「正月為端月。」",
-   "hu": "„【Megjegyzés: A Shiji így szól: ‚Az első hónap a kezdő hónap.'\"",
+   "zh": "鷄鳴而起。",
+   "hu": "Kakasszóra kelnek fel.",
    "zhf": "s04/001-zh.mp3",
    "huf": "s04/001-hu.mp3"
   },
   {
-   "zh": "《春秋傳》曰︰「履端于始。」",
-   "hu": "„A Tavasz és Ősz krónikája így szól: ‚A kezdetnél lépj a kezdőre.'\"",
+   "zh": "先於庭前爆竹，以辟山臊惡鬼。",
+   "hu": "Először az udvaron robbanó bambuszt gyújtanak, hogy elűzzék a Shān Sāo nevű gonosz szellemeket.",
    "zhf": "s04/002-zh.mp3",
    "huf": "s04/002-hu.mp3"
   },
   {
-   "zh": "元，始也。】",
-   "hu": "„A yuan a kezdet.】\"",
+   "zh": "帖畫雞，或斵鏤五采及土鷄于戶上。",
+   "hu": "Az ajtóra kakasképet ragasztanak, vagy ötszínűre faragott-metszett díszeket és agyagkakast tesznek ki.",
    "zhf": "s04/003-zh.mp3",
    "huf": "s04/003-hu.mp3"
   },
   {
-   "zh": "鷄鳴而起。",
-   "hu": "„A kakas szólásakor kelnek fel.\"",
+   "zh": "造桃板著戶，謂之仙木。",
+   "hu": "Készítenek egy barackfából ácsolt táblát, és az ajtóra erősítik; ezt hívják halhatatlan fának.",
    "zhf": "s04/004-zh.mp3",
    "huf": "s04/004-hu.mp3"
   },
   {
-   "zh": "【按︰《周易緯通卦驗》云︰「雞，陽鳥也，以為人候，四時使人得以翹首結帶、正衣裳也。」",
-   "hu": "„【Megjegyzés: A Zhoyi wei tongguayan így szól: ‚A kakas a yang madara; az ember jelzőjéül szolgál, a négy évszakban arra készteti az embereket, hogy fejüket felemeljék, övüket megkötözzék és ruhájukat megigazítsák.'\"",
+   "zh": "繪二神貼戶左右，左神荼，右鬱壘，俗謂之門神。",
+   "hu": "Két istent festenek, és az ajtó bal, illetve jobb oldalára ragasztanak: balra Shénshū-t, jobbra Yùlǜ-t — a köznép kapuistennek nevezi őket.",
    "zhf": "s04/005-zh.mp3",
    "huf": "s04/005-hu.mp3"
   },
   {
-   "zh": "注云︰「《禮‧內則》云︰『子事父母，婦事舅姑，雞初鳴，咸盥漱櫛纚笄。』」",
-   "hu": "„A kommentár így szól: ‚A Li (Belső szabályzat) így szól: ‚A fiú a szüleit szolgálja, a meny a sógort és az anyóst; amikor a kakas először szól, mindannyian arcot mosnak, fogat mosnak, fésülködnek, hajszalagot és hajtűt tesznek.'\"",
+   "zh": "於是長幼悉正衣冠，以次拜賀，進椒柏酒，飲桃湯，進屠蘇酒，膠牙餳，下五辛盤，進敷于散，服却鬼丸，各進一雞子。",
+   "hu": "Ekkor a legidősebbek és a legfiatalabbak egyaránt rendbe szabják ruhájukat és fejfedőjüket, sorjában köszöntik egymást, majd kínálnak borsos-ciprusbort, baracklevet, Túszu-bort, a fogakat összeragacsoló maltózt, az ötfűszeres tálcát, Fūyú-port és a szelleműző pirulát; mindenki megeszik egy tojást.",
    "zhf": "s04/006-zh.mp3",
    "huf": "s04/006-hu.mp3"
   },
   {
-   "zh": "則惟其常，非獨此日。",
-   "hu": "„Ez csupán a szokásos rend, nem csupán ezen a napon.\"",
+   "zh": "凡飲酒次第從小起。",
+   "hu": "Az ivás sorrendje mindig a legkisebbtől kezdődik.",
    "zhf": "s04/007-zh.mp3",
    "huf": "s04/007-hu.mp3"
   },
   {
-   "zh": "但元正之朝，存亡慶吊，官有朝賀，私有祭享，虔恭宜早復位于餘辰，所以標而異焉。】",
-   "hu": "„Ám az újév reggelén az élők és a halottak ünneplése-gyászolása, a hivatalnokok udvari köszöntése, a magánéleti áldozat és lakoma: a kegyes tiszteletet illően korán kell elvégezni, nem a többi órában; ezért jelölik meg és teszik különlegessé.】\"",
+   "zh": "梁有天下，不食葷，荊自此不復食雞子，以從常則。",
+   "hu": "A Liang-dinasztia uralma alatt nem esznek húst és hagymaféléket; ezért Jingchuban ettől a naptól nem esznek többé tojást, hogy a szokásos rendhez igazodjanak.",
    "zhf": "s04/008-zh.mp3",
    "huf": "s04/008-hu.mp3"
   },
   {
-   "zh": "先於庭前爆竹，以辟山臊惡鬼。",
-   "hu": "„Előbb az udvaron robbanó bambuszt gyújtanak, hogy elűzzék a Shān Sāo nevű gonosz szellemeket.\"",
+   "zh": "熬麻子、大豆，兼糖散之。",
+   "hu": "Kendermagot és szóját főznek, majd cukorral együtt porrá őrölnek.",
    "zhf": "s04/009-zh.mp3",
    "huf": "s04/009-hu.mp3"
   },
   {
-   "zh": "按︰《神異經》云：「西方山中有人焉，其長尺餘，一足，性不畏人，犯之則令人寒熱，名曰山臊。人以竹著火中，烞〈音朴。〉熚〈音必。〉有聲，而山臊驚憚遠去。」",
-   "hu": "„Megjegyzés: A Shenyi jing így szól: ‚A nyugati hegyekben van egy ember, hossza egy lábnyomnál több, egy lába van, természete nem fél az embertől; aki bántja, azt hidegrázás és láz keríti; Shān Sāo a neve. Az emberek bambuszt tesznek a tűzbe: pǔ 〈olvasata: pǔ.〉 bì 〈olvasata: bì.〉 hangot ad, a Shān Sāo pedig megrettenve távolra menekül.'\"",
+   "zh": "又以錢貫繫杖脚，廻以投糞掃上，云「令如願」。",
+   "hu": "Egy érmét felfűznek, a bot végére kötik, majd visszadobják a seprűre, mondván: „Legyen úgy, ahogy akarom (Rúyuàn)!”",
    "zhf": "s04/010-zh.mp3",
    "huf": "s04/010-hu.mp3"
   },
   {
-   "zh": "《玄黃經》所謂山㺐鬼也。",
-   "hu": "„Azt a szellemet, amelyet a Xuánhuáng jing hegyi-lóng szellemnek nevez.\"",
+   "zh": "正月七日為人日，以七種菜為羹，翦綵為人，或鏤金箔為人，以貼屏風，亦戴之以頭鬢，亦造華勝以相遺，登高賦詩。",
+   "hu": "Az első hónap hetedik napja az emberek napja: hétféle zöldségből levest főznek, színes papírból emberalakot vágnak — vagy aranyfóliából metszenek ki —, és a képernyőre ragasztják, a hajtincsbe is tűzik belőle. Díszes hajékszert is készítenek, azzal ajándékozzák meg egymást, és magasra menve verset költenek.",
    "zhf": "s04/011-zh.mp3",
    "huf": "s04/011-hu.mp3"
   },
   {
-   "zh": "俗人以為爆竹燃草起於庭燎，家國不應濫於王者。",
-   "hu": "„A köznép úgy véli, hogy a robbanó bambusz és az égetett fű az udvari tüzek szokásából ered; a családnál és az országnál nem szabad túlmenni a királyén.\"",
+   "zh": "立春之日，悉翦綵為鷰以戴之，帖「宜春」二字。",
+   "hu": "A tavasz kezdetének napján mind színes papírból fecskealakot vágnak és a hajba tűzik, és felragasztják a „Illessz a tavaszhoz” két karakterét.",
    "zhf": "s04/012-zh.mp3",
    "huf": "s04/012-hu.mp3"
   },
   {
-   "zh": "帖畫雞，或斵鏤五采及土鷄于戶上。",
-   "hu": "„Kakasképet ragasztanak, vagy ötszínűre faragott-metszett díszeket és agyagkakast tesznek az ajtóra.\"",
+   "zh": "立春日，為「施鈎」之戲，以緶作篾纜相罥，綿亘數里，鳴鼓牽之。",
+   "hu": "A tavasz kezdetének napján a „Shī gōu” nevű játékot űzik: fonott vesszőkötéllel egymásba akaszkodnak, a kötél több li hosszan kifeszül, és dobot szólaltatva húzzák.",
    "zhf": "s04/013-zh.mp3",
    "huf": "s04/013-hu.mp3"
   },
   {
-   "zh": "造桃板著戶，謂之仙木。",
-   "hu": "„Készítenek egy barackfa-táblát, és az ajtóra erősítik; ezt halhatatlan fának nevezik.\"",
+   "zh": "又為打毬鞦韆之戲。",
+   "hu": "Továbbá labdázást és hintázást űznek.",
    "zhf": "s04/014-zh.mp3",
    "huf": "s04/014-hu.mp3"
   },
   {
-   "zh": "繪二神貼戶左右，左神荼，右鬱壘，俗謂之門神。",
-   "hu": "„Két istent festenek, és az ajtó bal és jobb oldalára ragasztanak: balra Shénshū-t, jobbra Yùlǜ-t; a köznép kapuistennek nevezi őket.\"",
+   "zh": "正月十五日，作豆糜，加油膏其上，以祠門戶。",
+   "hu": "Az első hónap tizenötödik napján babkását készítenek, tetejére olajos zsírt tesznek, és a kapunak meg az ajtónak áldoznak vele.",
    "zhf": "s04/015-zh.mp3",
    "huf": "s04/015-hu.mp3"
   },
   {
-   "zh": "按：莊周云︰「有掛雞于戶，懸葦索於其上，插桃符於旁，百鬼畏之。」",
-   "hu": "„Megjegyzés: Zhuangzi így szól: ‚Van, aki kakast akaszt az ajtóra, nádkötelet függeszt rá, barack-írásvédet szúr mellé; a száz szellem fél tőle.'\"",
+   "zh": "其夕，迎紫姑，以卜將來蠶桑，并占衆事。",
+   "hu": "Azon az estén Zǐgū-t fogadják, hogy megjósolják a jövendő selyemtenyésztést és eperfatermesztést, és számos más ügyet is megkérdezzenek.",
    "zhf": "s04/016-zh.mp3",
    "huf": "s04/016-hu.mp3"
   },
   {
-   "zh": "又魏時，人問議郎董勛云︰「今正、臘旦，門前作烟火，桃神，絞索松柏，殺雞著門戶，逐疫，禮歟？」",
-   "hu": "„És a Wei idejében valaki megkérdezte a tanácsadó Dong Xunt: ‚Most az újév és a là ünnep reggelén, a kapu előtt tüzet raknak, barack-istent [tesznek], fenyő- és cipruságakból kötelet fonnak, megölnek egy kakast és az ajtóra teszik, a járványt űzik — ez szokás vagy?'\"",
+   "zh": "正月夜，多鬼鳥度，家家槌床打戶，捩狗耳，滅燈燭以禳之。",
+   "hu": "Az első hónap éjszakáin sok szellemmadár repül át; minden ház ágyat ver, ajtót üt, a kutya fülét csavarja, és kioltja a lámpát meg a gyertyát, hogy elűzze őket.",
    "zhf": "s04/017-zh.mp3",
    "huf": "s04/017-hu.mp3"
   },
   {
-   "zh": "勛答曰︰「禮。十二月索室逐疫，釁門戶，磔鷄。漢火行，故作助行氣。桃，鬼所惡，畫作人首，可以有所收縛，不死之祥。」",
-   "hu": "„Xun így felelt: ‚Szokás. A tizenkettedik hónapban a szobákat kutatják át, a járványt űzik, a kaput és az ajtót meghintik, a kakast szétszegik. A Han a tűz elemében jár, ezért segítő erőt készítenek. A barackot a szellemek gyűlölik; emberfejjé festve van mire összefogni és megkötni — ez a nem-halál jele.'\"",
+   "zh": "正月未日夜，蘆苣火照井廁中，則百鬼走。",
+   "hu": "Az első hónap utolsó napjának éjszakáján, ha nádfáklyával a kútba és a vécébe világítanak, a száz szellem elfut.",
    "zhf": "s04/018-zh.mp3",
    "huf": "s04/018-hu.mp3"
   },
   {
-   "zh": "又桃者五行之精，能制百怪，謂之仙木。",
-   "hu": "„A barack az öt elem lényege; képes leigázni a száz szörnyet — halhatatlan fának nevezik.\"",
+   "zh": "元日至于月晦，並為酺聚飲食，士女泛舟，或臨水宴會，行樂飲酒。",
+   "hu": "Az újévtől a hónap utolsó napjáig mindenki lakomát rendez, és együtt esznek-isznak; a férfiak és a nők csónakáznak, vagy a víz mellett lakomáznak, szórakoznak és bort isznak.",
    "zhf": "s04/019-zh.mp3",
    "huf": "s04/019-hu.mp3"
   },
   {
-   "zh": "《括地圖》曰︰「桃都山有大桃樹，盤屈三千里，上有金雞，日照則鳴。下有二神，一名鬱，一名壘，并執葦索，以伺不祥之鬼，得則殺之。」",
-   "hu": "„A Kuoditu így szól: ‚A Taodu-hegyen van egy nagy barackfa, három ezer li-n keresztül kanyarodik; tetején aranykakas ül, amikor a napfény éri, szól. Alatta két isten van: az egyiknek Yù a neve, a másiknak Lěi; mindketten nádkötelet tartanak, hogy a nem-kegyes szellemekre leselkedjenek; ha elfogják, megölik.'\"",
+   "zh": "晦日送窮。",
+   "hu": "A hónap utolsó napján a szegénységet kísérik ki.",
    "zhf": "s04/020-zh.mp3",
    "huf": "s04/020-hu.mp3"
   },
   {
-   "zh": "即無神荼之名。",
-   "hu": "„Ebben nincs meg a Shénshū név.\"",
+   "zh": "二月八日，釋氏下生之日，迦文成道之時，信捨之家，建八關齋戒，車輪寶蓋，七變八會之燈，平旦執香花，遶城一匝，謂之行城。",
+   "hu": "A második hónap nyolcadik napja Sākyamuni alászállásának napja, amikor Jiawen (a Buddha) elérte a megvilágosodást. A hívő háztartások nyolc kapus böjtöt és fogadalmat tartanak, kerekes ékköves napernyőket, valamint a hét átalakulás és nyolc összejövetel lámpáit állítják; hajnalban füstölőt és virágot tartva egyszer körüljárják a várost — ezt városjárásnak nevezik.",
    "zhf": "s04/021-zh.mp3",
    "huf": "s04/021-hu.mp3"
   },
   {
-   "zh": "應劭《風俗通》曰︰「《黃帝書》稱︰『上古之時，有神荼、壘鬱兄弟二人，住度朔山上桃樹下，簡百鬼。鬼妄搰人，援以葦索，執以食虎。』于是縣官以臘除夕飾桃人，垂葦索，畫虎于門，效前事也。」",
-   "hu": "„Ying Shao Fengsu tong így szól: ‚A Huangdi könyve így szól: ‚Az ősidőkben volt két testvér, Shénshū és Lěi-Yù; a Dushuo-hegyen laktak, a barackfa alatt, és számba vették a száz szellemet. A szellemek oktalanul bántják az embert; kössék meg őket nádkötéllel, fogják meg és etessék a tigrist.' Így aztán a járási hivatalnok a là ünnepen és az év utolsó estéjén barackembert díszít, nádkötelet függeszt, tigrist fest az ajtóra — az előbbi esetet utánozzák.'\"",
+   "zh": "春分日，民並種戒火草於屋上，有鳥如烏，先雞而鳴，架架格格，民候此鳥鳴，則入田以為候。",
+   "hu": "A tavaszi napéjegyenlőség napján az emberek tűztiltó füvet ültetnek a ház tetejére. Van egy varjúhoz hasonló madár, amely a kakas előtt szólal meg „ká-ká, ga-ga” hangon; ha ezt a madárt hallják, kimennek a földre — ez a jel.",
    "zhf": "s04/022-zh.mp3",
    "huf": "s04/022-hu.mp3"
   },
   {
-   "zh": "於是長幼悉正衣冠，以次拜賀，進椒柏酒，飲桃湯，進屠蘇酒，膠牙餳，下五辛盤，進敷于散，服却鬼丸，各進一雞子。",
-   "hu": "„Így a legidősebbek és a legfiatalabbak mind rendbe szabják ruhájukat és fejfedőjüket, sorjával köszöntenek, szecsuáni borsos-ciprusbort kínálnak, baracklevet isznak, kínálnak Túszu-bort, ragacsos fogú maltózt, felkínálják az ötfűszeres tálcát, kínálják a Fūyú-port, szedik a szelleműző pirulát, mindegyik elfogyaszt egy tojást.\"",
+   "zh": "社日，四鄰並結宗會社，宰牲牢，為屋於樹下，先祭神，然後享其胙。",
+   "hu": "A földisten napján a négy szomszéd mind összegyűlik nemzetségi közösségbe, áldozati állatot vágnak, és kunyhót építenek a fa alatt; előbb az istennek áldoznak, aztán megeszik az áldozati húst.",
    "zhf": "s04/023-zh.mp3",
    "huf": "s04/023-hu.mp3"
   },
   {
-   "zh": "凡飲酒次第從小起。",
-   "hu": "„A borivás sorrendje mindenkor a legkisebbtől kezdődik.\"",
+   "zh": "去冬節一百五日，即有疾風甚雨，謂之寒食，禁火三日，造餳大麥粥。",
+   "hu": "A téli napfordulótól százöt nap múlva erős szél és heves eső támad; ezt nevezik hideg ételnek. Három napig tilos tüzet gyújtani, és maltózos árpalevest készítenek.",
    "zhf": "s04/024-zh.mp3",
    "huf": "s04/024-hu.mp3"
   },
   {
-   "zh": "梁有天下，不食葷，荊自此不復食雞子，以從常則。",
-   "hu": "„A Liang birtokolja a világot, és nem esznek húst-hagymaféléket; Jing (Csu) ezután többé nem eszik tojást, hogy a szokásos rendhez igazodjék.\"",
+   "zh": "寒食挑菜。",
+   "hu": "A hideg ételkor zöldséget szedegetnek.",
    "zhf": "s04/025-zh.mp3",
    "huf": "s04/025-hu.mp3"
   },
   {
-   "zh": "按：《四民月令》云︰「過臘一日，謂之小歲，拜賀君親，進椒酒，從小起。椒是玉衡星精，服之令人身輕能〈讀作耐。〉老；柏是仙藥。」",
-   "hu": "„Megjegyzés: A Simin yueling így szól: ‚A là ünnep utáni napot kis újévnak nevezik; a fejedelmet és a rokonokat köszöntik, szecsuáni borsos bort kínálnak, a legkisebbtől kezdve. A szecsuáni bors a Yuheng-csillag lényege; fogyasztása könnyűvé teszi a testet, és [olvasata: nài] ellenáll az öregedésnek; a ciprus a halhatatlan gyógyszer.'\"",
+   "zh": "鬬雞，鏤雞子，鬬雞子。",
+   "hu": "Kakasviadal, tojások metszése, tojásviadal.",
    "zhf": "s04/026-zh.mp3",
    "huf": "s04/026-hu.mp3"
   },
   {
-   "zh": "成公子安《椒華銘》曰︰「肇惟歲首，月正元日，厥味惟珍，蠲除百疾。」",
-   "hu": "„Cseng Gong Zi'an Barackvirág-felirata így szól: ‚A kezdet csupán az esztendő eleje, a hónap helyes első napja; íze csupán értékes, száz betegséget eltöröl.'\"",
+   "zh": "三月三日，四民並出江渚池沼間，臨清流，為流杯曲水之飲。",
+   "hu": "A harmadik hónap harmadik napján a négy néposztály mind kimegy a folyószigetekhez és tavacskákhoz, a tiszta patak mellé, és a csészeúratás ivását űzik.",
    "zhf": "s04/027-zh.mp3",
    "huf": "s04/027-hu.mp3"
   },
   {
-   "zh": "是知小歲則用之漢朝，元正則行之晉世。",
-   "hu": "„Ebből tudni, hogy a kis újévet a Han-dinasztia használta, az újévet pedig a Jin-korszak gyakorolta.\"",
+   "zh": "是日，取黍麴菜汁作羹，以蜜和粉，謂之龍舌䉽，以厭時氣。",
+   "hu": "Ezen a napon kölest, élesztőt és zöldséglét vesznek, levest főznek belőle, mézzel keverik a lisztet — ezt sárkánynyelv-süteménynek nevezik ❓, hogy elűzzék a szezonális miaszmát.",
    "zhf": "s04/028-zh.mp3",
    "huf": "s04/028-hu.mp3"
   },
   {
-   "zh": "《典術》云︰「桃者，五行之精，厭伏邪氣，制百鬼也。」",
-   "hu": "„A Dianshu így szól: ‚A barack az öt elem lényege; leigázza a gonosz erőket és uralkodik a száz szellem fölött.'\"",
+   "zh": "四月有鳥名獲榖，其鳴自呼，農人候此鳥鳴，則犂杷上岸。",
+   "hu": "Áprilisban van egy Huògǔ nevű madár, amely a saját nevét kiáltja; a földművesek ennek a hangjára időzítve hajtják a szántót és a boronát a partra ❓",
    "zhf": "s04/029-zh.mp3",
    "huf": "s04/029-hu.mp3"
   },
   {
-   "zh": "董勛云︰「俗有歲首，酌椒酒而飲之，以椒性芬香，又堪為藥，故此日采椒花以貢尊者飲之，亦一時之禮也。」",
-   "hu": "„Dong Xun így szól: ‚A szokás az esztendő elején, hogy szecsuáni borsos bort mérnek és isznak; mivel a szecsuáni bors természete illatos és gyógyszerül is alkalmas, ezért ezen a napon szecsuáni borsvirágot szednek, hogy a tisztelt személyeknek kínálják és igyák — ez is a kor szokása.'\"",
+   "zh": "四月八日，諸寺各設齋，以五色香水浴佛，共作龍華會，以為彌勒下生之徵也。",
+   "hu": "Április nyolcadikán minden kolostor böjtöt rendez, ötszínű illatos vízzel megfürdetik a Buddhát, és együtt sárkányvirág-összejövetelt tartanak — ez Maitreya leszállásának a jele.",
    "zhf": "s04/030-zh.mp3",
    "huf": "s04/030-hu.mp3"
   },
   {
-   "zh": "又晉海西四令問勛曰︰「俗人正日飲酒，先飲小者，何也？」",
-   "hu": "„És a Jin-dinasztia Haixi kerületének negyedik járási elnöke megkérdezte Xunt: ‚A köznép az újév napján bort iszik, és előbb a kisebbeket kínálja — miért?'\"",
+   "zh": "四月十五日，天下僧尼是日就禪剎掛搭，謂之「結夏」，又謂之「結制」。",
+   "hu": "Április tizenötödikén a birodalom szerzetesei és szerzetesnői ezen a napon a chan-zárdákba költöznek; ezt nyárzárásnak, másként szabályzárásnak hívják.",
    "zhf": "s04/031-zh.mp3",
    "huf": "s04/031-hu.mp3"
   },
   {
-   "zh": "勛曰︰「俗云小者得歲，先酒賀之，老者失歲，故後飲酒。」",
-   "hu": "„Xun így szól: ‚A szokás úgy tartja, hogy a kisebbek új évet kapnak, ezért borral előbb köszöntik őket; az idősebbek egy évet veszítenek, ezért utóbb isznak.'\"",
+   "zh": "五月俗稱惡月，多禁。",
+   "hu": "Az ötödik hónapot népiesen gonosz hónapnak hívják; sok minden tilos benne.",
    "zhf": "s04/032-zh.mp3",
    "huf": "s04/032-hu.mp3"
   },
   {
-   "zh": "周處《風土記》曰︰「元日造五辛盤，正月元日，五薰鍊形。」",
-   "hu": "„Zhou Chu Fengtu ji így szól: ‚Az újéven ötfűszeres tálcát készítenek; az első hónap újénapján az öt illat edzi a testet.'\"",
+   "zh": "忌曝牀薦席，及忌蓋屋。",
+   "hu": "Tilos a matracot és a szőnyeget napra tenni, és tilos házat építeni.",
    "zhf": "s04/033-zh.mp3",
    "huf": "s04/033-hu.mp3"
   },
   {
-   "zh": "注︰「五辛所以發五藏之氣，即大蒜，小蒜，韮菜，雲臺，胡荽是也。」",
-   "hu": "„A kommentár: ‚Az öt fűszer azért van, hogy az öt szerv (zang) erejét felszabadítsa; nevezetesen: nagy fokhagyma, kis fokhagyma, hagyma, yúntái-fű és koriander.'\"",
+   "zh": "五月五日，謂之浴蘭節。",
+   "hu": "Az ötödik hónap ötödik napját illatosfürdő-ünnepnek hívják.",
    "zhf": "s04/034-zh.mp3",
    "huf": "s04/034-hu.mp3"
   },
   {
-   "zh": "莊子所謂「春正月，飲酒茹葱，以通五藏也。」",
-   "hu": "„Amit Zhuangzi mond: ‚Tavasz, első hónap: bort inni és nyers hagymát enni, hogy az öt szerv járata megnyíljék.'\"",
+   "zh": "四民並蹋百草之戲，採艾以為人，懸門戶上，以禳毒氣。",
+   "hu": "A négy rend népe együtt űzi a százfű-játékot; ürmöt szednek, ember alakjára formálják, és az ajtóra függesztik, hogy elűzzék a mérgező levegőt.",
    "zhf": "s04/035-zh.mp3",
    "huf": "s04/035-hu.mp3"
   },
   {
-   "zh": "《食醫心鏡》曰︰「食五辛以辟厲氣。」",
-   "hu": "„A Shiyi xinjing így szól: ‚Egyél öt fűszert, hogy elűzd a kegyetlen erőt.'\"",
+   "zh": "以菖蒲或鏤或屑以泛酒。",
+   "hu": "A kardosfüvet faragják vagy porrá törik, és azzal ízesítik a bort.",
    "zhf": "s04/036-zh.mp3",
    "huf": "s04/036-hu.mp3"
   },
   {
-   "zh": "敷于散即胡洽方許出散，並有藥斤兩種類。",
-   "hu": "„A Fūyú-por a Hu Qia-féle receptből származó por; mindkettőnek megvannak a gyógyszer-adagjai és fajtái.\"",
+   "zh": "是日競渡，採雜藥。",
+   "hu": "Ezen a napon hajóversenyt tartanak, és gyűjtik a különféle gyógynövényeket.",
    "zhf": "s04/037-zh.mp3",
    "huf": "s04/037-hu.mp3"
   },
   {
-   "zh": "敷于散出葛洪《煉化篇》。",
-   "hu": "„A Fūyú-por Ge Hong Lianhua pian (Átalakítás fejezete) művéből származik.\"",
+   "zh": "以五綵絲繫臂，名曰「辟兵」，令人不病瘟。",
+   "hu": "Ötszínű selymet kötnek a karjukra; ezt hadsereg-elhárításnak nevezik, hogy az embert ne támadja meg a járvány.",
    "zhf": "s04/038-zh.mp3",
    "huf": "s04/038-hu.mp3"
   },
   {
-   "zh": "方用柏子仁、麻仁、細辛、乾薑、附子等分為散，井華水服之。",
-   "hu": "„A recept ciprusmagot, kendermagot, asarumot (細辛), szárított gyömbért és aconitot egyenlő arányban porrá őröl; kútvízzel kell bevenni.\"",
+   "zh": "又有條達等組織雜物以相遺，取鴝鵒，教之語。",
+   "hu": "Vannak továbbá Tiáodá nevű és ehhez hasonló szőtt dísz-tárgyak, amiket egymásnak adományoznak; mínamadarat vesznek, és beszélni tanítják ❓",
    "zhf": "s04/039-zh.mp3",
    "huf": "s04/039-hu.mp3"
   },
   {
-   "zh": "又《天醫方序》云︰「江夏劉次卿見鬼，以正旦至市，見一書生入市，眾鬼悉避，劉問書生曰：『子有何術，以至於此？』書生言︰『我本無術，出之日，家師以一丸藥絳囊裹之，令以繫臂，防惡氣耳。』於是劉就書生借其藥，至所見諸鬼處，諸鬼悉走，所以世俗行之。其方用武都雄黃、丹散二兩，蠟和，令調如彈丸。正月旦，令男左女右帶之。」",
-   "hu": "„És a Tianyi fang xu (Az égi gyógyász receptjének előszava) így szól: ‚Liú Cìqīng Jiángxiából szellemet látott; az újév reggelén a piacra ment, és látott egy ifjút, aki a piacra lépett — a szellemek mind kitértek előle. Liú megkérdezte az ifjút: ‚Milyen mesterséged van, hogy így van?' Az ifjú így szólt: ‚Nincs mesterségem; amikor kiléptem, mesterem egy pirulát adott, selyemtokba csomagolva, hogy a karomra kössem — csupán a gonosz erő ellen.' Liú tehát az ifjútól kikérte a gyógyszerét, és amikor a szellemekhez ért, amiket látott, a szellemek mind elfutottak; ezért gyakorolja ezt a világ. A recept: wudui xiónghuáng és dan-por két liang, viasszal keverve, golyóvá formálva. Az első hónap újénapján férfiak bal oldalon, nők jobb oldalon viseljék.'\"",
+   "zh": "夏至節日，食糉。",
+   "hu": "A nyári napforduló ünnepnapján zongot esznek.",
    "zhf": "s04/040-zh.mp3",
    "huf": "s04/040-hu.mp3"
   },
   {
-   "zh": "周處《風土記》曰︰「正旦當吞雞子一枚，謂之鍊形。」",
-   "hu": "„Zhou Chu Fengtu ji így szól: ‚Az újév reggelén egy tojást kell lenyelni; ezt a test megedzésének nevezik.'\"",
+   "zh": "是日，取菊為灰，以止小麥蠹。",
+   "hu": "Ezen a napon krizantémt hamuvá égetnek, hogy megállítsák a búzamolyt.",
    "zhf": "s04/041-zh.mp3",
    "huf": "s04/041-hu.mp3"
   },
   {
-   "zh": "膠牙者，蓋以使其牢固不動，取膠固之義。",
-   "hu": "„A fogat ragasztó édesség azért van, hogy a fogak szilárdan és mozdulatlanul álljanak; a ragasztó-szilárd jelentését veszi.\"",
+   "zh": "六月，必有三時雨，田家以為甘澤，邑里相賀，曰「賀嘉雨」。",
+   "hu": "Júniusban három alkalommal biztosan esik az eső; a földművesek édes zápornak tartják, a falvak egymást köszöntik, és azt mondják: „Áldott eső.”",
    "zhf": "s04/042-zh.mp3",
    "huf": "s04/042-hu.mp3"
   },
   {
-   "zh": "今北人亦如之。",
-   "hu": "„Ma az északi emberek is így tesznek.\"",
+   "zh": "伏日，並作湯餅，名為辟惡餅。",
+   "hu": "A fu napokon leveses tésztát készítenek, amit gonosz-elhárító lepénynek hívnak.",
    "zhf": "s04/043-zh.mp3",
    "huf": "s04/043-hu.mp3"
   },
   {
-   "zh": "熬麻子、大豆，兼糖散之。",
-   "hu": "„Kendermagot és szóját főznek, s cukorral együtt porrá őrölnek.\"",
+   "zh": "七月七日，為牽牛織女聚會之夜。",
+   "hu": "Július hetedike a Qianniú és Zhinü találkozásának éjszakája.",
    "zhf": "s04/044-zh.mp3",
    "huf": "s04/044-hu.mp3"
   },
   {
-   "zh": "按：《煉化篇》云︰「正月旦，吞雞子、赤豆各七枚，辟瘟氣。」",
-   "hu": "„Megjegyzés: A Lianhua pian így szól: ‚Az első hónap újénapján hét tojást és hét vörös babot kell lenyelni, hogy elűzd a dögvészt.'\"",
+   "zh": "是夕，人家婦女結綵縷，穿七孔針，或以金銀鍮石為針，陳几筵酒脯瓜菓於庭中，以乞巧，有喜子網於瓜上，則以為符應。",
+   "hu": "Ezen az estén a házak asszonyai színes zsinórt kötnek, és hétlyukú tűt fűznek; a tű aranyból, ezüstből vagy rézötvözetből is készülhet. Az udvaron asztalt és imaszőnyeget terítenek, bort, szárított húst, dinnyét és gyümölcsöt tesznek ki, hogy ügyességet kérjenek; ha pók hálója van a dinnyén, azt válaszul tekintik.",
    "zhf": "s04/045-zh.mp3",
    "huf": "s04/045-hu.mp3"
   },
   {
-   "zh": "又《肘後方》云︰「旦及七日，吞麻子、小豆各十七枚，消疾疫。」",
-   "hu": "„És a Zhouhou fang így szól: ‚Az újév napján és a hetedik napon tizenhét kendermagot és tizenhét apró babot kell lenyelni, hogy elmúlassad a betegséget és a járványt.'\"",
+   "zh": "七月十五日，僧尼道俗，悉營盆供諸仙。",
+   "hu": "Július tizenötödikén a szerzetesek, szerzetesnők, taoisták és világiak mind medence-ajándékot készítenek a különböző halhatatlanoknak.",
    "zhf": "s04/046-zh.mp3",
    "huf": "s04/046-hu.mp3"
   },
   {
-   "zh": "張仲景《方》云︰「歲有惡氣中人，不幸便死，取大豆十七枚、雞子、白麻子并酒吞之。」",
-   "hu": "„Zhang Zhongjing receptje így szól: ‚Ha az esztendő gonosz erője valakit eltalál, és szerencsétlenül azonnal meghal: vegyél tizenhét szójababot, tojást és fehér kendermagot, és borral együtt nyeld le.'\"",
+   "zh": "八月雨，謂之荳花雨。",
+   "hu": "Az augusztusi esőt babvirág-esőnek hívják.",
    "zhf": "s04/047-zh.mp3",
    "huf": "s04/047-hu.mp3"
   },
   {
-   "zh": "然麻豆之設，當起於此。",
-   "hu": "„A kendermag és a bab szokása innen eredhet.\"",
+   "zh": "八月十四日，民並以朱墨點小兒頭額，名為天灸，以壓疾，又以錦綵為眼明囊，遞相遺餉。",
+   "hu": "Augusztus tizennegyedikén az emberek cinóberrel és tintával pontot tesznek a kisgyerekek homlokára; ezt égi moxának hívják, hogy elnyomják a betegséget. Továbbá színes selyemből szemfényesség-tasakot készítenek, és egymásnak ajándékozzák.",
    "zhf": "s04/048-zh.mp3",
    "huf": "s04/048-hu.mp3"
   },
   {
-   "zh": "今則熬之，未知所據也。",
-   "hu": "„Ma azonban főzik [őket]; nem tudni, mire támaszkodik.\"",
+   "zh": "九月九日，四民並籍野飲宴.",
+   "hu": "Szeptember kilencedikén a négy rend népe együtt a szabadban kiteríti a szőnyeget, lakomát tart és iszik.",
    "zhf": "s04/049-zh.mp3",
    "huf": "s04/049-hu.mp3"
   },
   {
-   "zh": "又以錢貫繫杖脚，廻以投糞掃上，云「令如願」。",
-   "hu": "„És pénzérmét fűznek, a bot végére kötik, majd visszadobják a seprű-ürülékhez, mondván: ‚Legyen úgy, ahogy akarom (Rúyuàn).'\"",
+   "zh": "十月朔日，家家為黍臛，俗謂之秦歲首。",
+   "hu": "A tizedik hónap elsején minden ház köles-levest készít; népiesen a Qin újévének hívják.",
    "zhf": "s04/050-zh.mp3",
    "huf": "s04/050-hu.mp3"
   },
   {
-   "zh": "按：《錄異記》云︰「有商人區〈一作歐。〉明者，過彭澤湖，有車馬出，自稱青湖君，要明過家，厚禮之，問何所須。",
-   "hu": "„Megjegyzés: A Luyi ji így szól: ‚Élt egy Ōu 〈más írásmód: Ōu.〉 Míng nevű kereskedő; a Pengze-tó mellett haladt el, amikor kocsi és ló lépett elő, magát Qinghu jun-nak nevezve; meghívta Minget a házához, bőkezűen megajándékozta, és megkérdezte, mire van szüksége.'",
+   "zh": "未詳黍臛之義。",
+   "hu": "A köles-leves értelme nem világos.",
    "zhf": "s04/051-zh.mp3",
    "huf": "s04/051-hu.mp3"
   },
   {
-   "zh": "有人教明，但乞如願。",
-   "hu": "„Valaki megtanította Minget, hogy csak annyit kérjen: Rúyuàn.\"",
+   "zh": "今北人此日設麻羹豆飯，當為其始熟嘗新耳。",
+   "hu": "Ma az északiak ezen a napon szezámmártást és babételt tesznek ki; valószínűleg azért, hogy az először megérettet megkóstolják.",
    "zhf": "s04/052-zh.mp3",
    "huf": "s04/052-hu.mp3"
   },
   {
-   "zh": "及問，以此言答，青湖君甚惜如願，不得已許之，乃是一少婢也。",
-   "hu": "„Amikor megkérdezte, ezzel a szóval felelt; Qinghu jun nagyon sajnálta Rúyuánt, kénytelen-kelletlen megígérte — egy ifjú szolgálólány volt.\"",
+   "zh": "《彌衡別傳》云「十月朝黃祖，在艨艟上會設黍臛」是也。",
+   "hu": "A Mi Heng bie zhuan így szól: „A tizedik hónap elején Huang Zuhoz ment, a tengerjáró hajón lakomát tartottak, és köles-levest tettek ki.” — erről van szó.",
    "zhf": "s04/053-zh.mp3",
    "huf": "s04/053-hu.mp3"
   },
   {
-   "zh": "青湖君語明曰︰『君領取至家，如要物，但就如願，所須皆得。』",
-   "hu": "„Qinghu jun így szóla Minghez: ‚Vidd haza; ha valamire van szükséged, csak fordulj Rúyuánhoz — minden megadatik, amire szükséged van.'\"",
+   "zh": "又天氣和煖似春，故曰小春。",
+   "hu": "Továbbá az időjárás enyhe és meleg, mint a tavasz, ezért kis tavasznak hívják.",
    "zhf": "s04/054-zh.mp3",
    "huf": "s04/054-hu.mp3"
   },
   {
-   "zh": "自爾商人或有所求，如願並為即得，數年遂大富。",
-   "hu": "„Azóta a kereskedő, ha valamit kért, Rúyuàn mindjárt megtette és megkapta; néhány év alatt nagyon meggazdagodott.\"",
+   "zh": "仲冬之月，采擷霜蕪菁、葵等雜菜，乾之，家家並為鹹菹。",
+   "hu": "A tél közepén fagyott karalábét, mángoldot és más zöldségeket szednek, megszárítják, és minden ház sózott savanyúságot készít.",
    "zhf": "s04/055-zh.mp3",
    "huf": "s04/055-hu.mp3"
   },
   {
-   "zh": "後至正旦，如願起晚，商人以杖打之，如願以頭鑽入糞中，漸沒失所，後商人家漸漸貧。」",
-   "hu": "„Később az újév reggelén Rúyuàn későn kelt; a kereskedő bottal megütötte, Rúyuàn pedig fejével az ürülékbe fúrta magát, fokozatosan eltűnt és nyoma veszett; ezután a kereskedő háza szépen lassan elszegényedett.'\"",
+   "zh": "有得其和者，並作金釵色。",
+   "hu": "Aki eltalálja az arányt, mind aranyhajtű színűre készíti.",
    "zhf": "s04/056-zh.mp3",
    "huf": "s04/056-hu.mp3"
   },
   {
-   "zh": "今北人正旦夜立于糞掃邊，令人執杖打糞堆，以答假痛，又以細繩繫偶人，投糞掃中，云「令如願」，意者亦為如願故事耳。",
-   "hu": "„Ma az északi emberek az újév éjszakáján az ürülék-seprű mellett állnak, és valakit bottal a kupacra üttetnek, hogy a kitalált fájdalmat megbosszulják; vékony zsinórral bábukat kötnek és az ürülékbe dobják, mondván: ‚Legyen úgy, ahogy akarom' — valószínűleg ez is a Rúyuàn története.\"",
+   "zh": "今南人作鹹菹，以糯米熬搗為末，并研胡麻汁，和釀之，石窄令熟，菹既甜脆，汁亦酸美，呼其莖為金釵股，醒酒所宜也。",
+   "hu": "Ma a déliek sózott savanyúságot készítenek: ragadós rizst főznek és porrá zúznak, szezámlét őrölnek hozzá, összekeverik és erjesztik, majd kővel lenyomva érlelik. A savanyúság édes és ropogós, a leve savanyú és ízletes; a szárát aranyhajtű-nyélnek hívják, és a másnaposság ellen való.",
    "zhf": "s04/057-zh.mp3",
    "huf": "s04/057-hu.mp3"
   },
   {
-   "zh": "正月七日為人日，以七種菜為羹，翦綵為人，或鏤金箔為人，以貼屏風，亦戴之以頭鬢，亦造華勝以相遺，登高賦詩。",
-   "hu": "„Az első hónap hetedik napja az emberek napja; hétféle zöldségből levest főznek, színes papírból embert vágnak, vagy aranyfóliából embert metszenek, és a képernyőre ragasztják; a hajtincsbe is tűzik; díszes hajékszert is készítenek, és ajándékoznak vele egymásnak; magasra mennek és verset költenek.\"",
+   "zh": "冬至日，作赤豆粥，以禳疫。",
+   "hu": "A téli napforduló napján vörösbab-levest főznek, hogy elűzzék a járványt.",
    "zhf": "s04/058-zh.mp3",
    "huf": "s04/058-hu.mp3"
   },
   {
-   "zh": "按：董勛《問禮俗》曰︰「正月一日為雞，二日為狗，三日為羊，四日為猪，五日為牛，六日為馬，七日為人，以陰晴占豐耗，正旦畫雞于門，七日帖人於帳。」",
-   "hu": "„Megjegyzés: Dong Xun Wwen lisu (Szokások megkérdezése) című műve így szól: ‚Az első hónap első napja a kakasé, másodika a kutyaé, harmadika a juhé, negyedika a disznóé, ötödiké a marháé, hatodika a lóé, hetediké az emberé; a felhős-napos időből jósolják a bőséget vagy a szűkölködést; az újév napján kakast rajzolnak az ajtóra, a hetedik napon embert ragasztanak a függönyre.'\"",
+   "zh": "量日影。",
+   "hu": "Mérik a nap árnyékának hosszát.",
    "zhf": "s04/059-zh.mp3",
    "huf": "s04/059-hu.mp3"
   },
   {
-   "zh": "今一日不殺雞，二日不殺狗，三日不殺羊，四日不殺猪，五日不殺牛，六日不殺馬，七日不行刑，亦此義也。",
-   "hu": "„Ma az első napon nem vágnak kakast, a másodikon kutyát, a harmadikon juhot, a negyediken disznót, az ötödiken marhát, a hatodikon lovat, a hetediken nem hajtanak végre halálbüntetést — ugyanez az értelem.\"",
+   "zh": "十二月八日為臘日。",
+   "hu": "A tizenkettedik hónap nyolcadika a la nap.",
    "zhf": "s04/060-zh.mp3",
    "huf": "s04/060-hu.mp3"
   },
   {
-   "zh": "古乃磔雞令畏鬼，今則不殺，未知孰是。",
-   "hu": "„Az ókorban szétszegték a kakast, hogy féljen a szellem; ma viszont nem ölik meg — nem tudni, melyik a helyes.\"",
+   "zh": "《史記‧陳勝傳》有臘日之言，是謂此也。",
+   "hu": "A Shiji Csen Seng zhuan-ja megemlíti a la napot — erről van szó.",
    "zhf": "s04/061-zh.mp3",
    "huf": "s04/061-hu.mp3"
   },
   {
-   "zh": "荊人於此日向辰，門前呼牛羊雞畜，令來。",
-   "hu": "„A csui emberek ezen a napon, a reggeli óra felé, a kapu előtt hívják a marhát, a juhot, a kakast és a baromfit, hogy jöjjenek.\"",
+   "zh": "諺言︰「臘鼓鳴，春草生。」",
+   "hu": "A közmondás így szól: „Ha a la-dob szól, a tavaszi fű kikel.”",
    "zhf": "s04/062-zh.mp3",
    "huf": "s04/062-hu.mp3"
   },
   {
-   "zh": "乃置粟豆於灰，散之宅內，云「以招牛馬」，未知所出。",
-   "hu": "„Majd kölest és babot tesznek a hamuba, és szétszórják a házban, mondván: ‚hogy a marhát és a lovat megidézzük' — nem tudni, honnan származik.\"",
+   "zh": "村人並繫細腰鼓，戴胡公頭，及作金剛力士，以逐疫，沐浴轉除罪障。",
+   "hu": "A falusiak mind kis derekú dobot kötnek, Hu-gong-fejet viselnek, és vaskarú harcost játszanak, hogy elűzzék a járványt; a fürdés által eltávolítják a bűn akadályait.",
    "zhf": "s04/063-zh.mp3",
    "huf": "s04/063-hu.mp3"
   },
   {
-   "zh": "劉臻妻陳氏《進見儀》曰︰「七日上人勝于人。」",
-   "hu": "„Liú Zhen felesége, asszony Csen Jinjian yi (Bemutatkozás szertartása) című műve így szól: ‚A hetedik napon az emberkép felülmúlja az embert.'\"",
+   "zh": "其日，並以豚酒祭竈神。",
+   "hu": "Azon a napon disznóval és borral áldoznak a tűzhely istenségének.",
    "zhf": "s04/064-zh.mp3",
    "huf": "s04/064-hu.mp3"
   },
   {
-   "zh": "董勛曰︰「人勝者，或剪綵，或鏤金箔為之，帖于屏風上，或戴之，像人入新年，形容改從新也。」",
-   "hu": "„Dong Xun így szól: ‚Az emberkép: néha színes papírból vágják, néha aranyfóliából metszik; a képernyőre ragasztják, vagy viselik. Az embert szimbolizálja, aki az új évbe lép — külseje megújulva követi az újat.'\"",
+   "zh": "歲前又為藏彄之戲，始于鈎弋夫人。",
+   "hu": "Az év előtt még a cangkou-játékot űzték, amely Gouyi asszonytól ered.",
    "zhf": "s04/065-zh.mp3",
    "huf": "s04/065-hu.mp3"
   },
   {
-   "zh": "華勝起于晉代，見賈充李夫人《典戒》云︰「像瑞圖金勝之形，又取像西王母正月七日，戴勝見武帝于承華殿也。」",
-   "hu": "„A díszes hajékszer a Jin-korszakból ered; lásd Jia Chong és felesége, asszony Li Dianjie című művét, amely így szól: ‚A szerencse-ábrázolat az aranygyőzelem alakját utánozza, és ismétli a Nyugati Királynő képét, aki az első hónap hetedik napján győzelmi ékszert viselve megjelent Vu császár előtt a Chenghua csarnokban.'\"",
+   "zh": "歲暮，家家具肴蔌，〈一作核。〉詣宿歲之位，以迎新年。",
+   "hu": "Az év végén minden ház előkészíti az ételeket és a zöldségeket (más írásmóddal: gyümölcsöket), és az előző év helyére megy, hogy üdvözölje az új évet.",
    "zhf": "s04/066-zh.mp3",
    "huf": "s04/066-hu.mp3"
   },
   {
-   "zh": "舊以正月七日為人，故名人日，剪綵鏤金箔為人，皆符人日之意，與正旦鏤雞於戶同。",
-   "hu": "„Régen az első hónap hetedik napját embernek nevezték, ezért hívják Emberek napjának; a színes papírból vágott, aranyfóliából metszett ember mind megfelel az Emberek napja értelmének — ugyanaz, mint amikor az újév napján kakast metszenek az ajtóra.\"",
+   "zh": "相聚酣飲，留宿歲飯，請為送歲。",
+   "hu": "Összegyűlnek, és mértéktelenül isznak; a szilveszter ételét megtartják, és elbúcsúztatják az évet.",
    "zhf": "s04/067-zh.mp3",
    "huf": "s04/067-hu.mp3"
   },
   {
-   "zh": "今北人又有至人日諱食故歲菜，惟食新菜者，與楚諱食雞正相反。",
-   "hu": "„Ma az északi emberek az Emberek napján tartózkodnak az előző évi zöldség fogyasztásától, és csak új zöldséget esznek — ez éppen ellenkezője annak, amitől Csu tartózkodik, nevezetesen a kakasevéstől.\"",
+   "zh": "至新年十二日，則棄之街衢，以為去故納新也。",
+   "hu": "Az új év tizenkettedik napján az utcára dobják — úgy tartják, hogy a régivel megszabadulnak, és az újat befogadják.",
    "zhf": "s04/068-zh.mp3",
    "huf": "s04/068-hu.mp3"
   },
   {
-   "zh": "又餘日不刻牛羊猪犬馬之像，而二日獨施人雞，此則未喻。",
-   "hu": "„És a többi napon nem metszenek marha-, juh-, disznó-, kutya- és lóképet, a második napon viszont különösen az embert és a kakast alkalmazzák — ezt nem értem.\"",
+   "zh": "孔子所以預以蜡賓一歲之出，盛于此節。",
+   "hu": "Konfuciusz ezért vállalta előre a la-áldozat vendégének szerepét az év kijövetelén; ez az ünnep nagyszerű ❓",
    "zhf": "s04/069-zh.mp3",
    "huf": "s04/069-hu.mp3"
   },
   {
-   "zh": "郭緣生《述征記》云︰「魏東平王翕，七日登壽張縣安仁山，鑿山頂為會望處，刻銘於壁，文字猶在。銘云︰『正月七日，厥日為人，策我良駟，陟彼安仁。』」",
-   "hu": "„Guo Yuansheng Shuzheng ji így szól: ‚A Wei-dinasztia Dongping hercege, Xī, a hetedik napon felmászott a Shouzhang kerület Anren-hegyére; a csúcsot kivájták összejöveteli kilátóhelyül, és feliratot véstek a falra — az írás még megvan. A felirat így szól: ‚Az első hónap hetedik napja, ez a nap az emberé; hajtsd a jó fogataimat, mászd meg az Anrent.'\"",
+   "zh": "閏月，不舉百事。",
+   "hu": "Szökőhónapban semmit sem kezdenek.",
    "zhf": "s04/070-zh.mp3",
    "huf": "s04/070-hu.mp3"
-  },
-  {
-   "zh": "《老子》云︰『衆人熙熙，如享太牢，如登春臺。』",
-   "hu": "„A Laozi így szól: ‚Az emberek vidáman nyüzsögnek, mintha a nagy áldozati lakomát élveznék, mintha a tavaszi teraszra lépnének.'\"",
-   "zhf": "s04/071-zh.mp3",
-   "huf": "s04/071-hu.mp3"
-  },
-  {
-   "zh": "《楚詞》云︰「目極千里傷春心。」",
-   "hu": "„A Chuci így szól: ‚A szem ezer li-n túlra ér, és a tavaszi szívet sebez.'\"",
-   "zhf": "s04/072-zh.mp3",
-   "huf": "s04/072-hu.mp3"
-  },
-  {
-   "zh": "則春日登臨，自古為適，但不知七日竟起何代。",
-   "hu": "„Tehát a tavaszi napokon magasra menni ősidők óta kellemes; csupán nem tudni, a hetedik nap végül melyik korszakból ered.\"",
-   "zhf": "s04/073-zh.mp3",
-   "huf": "s04/073-hu.mp3"
-  },
-  {
-   "zh": "晉代桓溫參軍張望，亦有正月七日登高詩。",
-   "hu": "„A Jin-korszak Huan Wen vezérkari tisztje, Zhang Wang szintén írt verset az első hónap hetedik napján a magasba menetről.\"",
-   "zhf": "s04/074-zh.mp3",
-   "huf": "s04/074-hu.mp3"
-  },
-  {
-   "zh": "近代以來，南北同耳，北人此日食煎餅，於庭中作之，云「薰天」，未知所出也。",
-   "hu": "„A közelmúlt óta észak és dél egyforma; az északi emberek ezen a napon sült lepényt esznek, amit az udvaron sütnek, és ‚füstölgő ég'-nek nevezik — nem tudni, honnan származik.\"",
-   "zhf": "s04/075-zh.mp3",
-   "huf": "s04/075-hu.mp3"
-  },
-  {
-   "zh": "立春之日，悉翦綵為鷰以戴之，帖「宜春」二字。",
-   "hu": "„A tavasz kezdetének napján mind színes papírból fecske-ékszert vágnak, és a hajba tűzik; a ‚Illessz a tavaszhoz' két karakterét felragasztják.\"",
-   "zhf": "s04/076-zh.mp3",
-   "huf": "s04/076-hu.mp3"
-  },
-  {
-   "zh": "按：綵鷰即合歡羅勝。",
-   "hu": "„Megjegyzés: a színes fecske nem más, mint a héhuán-selyem ékszer.\"",
-   "zhf": "s04/077-zh.mp3",
-   "huf": "s04/077-hu.mp3"
-  },
-  {
-   "zh": "「宜春」二字，傅咸《鷰賦》有其言矣。",
-   "hu": "„A ‚Illessz a tavaszhoz' két szót Fu Xian Fecske-rhapszódiája is említi.\"",
-   "zhf": "s04/078-zh.mp3",
-   "huf": "s04/078-hu.mp3"
-  },
-  {
-   "zh": "賦曰︰「四時代至，敬逆其始，彼應運於東方，乃設鷰以迎至。翬輕翼之岐岐，若將飛而未起。何夫人之功巧，式儀刑之有似。銜青書以贊時，著宜春之嘉祉。」",
-   "hu": "„A rhapszódia így szól: ‚A négy évszak sorban érkezik; tisztelettel várják a kezdetét. Amaz a keleti irányban felel a sorsnak, s fecskét állítanak az érkezés fogadására. Fényes, könnyű szárnyaival serceg, mintha repülni készülne, de még nem száll fel. Milyen ügyes az asszony keze; mintaképe, hasonmása valaminek. Zöld írást hord a szájában, hogy az időt dicsérje, és rögzíti a tavaszhoz illő áldást.'\"",
-   "zhf": "s04/079-zh.mp3",
-   "huf": "s04/079-hu.mp3"
-  },
-  {
-   "zh": "立春日，為「施鈎」之戲，以緶作篾纜相罥，綿亘數里，鳴鼓牽之。",
-   "hu": "„A tavasz kezdetének napján a ‚Shī gōu' nevű játékot űzik: fonott szalagból szőtt vesszőkötéllel egymásba akaszkodnak, több li-n keresztül; dobot szólaltatva húzzák.\"",
-   "zhf": "s04/080-zh.mp3",
-   "huf": "s04/080-hu.mp3"
-  },
-  {
-   "zh": "按：施鈎之戲，求諸外典，未有前事。",
-   "hu": "„Megjegyzés: a Shī gōu játékot a külső (nem konfuciánus) kánonokban kutatva nem találni korábbi esetet.\"",
-   "zhf": "s04/081-zh.mp3",
-   "huf": "s04/081-hu.mp3"
-  },
-  {
-   "zh": "公輸子自遊楚為載舟之戲，退則鈎之，進則強之，名曰「鈎強」，遂以鈎為戲。",
-   "hu": "„Gongshu mester, amikor Csuban járt, hajóvontató játékot űzött: ha hátráltak, horoggal húzták, ha előre, erőltették; ‚horog-erőltetés' volt a neve, és így a horog játékká vált.\"",
-   "zhf": "s04/082-zh.mp3",
-   "huf": "s04/082-hu.mp3"
-  },
-  {
-   "zh": "意起于此。",
-   "hu": "„Az értelem innen ered.\"",
-   "zhf": "s04/083-zh.mp3",
-   "huf": "s04/083-hu.mp3"
-  },
-  {
-   "zh": "《涅槃經》曰︰「鬬輪罥索。」",
-   "hu": "„A Niepan jing így szól: ‚Küzdelem a kerékkel, a hálóval és a kötéllel.'\"",
-   "zhf": "s04/084-zh.mp3",
-   "huf": "s04/084-hu.mp3"
-  },
-  {
-   "zh": "其外國之戲乎？",
-   "hu": "„Talán idegen országok játéka?\"",
-   "zhf": "s04/085-zh.mp3",
-   "huf": "s04/085-hu.mp3"
-  },
-  {
-   "zh": "今鞦韆亦施鈎之類也。",
-   "hu": "„A mai hinta is a Shī gōu nemzetségébe tartozik.\"",
-   "zhf": "s04/086-zh.mp3",
-   "huf": "s04/086-hu.mp3"
-  },
-  {
-   "zh": "〈施或作拖。〉",
-   "hu": "„〈A Shī-t néha Tuō-nak írják.〉\"",
-   "zhf": "s04/087-zh.mp3",
-   "huf": "s04/087-hu.mp3"
-  },
-  {
-   "zh": "又為打毬鞦韆之戲。",
-   "hu": "„Továbbá labdajátékot és hintajátékot űznek.\"",
-   "zhf": "s04/088-zh.mp3",
-   "huf": "s04/088-hu.mp3"
-  },
-  {
-   "zh": "按：劉向《別錄》曰︰「寒食蹴鞠，黃帝所造，本兵勢也。」",
-   "hu": "„Megjegyzés: Liu Xiang Bielu (Külön feljegyzés) című műve így szól: ‚A hideg étel ünnepén a cù jū (bőrlabda-rúgást) a Sárga Császár találta ki; eredetileg a hadviselés rendje.'\"",
-   "zhf": "s04/089-zh.mp3",
-   "huf": "s04/089-hu.mp3"
-  },
-  {
-   "zh": "或云起於戰國。",
-   "hu": "„Mások szerint a hadakozó államok korából ered.\"",
-   "zhf": "s04/090-zh.mp3",
-   "huf": "s04/090-hu.mp3"
-  },
-  {
-   "zh": "案鞠與毬同，古人蹋蹴以為戲也。",
-   "hu": "„Megjegyzés: a jū és a labda ugyanaz; az ősi emberek rúgtak-labdáztak, és játékot űztek belőle.\"",
-   "zhf": "s04/091-zh.mp3",
-   "huf": "s04/091-hu.mp3"
-  },
-  {
-   "zh": "《古今藝術圖》云︰「鞦韆本北方山戎之戲，以習輕趫者。後中國女子學之，乃以綵繩懸木立架，士女炫服坐立其上，推引之，名曰鞦韆。」",
-   "hu": "„A Gujin yishu tu így szól: ‚A hinta eredetileg a északi Shanrong népének játéka volt, a könnyű ügyesség gyakorlására. Később a Kína középső részének asszonyai megtanulták; színes kötelet függesztettek egy faállványra, a férfiak és nők ragyogó ruhában ültek és álltak rajta, tolták-húzták — hinta lett a neve.'\"",
-   "zhf": "s04/092-zh.mp3",
-   "huf": "s04/092-hu.mp3"
-  },
-  {
-   "zh": "楚俗亦謂之「施鈎」，《湼槃經》謂之「罥索」。",
-   "hu": "„A csui szokás ezt Shī gōu-nak is nevezi; a Niepan jing Juàn suó-nak nevezi.\"",
-   "zhf": "s04/093-zh.mp3",
-   "huf": "s04/093-hu.mp3"
-  },
-  {
-   "zh": "正月十五日，作豆糜，加油膏其上，以祠門戶。",
-   "hu": "„Az első hónap tizenötödik napján babkását készítenek, és olajos zsírt tesznek a tetejére, hogy a kapunak és az ajtónak áldozzanak.\"",
-   "zhf": "s04/094-zh.mp3",
-   "huf": "s04/094-hu.mp3"
-  },
-  {
-   "zh": "按︰《齊諧記》曰︰「正月半，有神降陳氏之宅，云是蠶室，若能見祭，當令蠶桑百倍。」",
-   "hu": "„Megjegyzés: A Qixie ji így szól: ‚Az első hónap tizenötödik napján isten szállt alá Csen család házába, és azt mondta, ez a selyemház; ha áldozatot tudtok bemutatni, a selyemtenyészet és az eperfagyümölcs százszorosára nő.'\"",
-   "zhf": "s04/095-zh.mp3",
-   "huf": "s04/095-hu.mp3"
-  },
-  {
-   "zh": "疑非其事。",
-   "hu": "„Kétséges, hogy ez az eset.\"",
-   "zhf": "s04/096-zh.mp3",
-   "huf": "s04/096-hu.mp3"
-  },
-  {
-   "zh": "祭門備之七祠。",
-   "hu": "„Az ajtónak való áldozatot hét istenhelyen készítik elő.\"",
-   "zhf": "s04/097-zh.mp3",
-   "huf": "s04/097-hu.mp3"
-  },
-  {
-   "zh": "今州里風俗，是〈一作望。〉日祠門戶。",
-   "hu": "„Ma a kerületek és falvak szokása, hogy ezen a napon 〈más írásmód: wàng.〉 áldoznak a kapunak és az ajtónak.\"",
-   "zhf": "s04/098-zh.mp3",
-   "huf": "s04/098-hu.mp3"
-  },
-  {
-   "zh": "其法先以楊枝插於左右門上，隨楊枝所指，乃以酒脯飲食及豆粥餻糜插箸而祭之。」",
-   "hu": "„A módja: előbb fűzfaágat szúrnak a bal és jobb ajtóra; a fűzfaág mutatta irányban aztán borral, szárított hússal, itallal és étellel, bablével, süteménnyel és kásával, pálcikába szúrva áldoznak.'\"",
-   "zhf": "s04/099-zh.mp3",
-   "huf": "s04/099-hu.mp3"
-  },
-  {
-   "zh": "《續齊諧記》曰︰「吳縣張成夜起，忽見一婦人立於宅東南角，舉手招成，成即就之。",
-   "hu": "„A Xu qixie ji így szól: ‚Zhang Cheng Wú kerületéből éjszaka felkelt, és hirtelen látott egy asszonyt a ház délkeleti sarkánál állni; felemelte a kezét, és intett Chengnek — Cheng azonnal odament.'",
-   "zhf": "s04/100-zh.mp3",
-   "huf": "s04/100-hu.mp3"
-  },
-  {
-   "zh": "謂成曰：『此地是君家蠶室，我即此地之神。明年正月半，宜作白粥，泛膏於上以祭我，當令君蠶桑百倍。』",
-   "hu": "„Így szólt Chenghez: ‚Ez a hely a te családod selyemháza; én vagyok ennek a helynek az istene. Jövőre az első hónap tizenötödik napján készíts fehér kását, és zsírt öntve a tetejére áldozz nekem — a te selyemtenyészeted és eperfagyümölcsöd százszorosára nő.'\"",
-   "zhf": "s04/101-zh.mp3",
-   "huf": "s04/101-hu.mp3"
-  },
-  {
-   "zh": "言訖而去，遂失所在。",
-   "hu": "„Miután kimondta, eltávozott, és nyoma veszett.\"",
-   "zhf": "s04/102-zh.mp3",
-   "huf": "s04/102-hu.mp3"
-  },
-  {
-   "zh": "成如言，為作膏粥。",
-   "hu": "„Cheng a szó szerint cselekedett, és zsíros kását készített.\"",
-   "zhf": "s04/103-zh.mp3",
-   "huf": "s04/103-hu.mp3"
-  },
-  {
-   "zh": "自此已後，年年大得蠶。」",
-   "hu": "„Ettől fogva évről évre bőségesen kapott selyemhernyót.'\"",
-   "zhf": "s04/104-zh.mp3",
-   "huf": "s04/104-hu.mp3"
-  },
-  {
-   "zh": "今世人正月十五日作粥禱之，加以肉覆其上，登屋食之，咒曰︰「登高糜，挾鼠腦，欲來不來，待我三蠶老。」",
-   "hu": "„Ma az emberek az első hónap tizenötödik napján kását készítenek és imádkoznak hozzá, húst tesznek a tetejére, felmásznak a tetőre, és ott eszik; az igézet így szól: ‚Magasra vitt kása, egér-agy — akarsz-e jönni vagy nem, várd meg, míg három selyemhernyóm megöregszik.'\"",
-   "zhf": "s04/105-zh.mp3",
-   "huf": "s04/105-hu.mp3"
-  },
-  {
-   "zh": "是則為蠶逐鼠矣，與《齊諧記》相似。",
-   "hu": "„Ez tehát a hernyóért való egérűzés; hasonlít a Qixie ji-hoz.\"",
-   "zhf": "s04/106-zh.mp3",
-   "huf": "s04/106-hu.mp3"
-  },
-  {
-   "zh": "又覆肉亦是覆膏之理。",
-   "hu": "„És a hús letakarása ugyanaz az elv, mint a zsír letakarása.\"",
-   "zhf": "s04/107-zh.mp3",
-   "huf": "s04/107-hu.mp3"
-  },
-  {
-   "zh": "石虎《鄴中記》︰「正月十五日，有登高之會。」",
-   "hu": "„Shi Hu Yezhong ji így szól: ‚Az első hónap tizenötödik napján van a magasra menetel összejövetele.'\"",
-   "zhf": "s04/108-zh.mp3",
-   "huf": "s04/108-hu.mp3"
-  },
-  {
-   "zh": "則登高又非今世而然者也。",
-   "hu": "„Tehát a magasra menetel nem csupán a mai kor sajátja.\"",
-   "zhf": "s04/109-zh.mp3",
-   "huf": "s04/109-hu.mp3"
-  },
-  {
-   "zh": "其夕，迎紫姑，以卜將來蠶桑，并占衆事。",
-   "hu": "„Azon az estén Zǐgū-t fogadják, hogy megjósolják a jövendő selyemtenyészetet és eperfagyümölcsöt, és számos ügyet is megjósoljanak.\"",
-   "zhf": "s04/110-zh.mp3",
-   "huf": "s04/110-hu.mp3"
-  },
-  {
-   "zh": "按：劉敬叔《異苑》云︰「紫姑本人家妾，為大婦所妬，正月十五日感激而死，故世人作其形于廁中迎之，卜咒云︰『子胥不在，〈云是其壻。〉曹夫人已行，〈云是其婦。〉小姑可出。」",
-   "hu": "„Megjegyzés: Liu Jingshu Yiyuan így szól: ‚Zǐgū eredetileg egy család ágyasa volt, a főfeleség irigysége miatt; az első hónap tizenötödik napján, felindulásában meghalt. Ezért az emberek elkészítik az alakját a vécében, és fogadják; a jósló igézet így szól: ‚Zǐxū nincs itt, 〈azt mondják, hogy az ő vője.〉 Asszony Cao már távozott, 〈azt mondják, hogy az ő felesége.〉 A kisasszony kijöhet.'",
-   "zhf": "s04/111-zh.mp3",
-   "huf": "s04/111-hu.mp3"
-  },
-  {
-   "zh": "《異苑》又云︰「於廁邊或猪欄邊迎之，捉之覺重，是神來也。平原孟氏恒不信，嘗以此日迎之，遂穿屋而去。自爾廁中著以敗衣，蓋為此也。」",
-   "hu": "„Az Yiyuan még így szól: ‚A vécé vagy a disznóól mellett fogadják; megfogva nehéznek érződik — az isten érkezett. A Pingyuan Meng család sosem hitte, gyakran ezen a napon fogadta, aztán a tetőn át eltávozott. Azóta a vécében elnyűtt ruhát tesznek ki — valószínűleg ezért.'\"",
-   "zhf": "s04/112-zh.mp3",
-   "huf": "s04/112-hu.mp3"
-  },
-  {
-   "zh": "洞覽云︰「是帝嚳女，將死，云︰『生平好樂，至正月半，可以衣見迎。』」",
-   "hu": "„A Donglan így szól: ‚Ő Di Ku lánya; halála előtt azt mondta: ‚Egész életemben szerettem a zenét; az első hónap tizenötödik napján ruhában fogadd.'''\"",
-   "zhf": "s04/113-zh.mp3",
-   "huf": "s04/113-hu.mp3"
-  },
-  {
-   "zh": "又其事也。",
-   "hu": "„Ez is ugyanaz az eset.\"",
-   "zhf": "s04/114-zh.mp3",
-   "huf": "s04/114-hu.mp3"
-  },
-  {
-   "zh": "《雜五行書》︰「廁神名後帝。」",
-   "hu": "„A Zá wuxing shu így szól: ‚A vécé istenének neve Hòudì.'\"",
-   "zhf": "s04/115-zh.mp3",
-   "huf": "s04/115-hu.mp3"
-  },
-  {
-   "zh": "《異苑》云︰「陶侃如廁，見人自云後帝，著單衣，平上幘，謂侃曰︰『三年莫說，貴不可言？』」",
-   "hu": "„Az Yiyuan így szól: ‚Tao Kan vécére ment, és látott egy embert, aki magát Houdinak nevezte; egyszerű ruhát viselt, sík tetejű sapkát; így szólt Kanhöz: ‚Három évig ne mondd el — nem becsülhetetlen dolog?'\"",
-   "zhf": "s04/116-zh.mp3",
-   "huf": "s04/116-hu.mp3"
-  },
-  {
-   "zh": "將後帝之靈，憑紫姑而言乎？",
-   "hu": "„Talán Houdi szelleme Zǐgū-n keresztül beszél?\"",
-   "zhf": "s04/117-zh.mp3",
-   "huf": "s04/117-hu.mp3"
-  },
-  {
-   "zh": "俗云溷廁之間必須淨，然後致紫姑。",
-   "hu": "„A szokás úgy tartja, hogy a vécé környékének tisztának kell lennie, és csak azután lehet Zǐgū-t előidézni.\"",
-   "zhf": "s04/118-zh.mp3",
-   "huf": "s04/118-hu.mp3"
-  },
-  {
-   "zh": "正月夜，多鬼鳥度，家家槌床打戶，捩狗耳，滅燈燭以禳之。",
-   "hu": "„Az első hónap éjszakáján sok szellemmadár repül át; minden ház ágyat ver, ajtót üt, a kutya fülét csavarja, és kioltja a lámpát és a gyertyát, hogy elűzze.\"",
-   "zhf": "s04/119-zh.mp3",
-   "huf": "s04/119-hu.mp3"
-  },
-  {
-   "zh": "按︰《玄中記》云︰「此鳥名姑獲，一名天帝女，一名隱飛鳥，一名夜行遊女。好取人女子養之，有小兒之家，即以血點其衣以為誌，故世人名為鬼鳥。荊州彌多。」",
-   "hu": "„Megjegyzés: A Xuanzhong ji így szól: ‚Ennek a madárnak Gūhuò a neve; más néven Mennybéli Császár lánya, más néven Rejtett Repülő Madár, más néven Éjszakai Bolygó Asszony. Szereti az emberek leányait elragadni és felnevelni; ahol kisgyerek van, azonnal vért cseppent a ruhájára, hogy jelül szolgáljon — ezért az emberek szellemmadárnak nevezik. Jingzhou-ban különösen sok van.'\"",
-   "zhf": "s04/120-zh.mp3",
-   "huf": "s04/120-hu.mp3"
-  },
-  {
-   "zh": "斯言信矣。",
-   "hu": "„E szavak hitelesek.\"",
-   "zhf": "s04/121-zh.mp3",
-   "huf": "s04/121-hu.mp3"
-  },
-  {
-   "zh": "正月未日夜，蘆苣火照井廁中，則百鬼走。",
-   "hu": "„Az első hónap utolsó napjának éjszakáján, ha nádfáklyával világítanak a kútba és a vécébe, a száz szellem elfut.\"",
-   "zhf": "s04/122-zh.mp3",
-   "huf": "s04/122-hu.mp3"
-  },
-  {
-   "zh": "元日至于月晦，並為酺聚飲食，士女泛舟，或臨水宴會，行樂飲酒。",
-   "hu": "„Az újéntől a hónap utolsó napjáig mindnyájan lakomát rendeznek és együtt esznek-isznak; a férfiak és nők csónakáznak, vagy a víz mellett lakomáznak, szórakoznak és bort isznak.\"",
-   "zhf": "s04/123-zh.mp3",
-   "huf": "s04/123-hu.mp3"
-  },
-  {
-   "zh": "按︰每月皆有弦望晦朔，以正月為初年，時俗重之，以為節也。",
-   "hu": "„Megjegyzés: minden hónapban van félhold, telihold, hónap vége és újhold; az első hónapot az év kezdetének tekintik, a kor szokása megbecsüli, és ünnepnek tartja.\"",
-   "zhf": "s04/124-zh.mp3",
-   "huf": "s04/124-hu.mp3"
-  },
-  {
-   "zh": "《玉燭寶典》曰︰「元日至月晦，人並酺食渡水，士女悉湔裳，酹酒於水湄，以為度厄。今世人唯晦日臨河解除，婦人或湔裙。」",
-   "hu": "„A Yuzhu baodian így szól: ‚Az újéntől a hónap utolsó napjáig az emberek mind lakomát esznek és átkelnek a vízen; a férfiak és nők mind megmossák a ruhájukat, bort öntenek a víz partjára, hogy a veszélyt átvészeljék. Ma az emberek csak az utolsó napon mennek a folyóhoz a feloldozásért, az asszonyok pedig néha megmossák a szoknyájukat.'\"",
-   "zhf": "s04/125-zh.mp3",
-   "huf": "s04/125-hu.mp3"
-  },
-  {
-   "zh": "又是月，民並脯食，□□之名又似之矣。",
-   "hu": "„És ebben a hónapban az emberek mind szárított húst esznek; a □□ neve ismét hasonlít rá.\"",
-   "zhf": "s04/126-zh.mp3",
-   "huf": "s04/126-hu.mp3"
-  },
-  {
-   "zh": "出錢為醵，出食為脯，竟分明。",
-   "hu": "„Pénzt adni közös lakomára (jù), ételt adni szárított húsra (fǔ) — végül is világosan megkülönböztethető.\"",
-   "zhf": "s04/127-zh.mp3",
-   "huf": "s04/127-hu.mp3"
-  },
-  {
-   "zh": "擲虜名為博射，《藝經》為擲博。",
-   "hu": "„A foglyot dobálják, és bóshe a neve; a Yijing zhabo-nak nevezi.\"",
-   "zhf": "s04/128-zh.mp3",
-   "huf": "s04/128-hu.mp3"
-  },
-  {
-   "zh": "晦日送窮。",
-   "hu": "„Az utolsó napon a szegénységet kísérik ki.\"",
-   "zhf": "s04/129-zh.mp3",
-   "huf": "s04/129-hu.mp3"
-  },
-  {
-   "zh": "按：《金谷園記》云︰「高陽氏子瘦約，好衣敝衣食糜。人作新衣與之，即裂破以火燒，穿著之，宮中號曰『窮子』。正月晦日巷死。」",
-   "hu": "„Megjegyzés: A Jingu yuan ji így szól: ‚A Gaoyang nemzetség fia, Shouyué sovány és törékeny volt; szeretett rongyos ruhát hordani és kását enni. Ha valaki új ruhát készített neki, azonnal szétszakította és elégette, és lyukasra koptatva hordta; a palotában „Szegény fiú\"-nak hívták. Az első hónap utolsó napján az utcában meghalt.'\"",
-   "zhf": "s04/130-zh.mp3",
-   "huf": "s04/130-hu.mp3"
-  },
-  {
-   "zh": "今人作糜棄破衣，是日祀于巷，曰『送窮鬼』。",
-   "hu": "„Ma az emberek kását készítenek, eldobnak rongyos ruhát; azon a napon az utcában áldoznak, és ‚a szegénység szellemét kísérjük ki'-nek mondják.\"",
-   "zhf": "s04/131-zh.mp3",
-   "huf": "s04/131-hu.mp3"
-  },
-  {
-   "zh": "二月八日，釋氏下生之日，迦文成道之時，信捨之家，建八關齋戒，車輪寶蓋，七變八會之燈，平旦執香花，遶城一匝，謂之行城。",
-   "hu": "„A második hónap nyolcadik napja, Sākyamuni alászállásának napja, amikor Jiawen (a Buddha) elérte a megvilágosodást; a hívő adományozó házak nyolc kapus böjtöt és fogadalmat rendeznek, kerekes ékköves napernyőket, a hét átalakulás és nyolc összejövetel lámpáit; hajnalban füstölőt és virágot tartva egyszer körüljárják a várost — ezt városjárásnak nevezik.\"",
-   "zhf": "s04/132-zh.mp3",
-   "huf": "s04/132-hu.mp3"
-  },
-  {
-   "zh": "按：《本起經》云︰「二月八日夜，淨居諸天共白太子：『今者正是出家之時。』車匿自覺，𨺗揵不復噴鳴，太子放身光明。獅子吼言︰『諸佛出家之法，我亦如是。』諸天捧馬四足，并接車匿，釋提柜因執蓋，北門自開，諸天歌讚，至于天曉，行已三踰闍那。」",
-   "hu": "„Megjegyzés: A Benqi jing így szól: ‚A második hónap nyolcadik éjszakáján a Tiszta Lakozású istenek mind együtt jelentették a hercegnek: ‚Most van éppen a szerzetessé válás ideje.' Chēnì magától ébredt, 𨺗 Jián nem prüszkölt többé, a herceg testéből fény áradt. Oroszlánhangon szólt: ‚A buddhák szerzetessé válásának törvénye — én is így teszek.' Az istenek négy lábon emelték a lovat, és Chēnì-t is felvették; Shìtí Guì Yín napernyőt tartott, az északi kapu magától megnyílt, az istenek énekkel dicsérték; míg hajnal lett, három yojanát megtettek.'\"",
-   "zhf": "s04/133-zh.mp3",
-   "huf": "s04/133-hu.mp3"
-  },
-  {
-   "zh": "又《本行經》云︰「鬼星已與月合，帝釋諸天唱言時至，太子聞已，以手拔髮令寤，諸天捧馬出，至聞王內則行城中矣。」",
-   "hu": "„És a Benxing jing így szól: ‚A Szellem csillaga már egyesült a holddal; Dìshì és az istenek hírül adták, hogy eljött az idő; a herceg ezt meghallván kezével meghúzta a haját, hogy ébredjen; az istenek kiemelték a lovat; amikor a király meghallotta a palotában, már a városjárás közepén jártak.'\"",
-   "zhf": "s04/134-zh.mp3",
-   "huf": "s04/134-hu.mp3"
-  },
-  {
-   "zh": "故今二月八日，平旦執香行城一匝，蓋起于此。",
-   "hu": "„Ezért ma a második hónap nyolcadik napján hajnalban füstölőt tartva egyszer körüljárják a várost — innen ered.\"",
-   "zhf": "s04/135-zh.mp3",
-   "huf": "s04/135-hu.mp3"
-  },
-  {
-   "zh": "又《阿那經》云︰「二月八日，當行八關之戒。」",
-   "hu": "„És az Ana jing így szól: ‚A második hónap nyolcadik napján a nyolc kapus fogadalmat kell gyakorolni.'\"",
-   "zhf": "s04/136-zh.mp3",
-   "huf": "s04/136-hu.mp3"
-  },
-  {
-   "zh": "《文佛經》云︰「在家菩薩，此日當行八關之齋戒。」",
-   "hu": "„A Wenfo jing így szól: ‚A világi bódhiszattva ezen a napon gyakorolja a nyolc kapus böjtöt és fogadalmat.'\"",
-   "zhf": "s04/137-zh.mp3",
-   "huf": "s04/137-hu.mp3"
-  },
-  {
-   "zh": "春分日，民並種戒火草於屋上，有鳥如烏，先雞而鳴，架架格格，民候此鳥鳴，則入田以為候。",
-   "hu": "„A tavaszi napéjegyenlőség napján az emberek tűztiltó füvet ültetnek a ház tetején; van egy madár, mint a varjú, amely a kakas előtt szól, ‚ká-ká, ga-ga' hangon; az emberek erre a madárra várnak, és ha szól, a földekre mennek, jelül.\"",
-   "zhf": "s04/138-zh.mp3",
-   "huf": "s04/138-hu.mp3"
-  },
-  {
-   "zh": "社日，四鄰並結宗會社，宰牲牢，為屋於樹下，先祭神，然後享其胙。",
-   "hu": "„A földisten napján a négy szomszéd mind összegyűlik nemzetségi közösségbe, áldozati állatot vágnak, kunyhót építenek a fa alatt; előbb az istennek áldoznak, aztán élvezik az áldozati húst.\"",
-   "zhf": "s04/139-zh.mp3",
-   "huf": "s04/139-hu.mp3"
-  },
-  {
-   "zh": "按：鄭氏云︰「百家共一社。」",
-   "hu": "„Megjegyzés: A Zheng család így szól: ‚Száz ház egy földistené.'\"",
-   "zhf": "s04/140-zh.mp3",
-   "huf": "s04/140-hu.mp3"
-  },
-  {
-   "zh": "今百家所立社宗，即共立社之義也。",
-   "hu": "„A ma száz ház által alapított nemzetségi földisten közös földisten-alapítást jelent.\"",
-   "zhf": "s04/141-zh.mp3",
-   "huf": "s04/141-hu.mp3"
-  },
-  {
-   "zh": "去冬節一百五日，即有疾風甚雨，謂之寒食，禁火三日，造餳大麥粥。",
-   "hu": "„A téli napfordulótól százöt nap múlva erős szél és heves eső támad; ezt hideg ételnek nevezik; három napig tilos a tüzet gyújtani, és maltózos árpalevest készítenek.\"",
-   "zhf": "s04/142-zh.mp3",
-   "huf": "s04/142-hu.mp3"
-  },
-  {
-   "zh": "按：曆合在清明前二日，亦有去冬至一百六日者，介子推三月五日為火所焚，國人哀之，每歲春暮為不舉火，謂之禁烟，犯之則雨雹傷田。",
-   "hu": "„Megjegyzés: a naptár szerint a Qingming ünnep előtt két nappal esik; van, aki szerint a téli napfordulótól százhat nappal. Jiè Zǐtuīt a harmadik hónap ötödik napján égette el a tűz; az ország népe gyászolta, és minden év tavaszának végén nem gyújt tüzet — ezt tűztiltásnak nevezik; aki megszegi, azt jégeső és eső károsítja a földben.\"",
-   "zhf": "s04/143-zh.mp3",
-   "huf": "s04/143-hu.mp3"
-  },
-  {
-   "zh": "陸翽《鄴中記》曰︰「寒食三日為醴酪，又煮糯米及麥為酪，擣杏仁煮作粥。」",
-   "hu": "„Lu Hui Yezhong ji így szól: ‚A hideg étel három napján édes tejkészítményt készítenek; továbbá ragacsos rizst és árpát főznek tejdessé, mandulát törve főznek belőle kását.'\"",
-   "zhf": "s04/144-zh.mp3",
-   "huf": "s04/144-hu.mp3"
-  },
-  {
-   "zh": "《玉燭寶典》曰︰「今人悉為大麥粥，研杏仁為酪，引餳沃之。」",
-   "hu": "„A Yuzhu baodian így szól: ‚Ma az emberek mind árpalevest készítenek, mandulát őrölnek tejdessé, és maltózt öntenek rá.'\"",
-   "zhf": "s04/145-zh.mp3",
-   "huf": "s04/145-hu.mp3"
-  },
-  {
-   "zh": "孫楚《祭子推文》曰︰「黍飯一盤，醴酪一盂，清泉甘水，充君之廚。」",
-   "hu": "„Sun Chu Ji Zitui wen (Áldozati szöveg Zituihoz) így szól: ‚Egy tál sült köles, egy csésze édes tejkészítmény, tiszta forrás, édes víz — töltse meg a te konyhádat.'\"",
-   "zhf": "s04/146-zh.mp3",
-   "huf": "s04/146-hu.mp3"
-  },
-  {
-   "zh": "今寒食有杏酪麥粥，即其事也。",
-   "hu": "„Ma a hideg ételkor van mandulatejdesség és árpaleves — ez ugyanaz az eset.\"",
-   "zhf": "s04/147-zh.mp3",
-   "huf": "s04/147-hu.mp3"
-  },
-  {
-   "zh": "舊俗以介推焚骸，有龍忌之禁，至其月，咸言神靈不樂舉火。",
-   "hu": "„A régi szokás szerint, mivel Jiè Tuī testét elégették, van sárkánytilalom; amikor eljön az a hónap, mindannyian azt mondják, hogy a szellemi erők nem örülnek a tűzgyújtásnak.\"",
-   "zhf": "s04/148-zh.mp3",
-   "huf": "s04/148-hu.mp3"
-  },
-  {
-   "zh": "後漢周舉為并州刺史，移書于介推廟云︰「春中食寒一月，老小不堪，今則三日而已。」",
-   "hu": "„A Késői Han idejében Zhou Ju, Bing tartomány kormányzója, levelet küldött Jiè Tuī templomához: ‚Tavasz közepén egy hónapig hideg ételt esznek; az öregek és a kicsik nem bírják; ma már csak három nap.'\"",
-   "zhf": "s04/149-zh.mp3",
-   "huf": "s04/149-hu.mp3"
-  },
-  {
-   "zh": "謂冬至後一百四日、一百五日、一百六日也。",
-   "hu": "„A téli napforduló utáni száznégy, százöt és százhat napról van szó.\"",
-   "zhf": "s04/150-zh.mp3",
-   "huf": "s04/150-hu.mp3"
-  },
-  {
-   "zh": "《琴操》曰︰「晉文公與介子綏俱亡，子綏割股以啖文公。文公復國，子綏獨無所得，子綏作《龍蛇之歌》而隱。文公求之，不肯出，乃燔左右木，子綏抱木而死。文公哀之，令人五月五日不得舉火。」",
-   "hu": "„A Qincao így szól: ‚A Jin hercege, Wén és Jiè Zǐsuī együtt menekültek; Zǐsuí a combját vágta le, hogy megelégítse Wént. Wén visszanyerte az országot, Zǐsuí viszont semmit sem kapott; Zǐsuí megírta a Sárkány-kígyó dalát és rejtőzködött. Wén kereste, de nem jött elő; aztán a környező fákat felgyújtotta, Zǐsuí pedig átölelte a fát, és meghalt. Wén gyászolta, és elrendelte, hogy az ötödik hónap ötödik napján ne gyújtsanak tüzet.'\"",
-   "zhf": "s04/151-zh.mp3",
-   "huf": "s04/151-hu.mp3"
-  },
-  {
-   "zh": "又周舉移書及魏武《明罰令》、陸翽《鄴中記》並云︰「寒食斷火，起於子推。」",
-   "hu": "„És Zhou Ju levele, valamint a Wei Wu-féle Mingfa ling és Lu Hui Yezhong ji mind így szól: ‚A hideg étel tűzszünete Zǐ Tuítől ered.'\"",
-   "zhf": "s04/152-zh.mp3",
-   "huf": "s04/152-hu.mp3"
-  },
-  {
-   "zh": "《琴操》所云子綏即推也。",
-   "hu": "„A Qincao által mondott Zǐsuí nem más, mint Tuī.\"",
-   "zhf": "s04/153-zh.mp3",
-   "huf": "s04/153-hu.mp3"
-  },
-  {
-   "zh": "又云五月五日，與今有異，皆因流俗所傳。",
-   "hu": "„Máskor az ötödik hónap ötödik napját mondja, ami eltér a mai szokástól — mindkettő a köznyelvből származik.\"",
-   "zhf": "s04/154-zh.mp3",
-   "huf": "s04/154-hu.mp3"
-  },
-  {
-   "zh": "據《左傳》及《史記》，並無介子推被焚之事。",
-   "hu": "„A Zuozhuan és a Shiji szerint nem történt meg, hogy Jiè Zǐtuīt elégették volna.\"",
-   "zhf": "s04/155-zh.mp3",
-   "huf": "s04/155-hu.mp3"
-  },
-  {
-   "zh": "《周禮‧司烜氏》︰「仲春，以木鐸修火，禁於國中。」",
-   "hu": "„A Zhou li (Sī Xuǎn shì) így szól: ‚A tavasz közepén fakopogatóval rendbe hozzák a tüzet, és tiltják a városban.'\"",
-   "zhf": "s04/156-zh.mp3",
-   "huf": "s04/156-hu.mp3"
-  },
-  {
-   "zh": "注云︰「為季春將出火也。」",
-   "hu": "„A kommentár így szól: ‚Azért, mert a tavasz végén ki fogják vinni a tüzet.'\"",
-   "zhf": "s04/157-zh.mp3",
-   "huf": "s04/157-hu.mp3"
-  },
-  {
-   "zh": "今寒食準節氣，是仲春之末，清明是三月之初，然則禁火蓋周之舊制也。",
-   "hu": "„Ma a hideg étel az időjelzés szerint a tavasz közepének vége, a Qingming a harmadik hónap eleje; így tehát a tűztiltás a Zhou régi rendje.\"",
-   "zhf": "s04/158-zh.mp3",
-   "huf": "s04/158-hu.mp3"
-  },
-  {
-   "zh": "寒食挑菜。",
-   "hu": "„A hideg ételkor zöldséget szedegetnek.\"",
-   "zhf": "s04/159-zh.mp3",
-   "huf": "s04/159-hu.mp3"
-  },
-  {
-   "zh": "按：如今人春日生菜。",
-   "hu": "„Megjegyzés: mint a mai emberek tavaszi nyers zöldsége.\"",
-   "zhf": "s04/160-zh.mp3",
-   "huf": "s04/160-hu.mp3"
-  },
-  {
-   "zh": "鬬雞，鏤雞子，鬬雞子。",
-   "hu": "„Kakasviadal, tojás metszése, tojásviadal.\"",
-   "zhf": "s04/161-zh.mp3",
-   "huf": "s04/161-hu.mp3"
-  },
-  {
-   "zh": "按：《玉燭寶典》曰︰「此節城市尤多鬬雞之戲。」",
-   "hu": "„Megjegyzés: A Yuzhu baodian így szól: ‚Ezen az ünnepen a városokban különösen sok a kakasviadal játéka.'\"",
-   "zhf": "s04/162-zh.mp3",
-   "huf": "s04/162-hu.mp3"
-  },
-  {
-   "zh": "《左傳》有季、郈鬬雞，其來遠矣。",
-   "hu": "„A Zuozhuanban van Ji és Hóu kakasviadala; távoli időkből ered.\"",
-   "zhf": "s04/163-zh.mp3",
-   "huf": "s04/163-hu.mp3"
-  },
-  {
-   "zh": "古之豪家，食稱畫卵，今代猶染藍茜雜色，仍加雕鏤，遞相餉遺，或置盤俎。",
-   "hu": "„Az ősi nagy házaknál az étkezésnél festett tojást kínáltak; a mai korban még mindig festenek kékkel, rubinnal és vegyes színekkel, díszítést metsznek rá, egymásnak ajándékozzák, vagy a tálra és a vágódeszkára teszik.\"",
-   "zhf": "s04/164-zh.mp3",
-   "huf": "s04/164-hu.mp3"
-  },
-  {
-   "zh": "《管子》曰︰「雕卵，然後瀹之，所以發積藏、散萬物。」",
-   "hu": "„A Guanzi így szól: ‚Előbb díszítsd a tojást, aztán főzd meg; ezért szabadítják fel a felhalmozottat és szórják szét a tízezer dolgot.'\"",
-   "zhf": "s04/165-zh.mp3",
-   "huf": "s04/165-hu.mp3"
-  },
-  {
-   "zh": "張衡《南都賦》曰︰「春卵、夏筍、秋韮、冬菁。」",
-   "hu": "„Zhang Heng Nandu rhapszódiája így szól: ‚Tavaszi tojás, nyári bambusz, őszi hagyma, téli zöldség.'\"",
-   "zhf": "s04/166-zh.mp3",
-   "huf": "s04/166-hu.mp3"
-  },
-  {
-   "zh": "便是補益滋味，其鬬卵則莫知所出。",
-   "hu": "„Ezek mind tápláló, erősítő csemegék; a tojásviadal eredetét viszont senki sem tudja.\"",
-   "zhf": "s04/167-zh.mp3",
-   "huf": "s04/167-hu.mp3"
-  },
-  {
-   "zh": "董仲舒《書》云︰「心如宿卵，為體內藏，以據其剛，髣髴鬬理也。」",
-   "hu": "„Dong Zhongshu könyve így szól: ‚A szív, mint a testben pihenő tojás, a belsejében rejtőzik, és tartja a keménységét — ez a viadal elvéhez hasonlít.'\"",
-   "zhf": "s04/168-zh.mp3",
-   "huf": "s04/168-hu.mp3"
-  },
-  {
-   "zh": "三月三日，四民並出江渚池沼間，臨清流，為流杯曲水之飲。",
-   "hu": "„A harmadik hónap harmadik napján a négy néposztály mind kimegy a folyószigetek és tavacskák közé, a tiszta patak mellé, és a csészeúratás ivását űzik.\"",
-   "zhf": "s04/169-zh.mp3",
-   "huf": "s04/169-hu.mp3"
-  },
-  {
-   "zh": "按：《韓詩》云︰「唯溱與洧，方洹洹兮。唯士與女，方秉蕳兮。」",
-   "hu": "„Megjegyzés: A Han shi így szól: ‚A Zhen és a Wei csak most árad; a férfiak és a nők csak most illatos füvet tartanak a kezükben.'\"",
-   "zhf": "s04/170-zh.mp3",
-   "huf": "s04/170-hu.mp3"
-  },
-  {
-   "zh": "注︰「謂今三月桃花水下，以招魂續魄，以除歲穢。」",
-   "hu": "„A kommentár: ‚Azt jelenti, hogy most, amikor a harmadik hónapban a barackvirág-víz leárad, a lelkeket hívják és a lélekrészeket újraegyesítik, hogy az esztendő szennyét eltávolítsák.'\"",
-   "zhf": "s04/171-zh.mp3",
-   "huf": "s04/171-hu.mp3"
-  },
-  {
-   "zh": "《周禮》︰「女巫歲時祓除釁浴。」",
-   "hu": "„A Zhou li: ‚Az istennő-papnő az év idején megtisztító fürdőt tart.'\"",
-   "zhf": "s04/172-zh.mp3",
-   "huf": "s04/172-hu.mp3"
-  },
-  {
-   "zh": "鄭注云︰「今三月上巳，水上之類。」",
-   "hu": "„Zheng kommentárja így szól: ‚Ma a harmadik hónap első sì napja a vízen végzett [szertartások] nemzetségébe tartozik.'\"",
-   "zhf": "s04/173-zh.mp3",
-   "huf": "s04/173-hu.mp3"
-  },
-  {
-   "zh": "司馬彪《禮儀志》曰︰「三月上巳，官民並禊飲於東流水上，彌驗此日。」",
-   "hu": "„Sima Biao Liyi zhi így szól: ‚A harmadik hónap első sì napján a hivatalnokok és a nép együtt megtisztuló ivást tartanak a kelet felé folyó vízen; ez a nap még inkább beválik.'\"",
-   "zhf": "s04/174-zh.mp3",
-   "huf": "s04/174-hu.mp3"
-  },
-  {
-   "zh": "《南岳記》云︰「其山西曲水壇，水從石上行，士女臨河〈一作行。〉壇，三月三日所逍遙處。」",
-   "hu": "„A Nanyue ji így szól: ‚A hegy nyugati oldalának kanyargós víztornya, a víz a köveken folyik; a férfiak és a nők a folyó 〈más írásmód: xíng.〉 tornya mellett — ez a harmadik hónap harmadik napjának szabad időtöltés helye.'\"",
-   "zhf": "s04/175-zh.mp3",
-   "huf": "s04/175-hu.mp3"
-  },
-  {
-   "zh": "《續齊諧記》︰「晉武帝問尚書摯虞曰︰『三日曲水，其義何指？』",
-   "hu": "„A Xu qixie ji: ‚A Jin Wudi megkérdezte Zhì Yút, a Kancellárt: ‚A harmadik napi kanyargós víz — mire utal az értelme?'",
-   "zhf": "s04/176-zh.mp3",
-   "huf": "s04/176-hu.mp3"
-  },
-  {
-   "zh": "答曰︰『漢章帝時，平原徐肇以三月初生三女，至三日俱亡，一村以為怪，乃相與携酒至東流水邊，洗滌去災，遂因流水以泛觴。曲水之義，起於此也。』",
-   "hu": "„Felelt: ‚A Han Zhangdi idejében Pingyuanból Xú Zhào három leányt nemzett a hónap elején; a harmadik napra mindhárom meghalt; a falu csodának tartotta, ezért együtt bort vittek a kelet felé folyó vízhez, megmosták magukat, hogy a szerencsétlenséget eltávolítsák, és a folyóban úsztatták a csészéket. A kanyargós víz értelme innen ered.'",
-   "zhf": "s04/177-zh.mp3",
-   "huf": "s04/177-hu.mp3"
-  },
-  {
-   "zh": "帝曰︰『若如所談，便非嘉事。』",
-   "hu": "„A császár így szólt: ‚Ha úgy van, ahogy beszéled, ez nem jó dolog.'",
-   "zhf": "s04/178-zh.mp3",
-   "huf": "s04/178-hu.mp3"
-  },
-  {
-   "zh": "尚書郎束晢曰︰『摯虞小生，不足以知此，臣請說其始。昔周公卜城洛邑，因流水以汎酒，故逸《詩》云『羽觴隨波流』。又秦昭王三月上巳，置酒河曲，有金人自東而出，奉水心劍曰︰『令君制有西夏。』及秦霸諸侯，乃因其處立為曲水祠。二漢相沿，皆為盛集。』",
-   "hu": "„A Kancellár-hivatalnok, Shù Xī így szólt: ‚Zhì Yú csak kezdő, éretlen ifjú, nem értheti ezt; én elmagyarázom a kezdetét. Régen a Zhou hercege jóslott Loji városának helyén, és a folyóban úsztatta a bort; ezért az Elveszett versek így szól: ‚A tollcsésze a hullámmal sodródik.' Továbbá Qin Zhaowang a harmadik hónap első sì napján bort tett a folyó kanyarulatába; egy aranyember lépett elő keletről, és a víz szívében lévő kardot nyújtva így szólt: ‚Add, hogy uralkodj a Nyugati Xián.' Amikor Qin uralma alá hajtotta a fejedelmeket, azon a helyen kanyargós víz-szentélyt emeltek. A két Han ezt követte, mind nagy összejövetel volt.'\"",
-   "zhf": "s04/179-zh.mp3",
-   "huf": "s04/179-hu.mp3"
-  },
-  {
-   "zh": "帝曰︰『善。』",
-   "hu": "„A császár így szólt: ‚Jó.'\"",
-   "zhf": "s04/180-zh.mp3",
-   "huf": "s04/180-hu.mp3"
-  },
-  {
-   "zh": "賜金五十斤，左遷摯虞為陽城令。」",
-   "hu": "„Ötven jin aranyat adományozott, és Zhì Yút Yangcheng kormányzójává süllyesztette.\"",
-   "zhf": "s04/181-zh.mp3",
-   "huf": "s04/181-hu.mp3"
-  },
-  {
-   "zh": "周處、吳徽注《吳地記》則又引郭虞三女並以元巳日死，故臨水以消災，所未詳也。",
-   "hu": "„Csou Csu és Vu Hui kommentárja a Wu di ji-ben viszont azt mondja, hogy Kuo Jü három leánya mind az első sì napon halt meg, ezért mentek a vízhez, hogy elhárítsák a szerencsétlenséget; ennek részletei nem világosak.\"",
-   "zhf": "s04/182-zh.mp3",
-   "huf": "s04/182-hu.mp3"
-  },
-  {
-   "zh": "張景陽《洛禊賦》，則洛水之遊；傅長虞《神泉文》，乃園池之宴。",
-   "hu": "„Csang Jing-jang Lo xi fu-ja a Lo folyó kirándulása; Fu Csang-ju Shen quan wen-je a kerti tó lakomája.\"",
-   "zhf": "s04/183-zh.mp3",
-   "huf": "s04/183-hu.mp3"
-  },
-  {
-   "zh": "孔子「暮春浴乎沂」，則水濱禊祓，由來遠矣。",
-   "hu": "„Konfuciusz 'késő tavasszal megfürdött a Ji folyónál' mondása azt mutatja, hogy a vízparti megtisztuló szertartás eredete messzire nyúlik vissza.\"",
-   "zhf": "s04/184-zh.mp3",
-   "huf": "s04/184-hu.mp3"
-  },
-  {
-   "zh": "是日，取黍麴菜汁作羹，以蜜和粉，謂之龍舌䉽，以厭時氣。",
-   "hu": "„Ezen a napon kölest, élesztőt és zöldséglét vesznek, és levest főznek belőle; mézzel keverik a lisztet — ezt sárkánynyelv-〔sütemény〕nak nevezik, hogy elűzzék a szezonális miaszmát.\"",
-   "zhf": "s04/185-zh.mp3",
-   "huf": "s04/185-hu.mp3"
-  },
-  {
-   "zh": "四月有鳥名獲榖，其鳴自呼，農人候此鳥鳴，則犂杷上岸。",
-   "hu": "„Áprilisban van egy Huògǔ nevű madár, amely a saját nevét kiáltja; a földművesek ennek a madár hívására időzítve hajtják a szántót és a boronát a partra.\"",
-   "zhf": "s04/186-zh.mp3",
-   "huf": "s04/186-hu.mp3"
-  },
-  {
-   "zh": "按︰《爾雅》云︰「鳲鳩鶻鞠。」",
-   "hu": "„Megjegyzés: Az Erya így szól: ‚A shijiu az huju.'\"",
-   "zhf": "s04/187-zh.mp3",
-   "huf": "s04/187-hu.mp3"
-  },
-  {
-   "zh": "郭璞云︰「今布榖也，江東呼獲榖。」",
-   "hu": "„Kuo Pú így szól: ‚Ma a bugu; a Jiangdong régióban huògǔ-nak hívják.'\"",
-   "zhf": "s04/188-zh.mp3",
-   "huf": "s04/188-hu.mp3"
-  },
-  {
-   "zh": "崔寔《政論》云︰「夏扈趍耕鋤，即竊脂玄鳥，鳴獲榖則其夏扈也。」",
-   "hu": "„Cui Si Zheng lun-ja így szól: ‚A xiahú, amely a szántáshoz és kapáláshoz siet, az a qiezhi nevű fekete madár; amelyik huògǔ-t kiált, az a xiahú.'\"",
-   "zhf": "s04/189-zh.mp3",
-   "huf": "s04/189-hu.mp3"
-  },
-  {
-   "zh": "四月八日，諸寺各設齋，以五色香水浴佛，共作龍華會，以為彌勒下生之徵也。",
-   "hu": "„Április nyolcadikán minden kolostor böjtöt rendez, ötszínű illatos vízzel megfürdetik a Buddhát, és együtt sárkányvirág-összejövetelt tartanak — ez Maitreya leszállásának a jele.\"",
-   "zhf": "s04/190-zh.mp3",
-   "huf": "s04/190-hu.mp3"
-  },
-  {
-   "zh": "按︰《高僧傳》︰「四月八日浴佛，以都梁香為青色水，鬱金香為赤色水，丘隆香為白色水，附子香為黃色水，安息香為黑色水，以灌佛頂。」",
-   "hu": "„Megjegyzés: A Gaoseng zhuan: ‚Április nyolcadikán fürdetik a Buddhát: a duliang illatot zöld vízzé, a sáfrányillatot piros vízzé, a qiulong illatot fehér vízzé, a sisakvirág-illatot sárga vízzé, a pártus (Anxi-) illatot fekete vízzé teszik, és ezzel öntözik a Buddha fejét.'\"",
-   "zhf": "s04/191-zh.mp3",
-   "huf": "s04/191-hu.mp3"
-  },
-  {
-   "zh": "四月十五日，天下僧尼是日就禪剎掛搭，謂之「結夏」，又謂之「結制」。",
-   "hu": "„Április tizenötödikén a birodalom szerzetesei és szerzetesnői ezen a napon a chan-zárdákba költöznek; ezt nyárzárásnak, másként szabályzárásnak hívják.\"",
-   "zhf": "s04/192-zh.mp3",
-   "huf": "s04/192-hu.mp3"
-  },
-  {
-   "zh": "按：夏乃長養之節，在外行則恐傷草木虫類，故九十日安居。",
-   "hu": "„Megjegyzés: a nyár a növekedés és a táplálás évszaka; ha kint járnánk, félnénk, hogy megsértjük a füvet, a fákat és a rovarokat, ezért kilencven napig tartózkodnak (a kolostorban).\"",
-   "zhf": "s04/193-zh.mp3",
-   "huf": "s04/193-hu.mp3"
-  },
-  {
-   "zh": "《禪苑宗規》云︰「祝融在候，炎帝司方，當法王禁足之辰，是釋子護生之日。」",
-   "hu": "„A Chanyuan zonggui így szól: ‚Zhurong őrt áll, Yandi irányítja a tájat; amikor a törvénykirály lábtilalom ideje közeleg, az a buddhista tanítvány életvédelmének napja.'\"",
-   "zhf": "s04/194-zh.mp3",
-   "huf": "s04/194-hu.mp3"
-  },
-  {
-   "zh": "至七月十五日，應禪寺掛搭，僧尼盡皆散去，謂之解夏，又謂之解制。",
-   "hu": "„Július tizenötödikén a chan-zárdákban tartózkodók elhagyják a kolostort, a szerzetesek és szerzetesnők mind szétszélednek; ezt nyár-feloldásnak, másként szabály-feloldásnak hívják.\"",
-   "zhf": "s04/195-zh.mp3",
-   "huf": "s04/195-hu.mp3"
-  },
-  {
-   "zh": "《禪苑宗規》云︰「金風漸漸，玉露瀼瀼，當覺皇解制之辰，是法歲周圓之日。」",
-   "hu": "„A Chanyuan zonggui így szól: ‚Az arany-szél lassan leng, a jade-harmat bőven csorog; amikor a felébredt király feloldja a szabályt, az a törvény-év beteljesedésének napja.'\"",
-   "zhf": "s04/196-zh.mp3",
-   "huf": "s04/196-hu.mp3"
-  },
-  {
-   "zh": "《大藏經》云︰「四月十五日坐樹下，至七月十五日，僧尼坐草為一歲。」",
-   "hu": "„A Nagy Kánon így szól: ‚Április tizenötödikén fák alatt ülnek, július tizenötödikén a szerzetesek és szerzetesnők fűben ülnek — ez egy év.'\"",
-   "zhf": "s04/197-zh.mp3",
-   "huf": "s04/197-hu.mp3"
-  },
-  {
-   "zh": "《禪談語錄》謂之「法歲」。",
-   "hu": "„A Chantan yulu ezt törvény-évnek nevezi.\"",
-   "zhf": "s04/198-zh.mp3",
-   "huf": "s04/198-hu.mp3"
-  },
-  {
-   "zh": "五月俗稱惡月，多禁。",
-   "hu": "„Az ötödik hónapot népiesen gonosz hónapnak hívják; sok tilalom van rá.\"",
-   "zhf": "s04/199-zh.mp3",
-   "huf": "s04/199-hu.mp3"
-  },
-  {
-   "zh": "忌曝牀薦席，及忌蓋屋。",
-   "hu": "„Tilos a matracot és a szőnyeget napra tenni, és tilos házat építeni.\"",
-   "zhf": "s04/200-zh.mp3",
-   "huf": "s04/200-hu.mp3"
-  },
-  {
-   "zh": "按：《異苑》云︰「新野庾寔，嘗以五月曝席，忽見一小兒死在席上，俄而失之，其後寔子遂亡。」",
-   "hu": "„Megjegyzés: Az Yiyuan így szól: ‚A xinyei Yǔ Shí az ötödik hónapban szőnyeget tett a napra; hirtelen egy halott kisgyermeket látott a szőnyegen, azután nyoma veszett, később Shí fia meghalt.'\"",
-   "zhf": "s04/201-zh.mp3",
-   "huf": "s04/201-hu.mp3"
-  },
-  {
-   "zh": "或始於此。",
-   "hu": "„Talán innen ered.\"",
-   "zhf": "s04/202-zh.mp3",
-   "huf": "s04/202-hu.mp3"
-  },
-  {
-   "zh": "《風俗通》曰︰「五月上屋，令人頭禿。」",
-   "hu": "„A Fengsu tong így szól: ‚Ha az ötödik hónapban valaki felmászik a háztetőre, kopasz lesz a feje.'\"",
-   "zhf": "s04/203-zh.mp3",
-   "huf": "s04/203-hu.mp3"
-  },
-  {
-   "zh": "或問董勛曰︰「俗五月不上屋，云五月人或上屋，見影，魂便去。」",
-   "hu": "„Valaki megkérdezte Tung Hsünt: ‚A szokás szerint az ötödik hónapban nem másznak fel a tetőre; azt mondják, ha valaki az ötödik hónapban felmászik a tetőre, és meglátja az árnyékát, a lelke azonnal távozik.'\"",
-   "zhf": "s04/204-zh.mp3",
-   "huf": "s04/204-hu.mp3"
-  },
-  {
-   "zh": "勛答曰︰「蓋秦始皇自為之禁，夏不得行，漢魏未改。」",
-   "hu": "„Hsün így felelt: ‚Ezt valószínűleg Csin Si Huang rendelte el; nyáron nem lehet végrehajtani, a Han és a Wei nem változtatott rajta.'\"",
-   "zhf": "s04/205-zh.mp3",
-   "huf": "s04/205-hu.mp3"
-  },
-  {
-   "zh": "按《月令》︰「仲夏可以居高明，可以遠眺望，可以升山陵，可以處臺榭。」",
-   "hu": "„Megjegyzés: A Yueling szerint: ‚A nyár közepén lehet magas és világos helyen lakni, lehet távolra tekinteni, lehet hegyekre és dombokra felmászni, lehet tornyokban és pavilonokban tartózkodni.'\"",
-   "zhf": "s04/206-zh.mp3",
-   "huf": "s04/206-hu.mp3"
-  },
-  {
-   "zh": "鄭玄以為順陽在上也，今云不得上屋，正與禮反。",
-   "hu": "„Cseng Hszüan úgy vélte, hogy ez a yang követése fent; most azt mondják, hogy nem szabad felmászni a tetőre — ez éppen ellentétes a szertartással.\"",
-   "zhf": "s04/207-zh.mp3",
-   "huf": "s04/207-hu.mp3"
-  },
-  {
-   "zh": "敬叔云：「見小兒死而禁暴席，何以異此乎？俗人月諱，何代無之，但當矯之，歸于正耳。」",
-   "hu": "„Csing-su így szól: ‚Mi különbség van aközött, hogy egy kisgyermek halála miatt betiltják a szőnyeg szárítását? A nép havi tilalmai — melyik korban ne lettek volna? — csak ki kell javítani őket, és a helyes útra terelni.'\"",
-   "zhf": "s04/208-zh.mp3",
-   "huf": "s04/208-hu.mp3"
-  },
-  {
-   "zh": "五月五日，謂之浴蘭節。",
-   "hu": "„Az ötödik hónap ötödik napját illatosfürdő-ünnepnek hívják.\"",
-   "zhf": "s04/209-zh.mp3",
-   "huf": "s04/209-hu.mp3"
-  },
-  {
-   "zh": "四民並蹋百草之戲，採艾以為人，懸門戶上，以禳毒氣。",
-   "hu": "„A négy rend népe együtt űzi a százfű-játékot; ürmöt szednek, ember alakjára formálják, és az ajtóra függesztik, hogy elűzzék a mérgező levegőt.\"",
-   "zhf": "s04/210-zh.mp3",
-   "huf": "s04/210-hu.mp3"
-  },
-  {
-   "zh": "以菖蒲或鏤或屑以泛酒。",
-   "hu": "„A kardosfüvet faragják vagy porrá törik, és ezzel ízesítik a bort.\"",
-   "zhf": "s04/211-zh.mp3",
-   "huf": "s04/211-hu.mp3"
-  },
-  {
-   "zh": "按：《大戴禮》曰︰「五月五日，蓄蘭為沐浴。」",
-   "hu": "„Megjegyzés: A Da dai li így szól: ‚Az ötödik hónap ötödik napján illatos füvet gyűjtenek a fürdéshez.'\"",
-   "zhf": "s04/212-zh.mp3",
-   "huf": "s04/212-hu.mp3"
-  },
-  {
-   "zh": "《楚辭》曰︰「浴蘭湯兮沐芳華，華采衣兮若英。」",
-   "hu": "„A Chuci így szól: ‚Illatosfürdőben fürdök, illatos szépségben mosakodom; fényes, színes ruhában, mintha virág lennék.'\"",
-   "zhf": "s04/213-zh.mp3",
-   "huf": "s04/213-hu.mp3"
-  },
-  {
-   "zh": "今謂之浴蘭節，又謂之端午。",
-   "hu": "„Ma illatosfürdő-ünnepnek hívják, másként duanwunak.\"",
-   "zhf": "s04/214-zh.mp3",
-   "huf": "s04/214-hu.mp3"
-  },
-  {
-   "zh": "蹋百草，即令人有鬬百草之戲也。",
-   "hu": "„A százfű-taposás az, amit százfű-harcjátéknak hívnak.\"",
-   "zhf": "s04/215-zh.mp3",
-   "huf": "s04/215-hu.mp3"
-  },
-  {
-   "zh": "宗則字文度，常以五月五日雞未鳴時採艾，見似人處，攬而取之，用灸有驗。",
-   "hu": "„Cung Ce, más neve Veng-tu, az ötödik hónap ötödik napján, mielőtt a kakas szólt, ürmöt szedett; ahol emberhez hasonlót látott, leszedte és magához vonta — gyógyításra használva bevált.\"",
-   "zhf": "s04/216-zh.mp3",
-   "huf": "s04/216-hu.mp3"
-  },
-  {
-   "zh": "《師曠占》曰︰「歲多病，則病草先生。」",
-   "hu": "„A Shi Kuang jóslata így szól: ‚Ha az évben sok a betegség, a betegség-fű kel ki előbb.'\"",
-   "zhf": "s04/217-zh.mp3",
-   "huf": "s04/217-hu.mp3"
-  },
-  {
-   "zh": "艾是也。",
-   "hu": "„Az üröm az.\"",
-   "zhf": "s04/218-zh.mp3",
-   "huf": "s04/218-hu.mp3"
-  },
-  {
-   "zh": "今人以艾為虎形，至有如黑豆大者，或翦綵為小虎，粘艾葉以戴之。",
-   "hu": "„Ma az ürmöt tigris alakúra formálják, akár fekete bab nagyságúra is; máskor színes papírból kis tigrist vágnak, ráragasztják az ürmöslévelet, és viselik.\"",
-   "zhf": "s04/219-zh.mp3",
-   "huf": "s04/219-hu.mp3"
-  },
-  {
-   "zh": "是日競渡，採雜藥。",
-   "hu": "„Ezen a napon hajóversenyt tartanak, és gyűjtik a különféle gyógynövényeket.\"",
-   "zhf": "s04/220-zh.mp3",
-   "huf": "s04/220-hu.mp3"
-  },
-  {
-   "zh": "按：五月五日競渡，俗為屈原投汨羅日，傷其死所，故並命舟檝以拯之。",
-   "hu": "„Megjegyzés: Az ötödik hónap ötödik napján tartott hajóverseny népiesen Qu Yuan Miluo folyóba vetődésének napja; szomorkodnak a halála helyén, ezért együtt parancsolják a hajókat és az evezőket, hogy kimentsék őt.\"",
-   "zhf": "s04/221-zh.mp3",
-   "huf": "s04/221-hu.mp3"
-  },
-  {
-   "zh": "舸舟取其輕利，謂之「飛鳬」，一自以為「水車」，一自以為「水馬」。",
-   "hu": "„A nagy hajókat azért választják, mert könnyűek és gyorsak; repülő récének hívják őket; az egyiket vízikocsinak, a másikat vízilónak nevezik.\"",
-   "zhf": "s04/222-zh.mp3",
-   "huf": "s04/222-hu.mp3"
-  },
-  {
-   "zh": "州將及土人，悉臨水而觀之，蓋越人以舟為車，以楫為馬也。",
-   "hu": "„A tartományi parancsnok és a helyiek mind a víz mellé mennek, és nézik; a yue-iek ugyanis a hajót kocsinak, az evezőt lónak tartják.\"",
-   "zhf": "s04/223-zh.mp3",
-   "huf": "s04/223-hu.mp3"
-  },
-  {
-   "zh": "邯鄲淳《曹娥碑》云︰「五月五日，時迎伍君，逆濤而上，為水所淹。」",
-   "hu": "„Hantan Cun Cao e bei-je így szól: ‚Az ötödik hónap ötödik napján idején üdvözlik Wu urat; a hullám ellen felfelé evezve a víz elnyelte őket.'\"",
-   "zhf": "s04/224-zh.mp3",
-   "huf": "s04/224-hu.mp3"
-  },
-  {
-   "zh": "斯又東吳之俗，事在子胥，不關屈平也。",
-   "hu": "„Ez megint a Keleti Wu szokása; az ügy Csu Hsü-höz tartozik, nem Csu Jüan-hoz.\"",
-   "zhf": "s04/225-zh.mp3",
-   "huf": "s04/225-hu.mp3"
-  },
-  {
-   "zh": "《越地傳》云︰「起於越王勾踐。」",
-   "hu": "„A Yue di zhuan így szól: ‚A yue-i Király Goujiannál ered.'\"",
-   "zhf": "s04/226-zh.mp3",
-   "huf": "s04/226-hu.mp3"
-  },
-  {
-   "zh": "不可詳矣。",
-   "hu": "„Nem lehet részleteiben kideríteni.\"",
-   "zhf": "s04/227-zh.mp3",
-   "huf": "s04/227-hu.mp3"
-  },
-  {
-   "zh": "是日競採雜藥。",
-   "hu": "„Ezen a napon versenyezve gyűjtik a különféle gyógynövényeket.\"",
-   "zhf": "s04/228-zh.mp3",
-   "huf": "s04/228-hu.mp3"
-  },
-  {
-   "zh": "《夏小正》云︰「此日蓄藥，以蠲除毒氣。」",
-   "hu": "„A Xia xiaozheng így szól: ‚Ezen a napon gyógyszereket gyűjtenek, hogy eltávolítsák a mérgező levegőt.'\"",
-   "zhf": "s04/229-zh.mp3",
-   "huf": "s04/229-hu.mp3"
-  },
-  {
-   "zh": "以五綵絲繫臂，名曰「辟兵」，令人不病瘟。",
-   "hu": "„Ötszínű selymet kötnek a karjukra; ezt hadsereg-elhárításnak hívják, és azt eredményezi, hogy az embert nem támadja meg a járvány.\"",
-   "zhf": "s04/230-zh.mp3",
-   "huf": "s04/230-hu.mp3"
-  },
-  {
-   "zh": "又有條達等組織雜物以相遺，取鴝鵒，教之語。",
-   "hu": "„Vannak továbbá tiáoda nevű és ehhez hasonló szőtt különféle tárgyak, amelyeket egymásnak adományoznak; mínamadarat vesznek, és beszélni tanítják.\"",
-   "zhf": "s04/231-zh.mp3",
-   "huf": "s04/231-hu.mp3"
-  },
-  {
-   "zh": "按：《孝經援神契》曰︰「仲夏，蠒始出，婦人染練，咸有作務。日月星辰鳥獸之狀，文繡金鏤，貢獻所尊。」",
-   "hu": "„Megjegyzés: A Xiaojing yuanshenqi így szól: ‚A nyár közepén a selyemgubacsból kikel az első; a nők festenek és fehérítenek, mindnek van dolguk. Nap, hold, csillagok, madarak és állatok alakját hímezik, arannyal kivarrva, és felajánlják a tiszteltnek.'\"",
-   "zhf": "s04/232-zh.mp3",
-   "huf": "s04/232-hu.mp3"
-  },
-  {
-   "zh": "一名「長命縷」，一名「續命縷」，一名「辟兵繒」，一名「五色絲」，一名朱〈一作百。〉索，名擬甚多。",
-   "hu": "„Egyiket hosszú-élet-zsinórnak, másikat élet-folytató-zsinórnak, harmadikat hadsereg-elhárító-selyemnek, negyediket öt-szín-selyemnek, ötödiket vörös 〈más írásmód: száz.〉 zsinórnak hívják; az elnevezések nagyon sokfélék.\"",
-   "zhf": "s04/233-zh.mp3",
-   "huf": "s04/233-hu.mp3"
-  },
-  {
-   "zh": "赤、青、白、黑以為四方，黃居中央，名曰「襞方」。",
-   "hu": "„A piros, zöld, fehér és fekete a négy tájat jelenti, a sárga a középen foglal helyet; ezt hajtott-négyzetnek hívják.\"",
-   "zhf": "s04/234-zh.mp3",
-   "huf": "s04/234-hu.mp3"
-  },
-  {
-   "zh": "綴於胸前，以示婦人蠶功也。",
-   "hu": "„A mellkasra tűzik, hogy a nők selyemtenyésztésben végzett munkáját jelezzék.\"",
-   "zhf": "s04/235-zh.mp3",
-   "huf": "s04/235-hu.mp3"
-  },
-  {
-   "zh": "《詩》云「繞臂雙條達」是也。",
-   "hu": "„A Versekből való 'két tiáoda a kar körül' mondás erre utal.\"",
-   "zhf": "s04/236-zh.mp3",
-   "huf": "s04/236-hu.mp3"
-  },
-  {
-   "zh": "或問辟五兵之道。",
-   "hu": "„Valaki megkérdezte az ötféle fegyver elhárításának módját.\"",
-   "zhf": "s04/237-zh.mp3",
-   "huf": "s04/237-hu.mp3"
-  },
-  {
-   "zh": "《抱朴子》曰︰「以五月五日作赤靈符著心前。」",
-   "hu": "„A Baopuzi így szól: ‚Az ötödik hónap ötödik napján készíts vörös szellem-jegyet, és tedd a szív elé.'\"",
-   "zhf": "s04/238-zh.mp3",
-   "huf": "s04/238-hu.mp3"
-  },
-  {
-   "zh": "今釵頭符是也。",
-   "hu": "„Ma ez a hajtűvég-jegy.\"",
-   "zhf": "s04/239-zh.mp3",
-   "huf": "s04/239-hu.mp3"
-  },
-  {
-   "zh": "此月，鴝鵒子毛羽新成，俗好登巢取養之，必先剪去舌尖，以教其語，謂之花鵒。",
-   "hu": "„Ebben a hónapban a mínamadár fiókáinak tollazata éppen kifejlődik; a szokás szerint szívesen felmásznak a fészekhez, és kiveszik őket, hogy neveljék; előbb le kell vágni a nyelv hegyét, hogy megtanítsák a beszédre — virág-mínának hívják.\"",
-   "zhf": "s04/240-zh.mp3",
-   "huf": "s04/240-hu.mp3"
-  },
-  {
-   "zh": "夏至節日，食糉。",
-   "hu": "„A nyári napforduló ünnepnapján zongot esznek.\"",
-   "zhf": "s04/241-zh.mp3",
-   "huf": "s04/241-hu.mp3"
-  },
-  {
-   "zh": "按︰周處《風土記》謂為角黍，人並以新竹為筒稯，楝葉插五綵繫臂，謂為「長命縷」。",
-   "hu": "„Megjegyzés: Csou Csu Fengtu ji-je szarvás kölesnek nevezi; az emberek friss bambuszból hengeres zongot készítenek, a lián-falevelet a tésztába szúrják, az ötszínű szalagot pedig a karra kötik — ezt hosszú-élet-zsinórnak hívják.\"",
-   "zhf": "s04/242-zh.mp3",
-   "huf": "s04/242-hu.mp3"
-  },
-  {
-   "zh": "是日，取菊為灰，以止小麥蠹。",
-   "hu": "„Ezen a napon krizantémt hamuvá égetnek, hogy megállítsák a búzamolyt.\"",
-   "zhf": "s04/243-zh.mp3",
-   "huf": "s04/243-hu.mp3"
-  },
-  {
-   "zh": "按：干寶《變化論》乃云︰「朽稻成虫，朽麥為蛺蝶。」",
-   "hu": "„Megjegyzés: Gan Bao Bianhua lun-ja így szól: ‚A rothadt rizsből rovar lesz, a rothadt búzából lepke.'\"",
-   "zhf": "s04/244-zh.mp3",
-   "huf": "s04/244-hu.mp3"
-  },
-  {
-   "zh": "此其驗乎？",
-   "hu": "„Ez a bizonyítéka?\"",
-   "zhf": "s04/245-zh.mp3",
-   "huf": "s04/245-hu.mp3"
-  },
-  {
-   "zh": "六月，必有三時雨，田家以為甘澤，邑里相賀，曰「賀嘉雨」。",
-   "hu": "„Júniusban három alkalommal biztosan esik az eső; a földművesek édes zápornak tartják, a falvak egymást köszöntik, és azt mondják: 'Áldott eső.'\"",
-   "zhf": "s04/246-zh.mp3",
-   "huf": "s04/246-hu.mp3"
-  },
-  {
-   "zh": "伏日，並作湯餅，名為辟惡餅。",
-   "hu": "„A fu napokon leveses tésztát készítenek, amit gonosz-elhárító lepénynek hívnak.\"",
-   "zhf": "s04/247-zh.mp3",
-   "huf": "s04/247-hu.mp3"
-  },
-  {
-   "zh": "按︰《魏氏春秋》︰「何晏以伏日食湯餅，以巾拭汗，面色皎然，乃知非傅粉。」",
-   "hu": "„Megjegyzés: A Wei shi chunqiu: ‚He Yan a fu napján leveses tésztát evett, kendővel törölte a verítékét, arca fényes volt — ekkor tudták meg, hogy nem púderozza magát.'\"",
-   "zhf": "s04/248-zh.mp3",
-   "huf": "s04/248-hu.mp3"
-  },
-  {
-   "zh": "則伏日湯餅，自魏已來有之。",
-   "hu": "„Tehát a fu napi leveses tészta már a Wei óta létezik.\"",
-   "zhf": "s04/249-zh.mp3",
-   "huf": "s04/249-hu.mp3"
-  },
-  {
-   "zh": "七月七日，為牽牛織女聚會之夜。",
-   "hu": "„Július hetedike a Qianniú és Zhinü találkozásának éjszakája.\"",
-   "zhf": "s04/250-zh.mp3",
-   "huf": "s04/250-hu.mp3"
-  },
-  {
-   "zh": "按︰戴德《夏小正》云︰「是月織女東向。」",
-   "hu": "„Megjegyzés: Tai Te Xia xiaozheng-je így szól: ‚Ebben a hónapban Zhinü kelet felé néz.'\"",
-   "zhf": "s04/251-zh.mp3",
-   "huf": "s04/251-hu.mp3"
-  },
-  {
-   "zh": "蓋言星也。",
-   "hu": "„Arról a csillagról beszél.\"",
-   "zhf": "s04/252-zh.mp3",
-   "huf": "s04/252-hu.mp3"
-  },
-  {
-   "zh": "《春秋運斗樞》云︰「牽牛神名略。」",
-   "hu": "„A Chunqiu yundou shu így szól: ‚A Qianniú istenség neve Lüe.'\"",
-   "zhf": "s04/253-zh.mp3",
-   "huf": "s04/253-hu.mp3"
-  },
-  {
-   "zh": "《石氏星經》云︰「牽牛名天關。」",
-   "hu": "„A Shi shi xingjing így szól: ‚A Qianniút Tianguan-nak hívják.'\"",
-   "zhf": "s04/254-zh.mp3",
-   "huf": "s04/254-hu.mp3"
-  },
-  {
-   "zh": "《佐助期》云︰「織女神名收陰。」",
-   "hu": "„A Zuozhu qi így szól: ‚A Zhinü istennő neve Shouyin.'\"",
-   "zhf": "s04/255-zh.mp3",
-   "huf": "s04/255-hu.mp3"
-  },
-  {
-   "zh": "《史記‧天官書》云︰「是天帝外孫。」",
-   "hu": "„A Shiji Tianguan shu-ja így szól: ‚Ő az Égisten unokája.'\"",
-   "zhf": "s04/256-zh.mp3",
-   "huf": "s04/256-hu.mp3"
-  },
-  {
-   "zh": "傅玄《擬天問》云︰「七月七日，牽牛織女會天河。」",
-   "hu": "„Fu Hszüan Tiánwén mintájára készült műve így szól: ‚Július hetedikén Qianniú és Zhinü a Tejúton találkozik.'\"",
-   "zhf": "s04/257-zh.mp3",
-   "huf": "s04/257-hu.mp3"
-  },
-  {
-   "zh": "此則其事也。",
-   "hu": "„Ez az ő történetük.\"",
-   "zhf": "s04/258-zh.mp3",
-   "huf": "s04/258-hu.mp3"
-  },
-  {
-   "zh": "舊說天河與海通，近世有人居海渚者，每年八月，有浮槎去來不失期。",
-   "hu": "„A régi mondás szerint a Tejút összekapcsolódik a tengerrel; a közelmúltban élt valaki, aki egy tengeri szigeten lakott, és minden év augusztusában volt egy úszó fahajó, amely távozott és visszatért, sosem tévesztve az időt.\"",
-   "zhf": "s04/259-zh.mp3",
-   "huf": "s04/259-hu.mp3"
-  },
-  {
-   "zh": "人有奇志，立飛閣于槎上，多齎糧，乘槎而去，十餘月至一處，有城郭狀，屋舍甚嚴。",
-   "hu": "„Valakinek különös szándéka támadt; kilátót emelt a fahajóra, bőven vitt élelmet, és a fahajón elindult; több mint tíz hónap múlva egy helyre ért, ahol várfalhoz hasonló alakzat volt, és az épületek nagyon szigorúak voltak.\"",
-   "zhf": "s04/260-zh.mp3",
-   "huf": "s04/260-hu.mp3"
-  },
-  {
-   "zh": "遙望宮中，有織媍，見一丈夫牽牛渚次飲之。",
-   "hu": "„Távolról a palotában szövőnőt látott; látott egy férfit, amint a Qianniú nevű gázlónál itat.\"",
-   "zhf": "s04/261-zh.mp3",
-   "huf": "s04/261-hu.mp3"
-  },
-  {
-   "zh": "牽牛人乃驚問曰︰「何由至此？」",
-   "hu": "„A Qianniú embere megdöbbenve megkérdezte: ‚Hogyan jutottál ide?'\"",
-   "zhf": "s04/262-zh.mp3",
-   "huf": "s04/262-hu.mp3"
-  },
-  {
-   "zh": "此人為說來意，并問︰「此是何處？」",
-   "hu": "„Az illető elmagyarázta, miért jött, és megkérdezte: ‚Ez melyik hely?'\"",
-   "zhf": "s04/263-zh.mp3",
-   "huf": "s04/263-hu.mp3"
-  },
-  {
-   "zh": "答云︰「君還至蜀都，訪嚴君平則知之。」",
-   "hu": "„Így felelt: ‚Ha visszatérsz Shu fővárosába, és felkeresed Yan Junpingot, megtudod.'\"",
-   "zhf": "s04/264-zh.mp3",
-   "huf": "s04/264-hu.mp3"
-  },
-  {
-   "zh": "竟不上岸，因還如期。",
-   "hu": "„Végül nem szállt partra, és időben visszatért.\"",
-   "zhf": "s04/265-zh.mp3",
-   "huf": "s04/265-hu.mp3"
-  },
-  {
-   "zh": "後至蜀，問君平。",
-   "hu": "„Később Shuba ért, és megkérdezte Junpingot.\"",
-   "zhf": "s04/266-zh.mp3",
-   "huf": "s04/266-hu.mp3"
-  },
-  {
-   "zh": "君平曰︰「某年某月，有客星犯牽牛宿。」",
-   "hu": "„Junping így szól: ‚Bizonyos év, bizonyos hónap: egy vendégcsillag megtámadta a Qianniú csillagképet.'\"",
-   "zhf": "s04/267-zh.mp3",
-   "huf": "s04/267-hu.mp3"
-  },
-  {
-   "zh": "計年月，正此人到天河時也。",
-   "hu": "„Ha az évet és a hónapot számítjuk, éppen akkor ért a Tejúthoz ez az ember.\"",
-   "zhf": "s04/268-zh.mp3",
-   "huf": "s04/268-hu.mp3"
-  },
-  {
-   "zh": "牽牛星，荊州呼為「河鼓」，主關梁。",
-   "hu": "„A Qianniú csillagot Jingzhou-ban Hégunak hívják; ő uralkodik a hágókon és hidakon.\"",
-   "zhf": "s04/269-zh.mp3",
-   "huf": "s04/269-hu.mp3"
-  },
-  {
-   "zh": "織女星則主瓜果。",
-   "hu": "„A Zhinü csillag viszont a gyümölcsökben uralkodik.\"",
-   "zhf": "s04/270-zh.mp3",
-   "huf": "s04/270-hu.mp3"
-  },
-  {
-   "zh": "嘗見道書云︰「牽牛娶織女，借天帝二萬錢下禮，久不還，被驅在營室中。」",
-   "hu": "„Olvasni véltem egy taoista könyvben: ‚Qianniú feleségül vette Zhinüt, húszezer pénzt kölcsönzött az Égistentől nászajándékul; sokáig nem adta vissza, ezért kiűzték a Ying-shi [csillagkép]be.'\"",
-   "zhf": "s04/271-zh.mp3",
-   "huf": "s04/271-hu.mp3"
-  },
-  {
-   "zh": "河鼓、黃姑，牽牛也，皆語之轉。",
-   "hu": "„A Hegu, a Huanggu és a Qianniú ugyanaz; mind a név változata.\"",
-   "zhf": "s04/272-zh.mp3",
-   "huf": "s04/272-hu.mp3"
-  },
-  {
-   "zh": "是夕，人家婦女結綵縷，穿七孔針，或以金銀鍮石為針，陳几筵酒脯瓜菓於庭中，以乞巧，有喜子網於瓜上，則以為符應。",
-   "hu": "„Ezen az estén a házak asszonyai színes zsinórt kötnek, és hétlyukú tűt fűznek; vagy aranyból, ezüstből és rézötvözetből készült tűt használnak; asztalt és imaszőnyeget terítenek, bort, szárított húst, dinnyét és gyümölcsöt tesznek ki az udvaron, hogy ügyességet kérjenek; ha pók hálója van a dinnyén, azt válaszul tekintik.\"",
-   "zhf": "s04/273-zh.mp3",
-   "huf": "s04/273-hu.mp3"
-  },
-  {
-   "zh": "按︰《世王傳》曰︰「竇后少小頭禿，不為家人所齒，遇七月七日夜，人看織女，獨不許后出，乃有神光照室，為后之瑞。」",
-   "hu": "„Megjegyzés: A Shi wang zhuan így szól: ‚A császárné Dou gyerekkorában kopasz volt, a család nem becsülte; július hetedikének éjszakáján az emberek a Zhinüt nézték, csak őt nem engedték ki; ekkor isteni fény világított be a szobába — ez a császárné jele volt.'\"",
-   "zhf": "s04/274-zh.mp3",
-   "huf": "s04/274-hu.mp3"
-  },
-  {
-   "zh": "宋孝武《七夕詩》云「迎風披綵縷，向月貫玄針」是也。",
-   "hu": "„A Sung Hsziao-wu Hét este című verse így szól: 'Szél ellen kibontják a színes zsinórt, a hold felé fűzik a fekete tűt' — ez az.\"",
-   "zhf": "s04/275-zh.mp3",
-   "huf": "s04/275-hu.mp3"
-  },
-  {
-   "zh": "周處《風土記》曰︰「七月七日，其夜灑掃庭中露，施几筵，設酒脯時菓，散香粉于筵上，以祀河鼓〈即牽牛也。〉織女。」",
-   "hu": "„Csou Csu Fengtu ji-je így szól: ‚Július hetedikén azon az éjszakán megseperik az udvart a harmatban, asztalt és imaszőnyeget terítenek, bort, szárított húst és szezonális gyümölcsöt tesznek ki, szórnak illatport az asztalra, hogy tisztelegjenek Hegu 〈azaz Qianniú〉 és Zhinü előtt.'\"",
-   "zhf": "s04/276-zh.mp3",
-   "huf": "s04/276-hu.mp3"
-  },
-  {
-   "zh": "言此二星神當會，守夜者咸懷私願。",
-   "hu": "„Azt mondják, hogy e két csillag-istenségnek találkoznia kell; akik az éjszakát őrzik, mind saját titkos kívánságot táplálnak.\"",
-   "zhf": "s04/277-zh.mp3",
-   "huf": "s04/277-hu.mp3"
-  },
-  {
-   "zh": "或云︰「見天漢中有奕奕白氣，或光耀五色，以為徵應。見者便拜得福。」",
-   "hu": "„Mások így szólak: ‚Ha a Tejútban élénk fehér gőzt látnak, vagy ötszínű fényt ragyogni, azt jelnek tekintik. Aki látja, leborul, és áldást nyer.'\"",
-   "zhf": "s04/278-zh.mp3",
-   "huf": "s04/278-hu.mp3"
-  },
-  {
-   "zh": "然則中庭祈願，其舊俗乎？",
-   "hu": "„Akkor az udvar közepén való imádkozás a régi szokás?\"",
-   "zhf": "s04/279-zh.mp3",
-   "huf": "s04/279-hu.mp3"
-  },
-  {
-   "zh": "七月十五日，僧尼道俗，悉營盆供諸仙。",
-   "hu": "„Július tizenötödikén a szerzetesek, szerzetesnők, taoisták és világiak mind medence-ajándékot készítenek a különböző halhatatlanoknak.\"",
-   "zhf": "s04/280-zh.mp3",
-   "huf": "s04/280-hu.mp3"
-  },
-  {
-   "zh": "按︰《盂蘭盆經》云︰「有七葉功德，並幡花、歌鼓、果食送之，蓋由此也。」",
-   "hu": "„Megjegyzés: A Yulanpen jing így szól: ‚Hét lapi érdem van; zászlókat, virágokat, éneket, dobot és gyümölcs-ételeket küldenek — ez innen ered.'\"",
-   "zhf": "s04/281-zh.mp3",
-   "huf": "s04/281-hu.mp3"
-  },
-  {
-   "zh": "《經》又云︰「目連見其亡母生餓鬼中，即以鉢盛飯，往餉其母。",
-   "hu": "„A szútra még azt is mondja: ‚Muglián látta, hogy elhunyt anyja éhes szellemként született; azonnal tálba tett rizst, és vitte az anyjának.\"",
-   "zhf": "s04/282-zh.mp3",
-   "huf": "s04/282-hu.mp3"
-  },
-  {
-   "zh": "食未入口，化成火炭，遂不得食。",
-   "hu": "„Az étel még nem került a szájába, tüzes szénné vált, így nem ehetett.\"",
-   "zhf": "s04/283-zh.mp3",
-   "huf": "s04/283-hu.mp3"
-  },
-  {
-   "zh": "目連大叫，馳還白佛。",
-   "hu": "„Muglián hangosan felkiáltott, és visszatért, hogy a Buddhának jelentse.\"",
-   "zhf": "s04/284-zh.mp3",
-   "huf": "s04/284-hu.mp3"
-  },
-  {
-   "zh": "佛言︰『汝母罪重，非汝一人所奈何，當須十方衆僧威神之力，至七月十五日，當為七代父母厄難中者，具百味五菓，以著盆中，供養十方大德。』",
-   "hu": "„A Buddha így szólt: ‚Anyád bűne súlyos; egyetlen ember nem tehet ellene semmit. A tíz irány szerzeteseinek hatalmas szellemi erejére van szükség. Július tizenötödikén a hét nemzedék szüleiért, akik bajban vannak, készíts száz ízű öt gyümölcsöt, tedd a medencébe, és ajánld fel a tíz irányú nagy tisztelteknek.'",
-   "zhf": "s04/285-zh.mp3",
-   "huf": "s04/285-hu.mp3"
-  },
-  {
-   "zh": "佛勅衆僧，皆為施主，祝願七代父母，行禪定意，然後受食。",
-   "hu": "„A Buddha meghagyta a szerzeteseknek, hogy mind legyenek adományozók, kívánják meg a hét nemzedék szüleinek [jóllétét], gyakorolják a chan-elmélyülés gondolatát, és csak azután vegyék az ételt.\"",
-   "zhf": "s04/286-zh.mp3",
-   "huf": "s04/286-hu.mp3"
-  },
-  {
-   "zh": "是時，目蓮母得脫一切餓鬼之苦。",
-   "hu": "„Abban az időben Muglián anyja megszabadult minden éhes szellem szenvedésétől.\"",
-   "zhf": "s04/287-zh.mp3",
-   "huf": "s04/287-hu.mp3"
-  },
-  {
-   "zh": "目連白佛︰『未來世佛弟子行孝順者，亦應奉盂蘭盆供養。』",
-   "hu": "„Muglián így szólt a Buddhához: ‚A jövő világában a Buddha tanítványai, akik a fiúi kegyességet gyakorolják, szintén tartozzanak a yulanpen felajánlásával.'\"",
-   "zhf": "s04/288-zh.mp3",
-   "huf": "s04/288-hu.mp3"
-  },
-  {
-   "zh": "佛言︰『大善。』」",
-   "hu": "„A Buddha így szólt: ‚Nagyon jó.'\"",
-   "zhf": "s04/289-zh.mp3",
-   "huf": "s04/289-hu.mp3"
-  },
-  {
-   "zh": "故後代人因此廣為華飾，乃至刻木割竹，飴蠟剪綵，模花葉之形，極工妙之巧。",
-   "hu": "„Azért az utókor emberei ezért széles körben készítenek díszeket: faragják a fát, vágják a bambuszt, cukrozott viaszt és színes papírt vágnak, virág- és levélalakot formáznak — a mesterség és a remeklés legvégső csínjével.\"",
-   "zhf": "s04/290-zh.mp3",
-   "huf": "s04/290-hu.mp3"
-  },
-  {
-   "zh": "八月雨，謂之荳花雨。",
-   "hu": "„Az augusztusi esőt babvirág-esőnek hívják.\"",
-   "zhf": "s04/291-zh.mp3",
-   "huf": "s04/291-hu.mp3"
-  },
-  {
-   "zh": "八月十四日，民並以朱墨點小兒頭額，名為天灸，以壓疾，又以錦綵為眼明囊，遞相遺餉。",
-   "hu": "„Augusztus tizennegyedikén az emberek cinóberrel és tintával pontot tesznek a kisgyerekek homlokára; ezt égi moxának hívják, hogy elnyomják a betegséget; továbbá színes selyemből szem-fényesség-tasakot készítenek, és egymásnak ajándékozzák.\"",
-   "zhf": "s04/292-zh.mp3",
-   "huf": "s04/292-hu.mp3"
-  },
-  {
-   "zh": "按︰《述征記》云︰「八月一日作五明囊，盛取百草頭露洗眼，令眼明也。」",
-   "hu": "„Megjegyzés: A Shuzheng ji így szól: ‚Augusztus elsején ötszínű-fényesség-tasakot készítenek; összegyűjtik a száz fű csúcsán lévő harmatot, és a szemet mossák vele, hogy a szem fényes legyen.'\"",
-   "zhf": "s04/293-zh.mp3",
-   "huf": "s04/293-hu.mp3"
-  },
-  {
-   "zh": "《續齊諧記》云︰「弘農鄧紹，嘗以八月旦入華山採藥，見一童子執五綵囊，承栢葉上露，皆如珠滿囊。紹問︰『用此何為？』答曰︰『赤松先生取以明目。』言終，便失所在。今世人八月旦作眼明袋，此遺像也。」",
-   "hu": "„A Xu qixie ji így szól: ‚A hongnongi Deng Shao augusztus elsején rendszeresen a Hua-hegyre ment gyógynövényt szedni; látott egy fiút, aki ötszínű tasakot tartott, és a ciprusleveleken lévő harmatot gyűjtötte bele; mind gyöngyhöz hasonlóan megtöltötte a tasakot. Shao megkérdezte: ‚Mire való ez?' Így felelt: ‚A Chisong mester a szem világossága végett veszi.' A szavai elhangzása után nyoma veszett. Ma az emberek augusztus elsején szem-fényesség-zacskót készítenek — ez az ő emléke.'\"",
-   "zhf": "s04/294-zh.mp3",
-   "huf": "s04/294-hu.mp3"
-  },
-  {
-   "zh": "或以金箔為之，遞相餉焉。",
-   "hu": "„Vagy aranyfóliából készítik, és egymásnak ajándékozzák.\"",
-   "zhf": "s04/295-zh.mp3",
-   "huf": "s04/295-hu.mp3"
-  },
-  {
-   "zh": "九月九日，四民並籍野飲宴.",
-   "hu": "„Szeptember kilencedikén a négy rend népe együtt a szabadban kiteríti a szőnyeget, lakomát tart és iszik.\"",
-   "zhf": "s04/296-zh.mp3",
-   "huf": "s04/296-hu.mp3"
-  },
-  {
-   "zh": "按︰杜公瞻云︰九月九日宴會，未知起於何代？",
-   "hu": "„Megjegyzés: Du Kungcsan így szól: nem tudni, hogy a szeptember kilencediki lakoma melyik korból ered?\"",
-   "zhf": "s04/297-zh.mp3",
-   "huf": "s04/297-hu.mp3"
-  },
-  {
-   "zh": "然自漢至宋未改。",
-   "hu": "„Mégis a Han-tól a Sungig nem változott.\"",
-   "zhf": "s04/298-zh.mp3",
-   "huf": "s04/298-hu.mp3"
-  },
-  {
-   "zh": "今北人亦重此節，佩茱萸，食餌，飲菊花酒，云令人長壽。",
-   "hu": "„Ma az északiak is megbecsülik ezt az ünnepet; zhuyu-ágat viselnek, édességet esznek, krizantémbort isznak — azt mondják, hogy hosszú életet ad.\"",
-   "zhf": "s04/299-zh.mp3",
-   "huf": "s04/299-hu.mp3"
-  },
-  {
-   "zh": "近代皆宴設於臺榭。",
-   "hu": "„A közelmúltban minden lakomát a tornyokban és pavilonokban rendeztek.\"",
-   "zhf": "s04/300-zh.mp3",
-   "huf": "s04/300-hu.mp3"
-  },
-  {
-   "zh": "又《續齊諧記》云︰「汝南桓景隨費長房遊學，長房謂之曰︰『九月九日，汝家中當有大災厄，急令家人縫囊，盛茱萸繫臂上，登山飲菊花酒，此禍可消。』景如言，舉家登山。夕還，見雞犬牛羊一時暴死。長房聞之曰︰『此可代也。』」",
-   "hu": "„A Xu qixie ji még azt is mondja: ‚A runani Huán Jǐng Fei Changfanggal járt tanulni; Changfang így szólt hozzá: „Szeptember kilencedikén a te házadban nagy szerencsétlenség lesz; sürgősen mondd meg a családnak, hogy varrjon zsákot, tegyen bele zhuyu-ágat, és kösse a karjára; mássz fel a hegyre, és igyál krizantém-ort — ez a csapás elhárítható.” Jǐng a szavak szerint cselekedett, és az egész családdal felmászott a hegyre. Este visszatérve látta, hogy a tyúk, a kutya, a marha és a juh egyszerre elpusztult. Changfang ezt hallva így szólt: „Ezt lehet helyettesíteni.”'\"",
-   "zhf": "s04/301-zh.mp3",
-   "huf": "s04/301-hu.mp3"
-  },
-  {
-   "zh": "今世人九日登高飲酒，婦人帶茱萸囊，蓋始於此。",
-   "hu": "„Ma az emberek a kilencedikén magasra másznak és isznak, az asszonyok zhuyu-zsákot viselnek — ez innen ered.\"",
-   "zhf": "s04/302-zh.mp3",
-   "huf": "s04/302-hu.mp3"
-  },
-  {
-   "zh": "十月朔日，家家為黍臛，俗謂之秦歲首。",
-   "hu": "„A tizedik hónap elsején minden ház köles-levest készít; népiesen a Qin újévének hívják.\"",
-   "zhf": "s04/303-zh.mp3",
-   "huf": "s04/303-hu.mp3"
-  },
-  {
-   "zh": "未詳黍臛之義。",
-   "hu": "„A köles-leves értelme nem világos.\"",
-   "zhf": "s04/304-zh.mp3",
-   "huf": "s04/304-hu.mp3"
-  },
-  {
-   "zh": "今北人此日設麻羹豆飯，當為其始熟嘗新耳。",
-   "hu": "„Ma az északiak ezen a napon szezámmártást és babost tesznek ki; valószínűleg azért, hogy az először megérettet megkóstolják.\"",
-   "zhf": "s04/305-zh.mp3",
-   "huf": "s04/305-hu.mp3"
-  },
-  {
-   "zh": "《彌衡別傳》云「十月朝黃祖，在艨艟上會設黍臛」是也。",
-   "hu": "„A Mi Heng bie zhuan így szól: 'A tizedik hónap elején Huang Zuhoz ment, a tengerjáró hajón lakomát tartottak, és köles-levest tettek ki' — ez az.\"",
-   "zhf": "s04/306-zh.mp3",
-   "huf": "s04/306-hu.mp3"
-  },
-  {
-   "zh": "又天氣和煖似春，故曰小春。",
-   "hu": "„Továbbá az időjárás enyhe és meleg, mint a tavasz, ezért kis tavasznak hívják.\"",
-   "zhf": "s04/307-zh.mp3",
-   "huf": "s04/307-hu.mp3"
-  },
-  {
-   "zh": "仲冬之月，采擷霜蕪菁、葵等雜菜，乾之，家家並為鹹菹。",
-   "hu": "„A tél közepén havas karalábét, mángoldot és más zöldségeket szednek, megszárítják, és minden ház sózott savanyúságot készít.\"",
-   "zhf": "s04/308-zh.mp3",
-   "huf": "s04/308-hu.mp3"
-  },
-  {
-   "zh": "有得其和者，並作金釵色。",
-   "hu": "„Aki eltalálja az arányt, mind aranyhajtű színűre készíti.\"",
-   "zhf": "s04/309-zh.mp3",
-   "huf": "s04/309-hu.mp3"
-  },
-  {
-   "zh": "今南人作鹹菹，以糯米熬搗為末，并研胡麻汁，和釀之，石窄令熟，菹既甜脆，汁亦酸美，呼其莖為金釵股，醒酒所宜也。",
-   "hu": "„Ma a déliek sózott savanyúságot készítenek: ragadós rizst főznek és zúznak porrá, szezámlét őrölnek hozzá, összerakják és erjesztik, kővel lenyomva érlelik; a savanyúság édes és ropogós, a leve savanyú és ízletes; a szárát aranyhajtű-nyélnek hívják — a másnaposság ellen való.\"",
-   "zhf": "s04/310-zh.mp3",
-   "huf": "s04/310-hu.mp3"
-  },
-  {
-   "zh": "冬至日，作赤豆粥，以禳疫。",
-   "hu": "„A téli napforduló napján vörösbab-levest főznek, hogy elűzzék a járványt.\"",
-   "zhf": "s04/311-zh.mp3",
-   "huf": "s04/311-hu.mp3"
-  },
-  {
-   "zh": "量日影。",
-   "hu": "„Mérik az árnyék hosszát.\"",
-   "zhf": "s04/312-zh.mp3",
-   "huf": "s04/312-hu.mp3"
-  },
-  {
-   "zh": "按：共工氏有不才之子，以冬至死，為疫鬼，畏赤小豆，故冬至日作赤豆粥以禳之。",
-   "hu": "„Megjegyzés: A Gonggong nemzetségnek volt egy tehetségtelen fia, aki téli napfordulókor meghalt, és járvány-szellemmé vált; fél a vörös babtól, ezért a téli napforduló napján vörösbab-levest főznek, hogy elűzzék.\"",
-   "zhf": "s04/313-zh.mp3",
-   "huf": "s04/313-hu.mp3"
-  },
-  {
-   "zh": "又晉魏間，宮中以紅線量日影，冬至後，日影添長一線。",
-   "hu": "„Továbbá a Jin és a Wei között a palotában vörös fonallal mérték az árnyékot; a téli napforduló után az árnyék egy fonállal lett hosszabb.\"",
-   "zhf": "s04/314-zh.mp3",
-   "huf": "s04/314-hu.mp3"
-  },
-  {
-   "zh": "十二月八日為臘日。",
-   "hu": "„A tizenkettedik hónap nyolcadika a la nap.\"",
-   "zhf": "s04/315-zh.mp3",
-   "huf": "s04/315-hu.mp3"
-  },
-  {
-   "zh": "《史記‧陳勝傳》有臘日之言，是謂此也。",
-   "hu": "„A Shiji Csen Seng zhuan-ja megemlíti a la napot — erről van szó.\"",
-   "zhf": "s04/316-zh.mp3",
-   "huf": "s04/316-hu.mp3"
-  },
-  {
-   "zh": "諺言︰「臘鼓鳴，春草生。」",
-   "hu": "„A közmondás így szól: ‚Ha a la-dob szól, a tavaszi fű kikel.'\"",
-   "zhf": "s04/317-zh.mp3",
-   "huf": "s04/317-hu.mp3"
-  },
-  {
-   "zh": "村人並繫細腰鼓，戴胡公頭，及作金剛力士，以逐疫，沐浴轉除罪障。",
-   "hu": "„A falusiak mind kis derekú dobot kötnek, Hu-gong-fejet viselnek, és vaskarú harcost játszanak, hogy elűzzék a járványt; a fürdés által eltávolítják a bűn akadályait.\"",
-   "zhf": "s04/318-zh.mp3",
-   "huf": "s04/318-hu.mp3"
-  },
-  {
-   "zh": "按：《禮記》云︰「儺人所以逐厲氣也。」",
-   "hu": "„Megjegyzés: A Liji így szól: ‚A nuó-pap azért űzi el a gonosz levegőt.'\"",
-   "zhf": "s04/319-zh.mp3",
-   "huf": "s04/319-hu.mp3"
-  },
-  {
-   "zh": "《呂氏春秋‧季冬紀》注云︰「今人臘前一日，繫鼓驅疫，謂之逐除。」",
-   "hu": "„A Lü shi chunqiu Ji dong ji kommentárja így szól: ‚Ma az emberek a la előtti napon dobot vernek, hogy elűzzék a járványt; ezt kiűzésnek hívják.'\"",
-   "zhf": "s04/320-zh.mp3",
-   "huf": "s04/320-hu.mp3"
-  },
-  {
-   "zh": "《晉陽秋》︰「王平子在荊州以軍圍逐除，以鬬故也。」",
-   "hu": "„A Jinyang qiu: ‚Vang Ping-ce Jingzhou-ban katonákkal vette körül a kiűzőket, mert harc volt.'\"",
-   "zhf": "s04/321-zh.mp3",
-   "huf": "s04/321-hu.mp3"
-  },
-  {
-   "zh": "《玄中記》︰「顓頊氏三子俱亡，處人宮室，善驚小兒。」",
-   "hu": "„A Xuanzhong ji: ‚A Zhuanxu nemzetség három fia mind meghalt; az emberek palotáiban tartózkodnak, és szívesen megijesztik a kisgyerekeket.'\"",
-   "zhf": "s04/322-zh.mp3",
-   "huf": "s04/322-hu.mp3"
-  },
-  {
-   "zh": "漢世以五營十騎，自端門傳炬送疫，棄洛水中。",
-   "hu": "„A Han korában öt tábor, tíz lovas a Duan-kaputól fáklyát adott tovább, és a járványt kísérték, a Luó folyóba vetve.\"",
-   "zhf": "s04/323-zh.mp3",
-   "huf": "s04/323-hu.mp3"
-  },
-  {
-   "zh": "故《東京賦》云︰「卒歲大難，毆除羣厲，方相秉鉞，巫覡操茢，倀子萬童。丹首玄製，桃弧棘矢，所發無臬。」",
-   "hu": "„Ezért a Dongjing fu így szól: ‚Az év végén nagy járvány; kiűzik a sok gonoszt; Fangxiang baltát tart, a pap és a látnok seprűt kezel, tízezer gyerek Chang vezetésével. Vörös fej, fekete ruha; őszibarack-ív és szeder-nyílvessző — minden lövés célt talál.'\"",
-   "zhf": "s04/324-zh.mp3",
-   "huf": "s04/324-hu.mp3"
-  },
-  {
-   "zh": "丹首帥赤幘也，逐除所服。",
-   "hu": "„A vörös fej a piros fejkötőt jelenti, amit a kiűzésnél viselnek.\"",
-   "zhf": "s04/325-zh.mp3",
-   "huf": "s04/325-hu.mp3"
-  },
-  {
-   "zh": "《宣城記》云︰「洪矩，吳時作廬陵郡太守，以清稱，徵還，船經，載土船頭。時歲暮，逐除人就矩乞。矩指船頭云︰『無，所載土耳。』逐除人見而去。」",
-   "hu": "„A Xuancheng ji így szól: ‚Hong Ju a Wu idejében Luling tartomány kormányzója volt, a tisztaságáról nevezetes; visszahívták, hajója útban volt, és földet szállított a hajó orrában. Az év végén a kiűzők Juhoz mentek, és kértek tőle. Ju a hajó orrára mutatva így szólt: „Nincs, csak föld, amit szállítok.” A kiűzők meglátták, és távoztak.'\"",
-   "zhf": "s04/326-zh.mp3",
-   "huf": "s04/326-hu.mp3"
-  },
-  {
-   "zh": "小說孫興公常著戲頭，與逐除人共至桓宣武家，宣武覺其應對不凡，推問乃驗也。",
-   "hu": "„A regény szerint Szun Hszing-kung gyakran bohócmaszkot viselt, és a kiűzőkkel együtt Huan Hszuan-wu házába ment; Hszuan-wu úgy találta, hogy válaszai nem mindennapiak, és kikérdezve bebizonyosodott.\"",
-   "zhf": "s04/327-zh.mp3",
-   "huf": "s04/327-hu.mp3"
-  },
-  {
-   "zh": "金剛力士，世謂佛家之神。",
-   "hu": "„A vaskarú harcost a világ a buddhista istenségnek tartja.\"",
-   "zhf": "s04/328-zh.mp3",
-   "huf": "s04/328-hu.mp3"
-  },
-  {
-   "zh": "案《河圖玉版》云︰「天立四極，有金剛力士，兵長三十丈。」",
-   "hu": "„A Hetu yuban így szól: ‚Az Ég négy sarkot állított; vannak vaskarú harcosok, fegyverük harminc zhang hosszú.'\"",
-   "zhf": "s04/329-zh.mp3",
-   "huf": "s04/329-hu.mp3"
-  },
-  {
-   "zh": "此則其義。",
-   "hu": "„Ez az értelme.\"",
-   "zhf": "s04/330-zh.mp3",
-   "huf": "s04/330-hu.mp3"
-  },
-  {
-   "zh": "其日，並以豚酒祭竈神。",
-   "hu": "„Azon a napon disznóval és borral áldoznak a tűzhely istenségének.\"",
-   "zhf": "s04/331-zh.mp3",
-   "huf": "s04/331-hu.mp3"
-  },
-  {
-   "zh": "按：《禮器》云︰「竈者，老婦之祭也，尊於瓶，盛於盆，言以瓶為罇，盆盛饌也。」",
-   "hu": "„Megjegyzés: A Liqi így szól: ‚A tűzhely az öregasszony áldozata; a tisztelet a korsóban van, az étel a medencében — azt jelenti, hogy a korsót használják kelykhént, a medence pedig az ételt tartja.'\"",
-   "zhf": "s04/332-zh.mp3",
-   "huf": "s04/332-hu.mp3"
-  },
-  {
-   "zh": "許慎《五經異義》云︰「顓頊氏有子曰黎，為祝融火正也，祀以為竈神，姓蘇名吉利，婦姓王名搏頰。」",
-   "hu": "„Hsü Sen Wujing yiyi-je így szól: ‚A Zhuanxu nemzetségnek volt egy Li nevű fia; ő a Zhurong, a tűz hivatalnoka; áldozatként a tűzhely istenségévé tették; Szú családnév, Dzsil nevű; felesége Vang családnév, Bójiá nevű.'\"",
-   "zhf": "s04/333-zh.mp3",
-   "huf": "s04/333-hu.mp3"
-  },
-  {
-   "zh": "漢宣帝時，陰子方者，至孝，有仁恩，嘗臘日辰炊，而竈神形見。",
-   "hu": "„A Han Xuandi idejében volt egy Yin Csi-fang nevű ember, rendkívül kegyes, irgalmas és jóságos; a la nap reggelén főzött, amikor a tűzhely istensége megjelent neki.\"",
-   "zhf": "s04/334-zh.mp3",
-   "huf": "s04/334-hu.mp3"
-  },
-  {
-   "zh": "子方再拜受慶，家有黃犬，因以祭之，謂為黃羊。",
-   "hu": "„Csi-fang kétszer meghajolt, és áldást fogadott; mivel volt egy sárga kutyája, azzal áldozott neki, és sárga juhnak nevezte.\"",
-   "zhf": "s04/335-zh.mp3",
-   "huf": "s04/335-hu.mp3"
-  },
-  {
-   "zh": "陰氏世蒙其福，俗人所競尚，以此故也。",
-   "hu": "„A Yin nemzetség nemzedékről nemzedékre élvezte áldását; ezért versengenek érte a világi emberek.\"",
-   "zhf": "s04/336-zh.mp3",
-   "huf": "s04/336-hu.mp3"
-  },
-  {
-   "zh": "歲前又為藏彄之戲，始于鈎弋夫人。",
-   "hu": "„Az év előtt még a cangkou-játékot űzték, amely Gouyi asszonytól ered.\"",
-   "zhf": "s04/337-zh.mp3",
-   "huf": "s04/337-hu.mp3"
-  },
-  {
-   "zh": "按︰《漢武故事》云︰「上巡狩河間，見青光自地屬天。望氣者云︰『下有貴子。』上求之，見一女子在空室中，姿色殊絕，兩手皆拳，數百人擘之莫舒。上自披即舒，號拳夫人。善素女術，大有寵，即鈎弋夫人也。」",
-   "hu": "„Megjegyzés: A Hanwu gushi így szól: ‚A császár Hejianban vadászott; látott zöldes fényt, amint a földről az égig ért. A levegőt figyelő így szólt: „Alant nemes gyermek van.” A császár megkereste; látott egy lányt egy üres szobában, szépsége kivételes volt, mindkét keze ökölbe szorult; több száz ember hiába próbálta kinyitni. A császár maga széthúzta őket, és azonnal kinyílt — Ököl-asszonynak nevezték. A Szu-nő művészetében jeleskedett, nagy kegyben állt — ő volt Gouyi asszony.'\"",
-   "zhf": "s04/338-zh.mp3",
-   "huf": "s04/338-hu.mp3"
-  },
-  {
-   "zh": "辛氏《三秦記》曰︰「漢昭帝母鈎弋夫人，手拳，有國色，世人藏鈎起于此。」",
-   "hu": "„A Xin nemzetség Sanqin ji-je így szól: ‚A Han Zhaodi anyja, Gouyi asszony ökölbe szorította a kezét, országos szépség volt; a cangkou-játék innen ered.'\"",
-   "zhf": "s04/339-zh.mp3",
-   "huf": "s04/339-hu.mp3"
-  },
-  {
-   "zh": "〈鈎亦作彄。〉周處《風土記》曰︰「進清醇以告蜡，竭恭敬于明祀，乃有藏鈎，俗呼為行彄。蓋婦人所作金環，以錔指而纏者，臘日祭後，叟嫗各隨其儕，為藏鈎之戲，分為二曹，以較勝負，得一籌者為勝，其負者起拜謝勝者。」",
-   "hu": "„〈A gōu-t kōu-nak is írják.〉 Csou Csu Fengtu ji-je így szól: ‚Tiszta, erjesztett italt visznek a la-áldozatra, és minden tiszteletüket a fényes áldozatra fordítják; ekkor van a cangkou, amit a nép xingkou-nak hív. Ez az asszonyok készítette aranygyűrű, amelyet az ujjra húznak és körbetekernek; a la napi áldozat után a vének és az öregek mind a maguk csoportjába szegődnek, és cangkou-játékot űznek; két csapatra oszlanak, és megmérik a győzelmet: aki egy fogást szerez, az győz, aki veszít, felkel, meghajol, és megköszöni a győztesnek.'\"",
-   "zhf": "s04/340-zh.mp3",
-   "huf": "s04/340-hu.mp3"
-  },
-  {
-   "zh": "周處、成公綏並作「彄」字，《藝經》、庾闡則作「鈎」字，其事同也。",
-   "hu": "„Csou Csu és Cseng Kung-szuj mind a kōu írásmódot használja; a Yijing és Jü Csan viszont a gōu írásmódot — a dolog ugyanaz.\"",
-   "zhf": "s04/341-zh.mp3",
-   "huf": "s04/341-hu.mp3"
-  },
-  {
-   "zh": "俗云此戲令人生離，有禁忌之家，則廢而不修。",
-   "hu": "„A nép azt mondja, hogy ez a játék elválasztja az embereket; a tiltásokat tartó házaknál elhagyják, és nem űzik.\"",
-   "zhf": "s04/342-zh.mp3",
-   "huf": "s04/342-hu.mp3"
-  },
-  {
-   "zh": "歲暮，家家具肴蔌，〈一作核。〉詣宿歲之位，以迎新年。",
-   "hu": "„Az év végén minden ház előkészíti az ételeket és a zöldségeket 〈más írásmód: gyümölcs.〉, és az előző év helyére megy, hogy üdvözölje az új évet.\"",
-   "zhf": "s04/343-zh.mp3",
-   "huf": "s04/343-hu.mp3"
-  },
-  {
-   "zh": "相聚酣飲，留宿歲飯，請為送歲。",
-   "hu": "„Összegyűlnek, és mértéktelenül isznak; a szilveszter ételét megtartják, és elbúcsúztatják az évet.\"",
-   "zhf": "s04/344-zh.mp3",
-   "huf": "s04/344-hu.mp3"
-  },
-  {
-   "zh": "至新年十二日，則棄之街衢，以為去故納新也。",
-   "hu": "„Az új év tizenkettedik napján az utcára dobják — úgy tartják, hogy a régivel megszabadulnak, és az újat befogadják.\"",
-   "zhf": "s04/345-zh.mp3",
-   "huf": "s04/345-hu.mp3"
-  },
-  {
-   "zh": "孔子所以預以蜡賓一歲之出，盛于此節。",
-   "hu": "„Konfuciusz ezért vállalta előre a la-áldozat vendégének szerepét az év kijövetelén; ez az ünnep nagyszerű.\"",
-   "zhf": "s04/346-zh.mp3",
-   "huf": "s04/346-hu.mp3"
-  },
-  {
-   "zh": "閏月，不舉百事。",
-   "hu": "„Szökőhónapban semmit sem kezdenek.\"",
-   "zhf": "s04/347-zh.mp3",
-   "huf": "s04/347-hu.mp3"
-  },
-  {
-   "zh": "按︰《周禮》云︰「閏月，王出居寢門。」",
-   "hu": "„Megjegyzés: A Zhou li így szól: ‚Szökőhónapban a király kimegy, és a hálószoba kapujában lakik.'\"",
-   "zhf": "s04/348-zh.mp3",
-   "huf": "s04/348-hu.mp3"
-  },
-  {
-   "zh": "故為閏字，門中從王也。",
-   "hu": "„Ezért a rùn írásjegy: az ajtó (門) belsejében a király (王) van.\"",
-   "zhf": "s04/349-zh.mp3",
-   "huf": "s04/349-hu.mp3"
-  },
-  {
-   "zh": "是月也，不舉百事，以無中氣也。",
-   "hu": "„Ebben a hónapban semmit sem kezdenek, mert nincs közép-energia.\"",
-   "zhf": "s04/350-zh.mp3",
-   "huf": "s04/350-hu.mp3"
   }
  ],
  "s05": [
