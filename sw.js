@@ -1,13 +1,14 @@
 /* Kínai tanuló — app shell service worker
    Frissítés: VERSION növelése + fájlok újrafeltöltése. */
 
-const VERSION = 'v11';
-const CACHE = 'kinai-pwa-' + VERSION;
+const VERSION = 'v12';
+const CACHE = 'kinai-' + VERSION;
 
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
+  './bolcsesseg.js',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-512.png'

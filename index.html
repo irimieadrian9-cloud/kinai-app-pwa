@@ -260,6 +260,35 @@ a{color:var(--accent);}
 .kv:last-child{border-bottom:0;}
 .kv b{font-variant-numeric:tabular-nums;}
 </style>
+
+<!-- ===== Bölcsesség: 300 kínai filozófiai fogalom ===== -->
+<style>
+.wis{
+  max-width:640px; margin:0 auto; padding:6px 2px 28px; text-align:center;
+  touch-action:pan-y;
+}
+.wis-top{display:flex; justify-content:center; margin-bottom:6px;}
+.wis-count{
+  font-size:.82rem; font-weight:700; letter-spacing:.04em; color:var(--muted);
+  background:var(--chip); border:1px solid var(--line); border-radius:999px; padding:4px 14px;
+}
+.wis-hanzi{
+  font-family:"Noto Serif SC","Songti SC","SimSun",serif;
+  font-size:54px; line-height:1.24; font-weight:700; color:var(--txt);
+  margin:20px 0 8px; word-break:break-word;
+}
+.wis-pinyin{font-size:1.05rem; font-weight:600; color:var(--accent); letter-spacing:.02em;}
+.wis-title{font-size:1.2rem; margin:16px 0 10px; color:var(--txt);}
+.wis-meaning{
+  font-size:1rem; line-height:1.65; color:var(--txt); opacity:.88;
+  margin:0 0 16px; text-align:left;
+}
+.wis-source{font-size:.8rem; color:var(--muted); margin:0 0 22px;}
+.wis-nav{display:flex; gap:10px; justify-content:center; flex-wrap:wrap;}
+.wis-nav .btn{min-width:140px;}
+.wis-hint{font-size:.75rem; color:var(--muted); margin:16px 0 0;}
+</style>
+<script src="bolcsesseg.js"></script>
 </head>
 <body>
 
@@ -28798,7 +28827,9 @@ a{color:var(--accent);}
     deck: null,
     deckRound: 'all',
     deckPos: 0,
-    flipped: false
+    flipped: false,
+    /* Bölcsesség: a jelenlegi tétel indexe (0..299) */
+    wisdomIndex: 0
   };
 
   function route() {
@@ -28831,6 +28862,8 @@ a{color:var(--accent);}
       if (!state.deck) { buildDeck(); }
     } else if (h === '/hangok') {
       state.view = 'voices';
+    } else if (h === '/bolcsesseg') {
+      state.view = 'wisdom';
     } else {
       state.view = 'home';
     }
@@ -29319,6 +29352,15 @@ a{color:var(--accent);}
         '<span class="entry-arrow">›</span>' +
         '</a>';
     }
+
+    html += '<a class="entry" href="#/bolcsesseg">' +
+      '<span class="entry-ico">☯</span>' +
+      '<span class="entry-body">' +
+        '<span class="entry-title">Bölcsesség</span>' +
+        '<span class="entry-sub">300 kínai filozófiai fogalom</span>' +
+      '</span>' +
+      '<span class="entry-arrow">›</span>' +
+      '</a>';
 
     html += '<div class="card">' +
       '<div class="kv"><span>Téma</span><b>' + esc(themeLabel()) + '</b></div>' +
@@ -29833,8 +29875,98 @@ a{color:var(--accent);}
     stories: 'Történetek',
     story: 'Történet',
     slang: 'Szleng',
-    voices: 'Hangbeállítások'
+    voices: 'Hangbeállítások',
+    wisdom: 'Bölcsesség'
   };
+
+  /* =========================================================
+     5b. Bölcsesség — 300 kínai filozófiai fogalom
+     ========================================================= */
+
+  function wisdomList() {
+    return (window.WISDOM && window.WISDOM.length) ? window.WISDOM : [];
+  }
+
+  /* Léptetés körbefordulással: az első előtt az utolsó, az utolsó után az első jön. */
+  function wisdomMove(step) {
+    var list = wisdomList();
+    if (!list.length) { return; }
+    var i = (typeof state.wisdomIndex === 'number') ? state.wisdomIndex : 0;
+    i = (i + step) % list.length;
+    if (i < 0) { i += list.length; }
+    state.wisdomIndex = i;
+    render();
+  }
+
+  var wisTouch = { x: null, y: null, bound: false };
+
+  /* Swipe: 50 px vízszintes elhúzás lapozás (csak a bölcsesség nézetben). */
+  function wisdomBindSwipe() {
+    if (wisTouch.bound || !app) { return; }
+    wisTouch.bound = true;
+    app.addEventListener('touchstart', function (e) {
+      if (state.view !== 'wisdom') { wisTouch.x = null; return; }
+      var t = e.changedTouches && e.changedTouches[0];
+      if (!t) { return; }
+      wisTouch.x = t.clientX;
+      wisTouch.y = t.clientY;
+    }, { passive: true });
+    app.addEventListener('touchend', function (e) {
+      if (state.view !== 'wisdom' || wisTouch.x === null) { return; }
+      var t = e.changedTouches && e.changedTouches[0];
+      if (!t) { return; }
+      var dx = t.clientX - wisTouch.x;
+      var dy = t.clientY - wisTouch.y;
+      wisTouch.x = null;
+      wisTouch.y = null;
+      if (Math.abs(dx) < 50 || Math.abs(dy) > Math.abs(dx)) { return; }
+      wisdomMove(dx < 0 ? 1 : -1);
+    }, { passive: true });
+  }
+
+  var wisKeysBound = false;
+
+  /* Billentyűzet: ← és → nyilak lapoznak a bölcsesség nézetben. */
+  function wisdomBindKeys() {
+    if (wisKeysBound) { return; }
+    wisKeysBound = true;
+    document.addEventListener('keydown', function (ev) {
+      if (state.view !== 'wisdom') { return; }
+      var tag = ev.target && ev.target.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || (ev.target && ev.target.isContentEditable)) { return; }
+      if (ev.key === 'ArrowLeft') { ev.preventDefault(); wisdomMove(-1); }
+      else if (ev.key === 'ArrowRight') { ev.preventDefault(); wisdomMove(1); }
+    });
+  }
+
+  function viewWisdom() {
+    var list = wisdomList();
+    if (!list.length) {
+      return '<section class="wis"><h2>Bölcsesség</h2>' +
+        '<p class="wis-hint">A bölcsesség-adatok nem töltődtek be (bolcsesseg.js). ' +
+        'Töltsd újra az oldalt.</p></section>';
+    }
+    var i = (typeof state.wisdomIndex === 'number') ? state.wisdomIndex : 0;
+    if (i < 0 || i >= list.length) { i = 0; state.wisdomIndex = 0; }
+    var w = list[i];
+
+    wisdomBindSwipe();
+    wisdomBindKeys();
+
+    return '<section class="wis">' +
+      '<div class="wis-top"><span class="wis-count">' + (i + 1) + ' / ' + list.length + '</span></div>' +
+      '<div class="wis-hanzi" lang="zh-Hans">' + esc(w.hanzi) + '</div>' +
+      '<div class="wis-pinyin">' + esc(w.pinyin) + '</div>' +
+      '<h2 class="wis-title">' + esc(w.n) + '. ' + esc(w.title) + '</h2>' +
+      '<p class="wis-meaning">' + esc(w.meaning) + '</p>' +
+      '<p class="wis-source">Forrás: ' + esc(w.source) + '</p>' +
+      '<div class="wis-nav">' +
+        '<button class="btn" type="button" data-action="wis-prev">← Előző</button>' +
+        '<button class="btn" type="button" data-action="wis-next">Következő →</button>' +
+      '</div>' +
+      '<p class="wis-hint">Húzd oldalra, vagy használd a ← → nyilakat a lapozáshoz.</p>' +
+      '</section>';
+  }
 
   function render() {
     if (!app) { return; }
@@ -29846,6 +29978,7 @@ a{color:var(--accent);}
     else if (state.view === 'stories') { html = viewStories(); }
     else if (state.view === 'story') { html = viewStory(); }
     else if (state.view === 'slang') { html = viewSlang(); }
+    else if (state.view === 'wisdom') { html = viewWisdom(); }
     else if (state.view === 'voices') { html = viewVoices(); }
     else { html = viewHome(); }
 
@@ -29893,6 +30026,10 @@ a{color:var(--accent);}
 
   function handleAction(action, el) {
     var d;
+
+    /* Bölcsesség: lapozás (a körbefordulás a wisdomMove-ban) */
+    if (action === 'wis-prev') { wisdomMove(-1); return; }
+    if (action === 'wis-next') { wisdomMove(1); return; }
 
     if (action === 'reload') { loadContent(); return; }
 
