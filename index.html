@@ -29960,6 +29960,12 @@ a{color:var(--accent);}
       '<h2 class="wis-title">' + esc(w.n) + '. ' + esc(w.title) + '</h2>' +
       '<p class="wis-meaning">' + esc(w.meaning) + '</p>' +
       '<p class="wis-source">Forrás: ' + esc(w.source) + '</p>' +
+      /* Felolvasás: ugyanaz a data-speak út, mint a többi nézetben
+         (onAppClick -> Hang.speak a hangbeállításokkal). */
+      '<div class="btnrow">' +
+        speakBtn('zh-CN', w.hanzi, '🔊 Kínai felolvasás') +
+      '</div>' +
+      '<p class="notice" data-voice-notice hidden></p>' +
       '<div class="wis-nav">' +
         '<button class="btn" type="button" data-action="wis-prev">← Előző</button>' +
         '<button class="btn" type="button" data-action="wis-next">Következő →</button>' +
