@@ -28137,6 +28137,15 @@ a{color:var(--accent);}
     return exact || def || list[0];
   }
 
+  /* Alapértelmezett hang — akkor is kell, ha az adott nyelvhez nincs
+     hang a készüléken (a soros felolvasás ilyen se álljon le). */
+  function fallbackVoice() {
+    for (var i = 0; i < voices.length; i++) {
+      if (voices[i].default === true || voices[i].default === 'true') { return voices[i]; }
+    }
+    return voices.length ? voices[0] : null;
+  }
+
   /* A pontos, felhasználónak szánt magyar figyelmeztetések. */
   var NOTICE = {
     'zh': 'Ezen a telefonon nincs kínai hang',
@@ -28170,23 +28179,33 @@ a{color:var(--accent);}
     return { ok: false, msg: noticeFor(lang) };
   }
 
-  function speak(text, lang, onEnd) {
+  /* allowFallback (4. argumentum, alapból hamis): ha nincs illeszkedő
+     hang a készüléken, NE álljon le — az alapértelmezett hangra esünk
+     vissza, a felolvasás akkor is végigmegy. Csak a soros (bölcsesség)
+     felolvasás használja; a többi hívás változatlan. */
+  function speak(text, lang, onEnd, allowFallback) {
     var s = String(text === null || text === undefined ? '' : text);
     if (typeof onEnd !== 'function') { onEnd = null; }
     if (!s) { return false; }
 
     if (!supported) {
-      notice = status(lang).msg;
-      emit();
+      if (!allowFallback) {
+        notice = status(lang).msg;
+        emit();
+      }
       return false;
     }
 
     var v = pickVoice(lang);
-    if (!v) {
+    if (!v && !allowFallback) {
       // NINCS illeszkedő hang: nem dobunk hibát, csak jelzünk.
       notice = status(lang).msg;
       emit();
       return false;
+    }
+    if (!v) {
+      // Soros felolvasás: nincs megállás, alapértelmezett hangra esünk.
+      v = fallbackVoice();
     }
 
     try {
@@ -28268,6 +28287,66 @@ a{color:var(--accent);}
     }
   }
 
+  /* ---------- soros, több részes felolvasás ---------- */
+
+  /* items: [{text, lang}, ...] — a részek EGYMÁS UTÁN szólnak (a következő
+     csak az előző onend-jén indul), minden rész a saját nyelvén.
+     Ha egy nyelvhez nincs hang a készüléken, alapértelmezett hangra esünk
+     vissza — a felolvasás akkor is végigmegy, SOSEM dob hibát.
+     A getVoices() lista aszinkron töltődhet be: legfeljebb ~2 mp-ig
+     várunk rá (voiceschanged + a hang.js saját pollingja), utána indulunk.
+     onDone mindig lefut, egyszer. */
+  function speakSeq(items, onDone) {
+    if (typeof onDone !== 'function') { onDone = null; }
+
+    var list = [];
+    if (items && items.length) {
+      for (var i = 0; i < items.length; i++) {
+        var it = items[i] || {};
+        var t = String(it.text === null || it.text === undefined ? '' : it.text);
+        if (t.replace(/\s/g, '')) { list.push({ text: t, lang: it.lang || '' }); }
+      }
+    }
+
+    function done() {
+      if (onDone) { try { onDone(); } catch (e) { /* a hívó hibája nem viszi el */ } }
+    }
+
+    if (!list.length) { done(); return false; }
+    if (!supported) { done(); return false; }
+
+    var started = false;
+    var tries = 0;
+
+    function run(idx) {
+      if (idx >= list.length) { done(); return; }
+      var part = list[idx];
+      var advanced = false;
+      var next = function () {
+        if (advanced) { return; }
+        advanced = true;
+        run(idx + 1);
+      };
+      var ok = speak(part.text, part.lang, next, true);
+      if (!ok) { next(); }  // üres szöveg / nem támogatott -> tovább
+    }
+
+    function start() {
+      if (started) { return; }
+      started = true;
+      run(0);
+    }
+
+    // A hanglista aszinkron: várunk, amíg megjelenik (max ~2 mp).
+    (function waitVoices() {
+      if (voices.length > 0 || tries >= 8) { start(); return; }
+      tries++;
+      global.setTimeout(waitVoices, 250);
+    })();
+
+    return true;
+  }
+
   function stop() {
     if (!supported) { return; }
     seq++;
@@ -28310,6 +28389,7 @@ a{color:var(--accent);}
     hasVoice: hasVoice,
     status: status,
     speak: speak,
+    speakSeq: speakSeq,
     stop: stop,
     setRate: setRate,
     getRate: getRate,
@@ -28415,6 +28495,7 @@ a{color:var(--accent);}
       return { ok: false, msg: 'A hangmodul nem töltődött be (hang.js).' };
     },
     speak: function () { return false; },
+    speakSeq: function () { return false; },
     stop: function () {},
     setRate: function () {},
     getRate: function () { return 1; },
@@ -28901,7 +28982,10 @@ a{color:var(--accent);}
       var txt = b.getAttribute('data-text');
       // üres szöveg -> nincs mit felolvasni -> szintén kikapcsoljuk
       var emptyText = (b.hasAttribute('data-speak') && !(txt && txt.replace(/\s/g, '')));
-      b.disabled = !st.ok || emptyText;
+      // A soros (bölcsesség) gombot a hiányzó hang SEM tiltja le:
+      // ott alapértelmezett hangra esünk vissza, a felolvasás végigmegy.
+      var seqBtn = b.hasAttribute('data-speak-seq');
+      b.disabled = (!st.ok && !seqBtn) || emptyText;
       if (!st.ok && !missing[st.msg]) { missing[st.msg] = true; }
     }
     var msgs = [];
@@ -28926,6 +29010,17 @@ a{color:var(--accent);}
     return '<button class="btn primary" type="button" data-speak ' +
       'data-speak-lang="' + esc(lang) + '" data-text="' + esc(text) + '">' +
       esc(label) + '</button>';
+  }
+
+  /* Bölcsesség: a 🔊 gomb EGY gombbal, EGYMÁS UTÁN olvassa fel
+     1) a hanzi-t (zh-CN, kínai hang), 2) a magyar jelentést (hu-HU).
+     Semmi más nem hangzik el: se a forrás, se a "1 / 300" számláló,
+     se a pinyin. A két részt a Hang.speakSeq sorolja (onend-eseménnyel). */
+  function speakWisdom(zhText, huText) {
+    return Hang.speakSeq([
+      { text: zhText, lang: 'zh-CN' },
+      { text: huText, lang: 'hu-HU' }
+    ], function () { refreshVoiceUI(); });
   }
 
   function speakRow(zhText, huText) {
@@ -29960,10 +30055,13 @@ a{color:var(--accent);}
       '<h2 class="wis-title">' + esc(w.n) + '. ' + esc(w.title) + '</h2>' +
       '<p class="wis-meaning">' + esc(w.meaning) + '</p>' +
       '<p class="wis-source">Forrás: ' + esc(w.source) + '</p>' +
-      /* Felolvasás: ugyanaz a data-speak út, mint a többi nézetben
-         (onAppClick -> Hang.speak a hangbeállításokkal). */
+      /* Felolvasás: data-speak út, de data-speak-seq -> onAppClick
+         a Hang.speakSeq-et hívja: ELŐBB kínai (hanzi), UTÁNA magyar. */
       '<div class="btnrow">' +
-        speakBtn('zh-CN', w.hanzi, '🔊 Kínai felolvasás') +
+        '<button class="btn primary" type="button" data-speak data-speak-seq ' +
+          'data-speak-lang="zh-CN" data-text="' + esc(w.hanzi) + '" ' +
+          'data-text-hu="' + esc(w.meaning) + '">' +
+          '🔊 Kínai + magyar felolvasás</button>' +
       '</div>' +
       '<p class="notice" data-voice-notice hidden></p>' +
       '<div class="wis-nav">' +
@@ -30215,6 +30313,12 @@ a{color:var(--accent);}
       if (speakEl.disabled) { return; }
       var sTxt = speakEl.getAttribute('data-text');
       var sLang = speakEl.getAttribute('data-speak-lang');
+      // SOROS felolvasás (Bölcsesség): hanzi (zh-CN) UTÁNA magyar (hu-HU).
+      if (speakEl.hasAttribute('data-speak-seq')) {
+        speakWisdom(sTxt, speakEl.getAttribute('data-text-hu'));
+        refreshVoiceUI();
+        return;
+      }
       // Előre legenerált hang, ha a manifestben megvan; különben élő TTS.
       var act = (state.view === 'dialogue' || state.view === 'story')
         ? activeContent() : null;
