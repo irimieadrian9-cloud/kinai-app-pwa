@@ -29015,12 +29015,17 @@ a{color:var(--accent);}
   /* Bölcsesség: a 🔊 gomb EGY gombbal, EGYMÁS UTÁN olvassa fel
      1) a hanzi-t (zh-CN, kínai hang), 2) a magyar jelentést (hu-HU).
      Semmi más nem hangzik el: se a forrás, se a "1 / 300" számláló,
-     se a pinyin. A két részt a Hang.speakSeq sorolja (onend-eseménnyel). */
-  function speakWisdom(zhText, huText) {
+     se a pinyin. A két részt a Hang.speakSeq sorolja (onend-eseménnyel).
+      onDone (3. argumentum, opcionális): a teljes kártya felolvasása
+      UTÁN fut — ezt hívja a folyamatos lejátszás a továbblépéshez. */
+  function speakWisdom(zhText, huText, onDone) {
     return Hang.speakSeq([
       { text: zhText, lang: 'zh-CN' },
       { text: huText, lang: 'hu-HU' }
-    ], function () { refreshVoiceUI(); });
+    ], function () {
+      refreshVoiceUI();
+      if (typeof onDone === 'function') { onDone(); }
+    });
   }
 
   function speakRow(zhText, huText) {
@@ -29986,11 +29991,93 @@ a{color:var(--accent);}
   function wisdomMove(step) {
     var list = wisdomList();
     if (!list.length) { return; }
+    // Kézi lapozás (gomb, swipe, nyíl) azonnal leállítja a folyamatos
+    // lejátszást — ne menjen ellentétes irányba a saját maga alatt.
+    if (wisPlay && wisPlay.active) { wisPlayHalt(); }
     var i = (typeof state.wisdomIndex === 'number') ? state.wisdomIndex : 0;
     i = (i + step) % list.length;
     if (i < 0) { i += list.length; }
     state.wisdomIndex = i;
     render();
+  }
+
+  /* ---------- Folyamatos lejátszás (Bölcsesség) ----------
+     A meglévő 🔊 gomb (egykártyás) MELLETT: a ▶️ gomb sorban, kártyáról
+     kártyára olvassa fel a szekciót, mint egy lejátszó.
+     - Minden kártya a meglévő speakWisdom logikával szól (hanzi zh-CN,
+       UTÁNA magyar hu-HU) — ugyanaz a függvény, nincs másolat.
+     - A kártya megjelenése (hanzi, pinyin, magyar, "1 / 300") követi a
+       lejátszást: wisPlayNext lépteti a state.wisdomIndex-et és rajzol.
+     - Leállítás: ⏹ gomb, kézi lapozás, nézetváltás — mind azonnal.
+     - Az utolsó kártya (300/300) után automatikusan megáll.
+     - Ha a speakSeq onDone-ja nem hívódna meg (hiba, elnyelt esemény),
+       a WIS_PLAY_MAX_MS biztonsági időkorlát után akkor is továbbmegy —
+       a lejátszó sosem akad el. */
+  var WIS_PLAY_MAX_MS = 60000;
+  var wisPlay = { active: false, guard: null };
+
+  /* Leállítás render NÉLKÜL (a hívó úgyis rajzol újra).
+     A folyó felolvasást is azonnal megszakítja (Hang.stop). */
+  function wisPlayHalt() {
+    wisPlay.active = false;
+    if (wisPlay.guard) { clearTimeout(wisPlay.guard); wisPlay.guard = null; }
+    Hang.stop();
+  }
+
+  /* ⏹ Leállítás: azonnal abbahagyja, ahol tartott. */
+  function wisPlayStop() {
+    wisPlayHalt();
+    render();
+  }
+
+  function wisPlayToggle() {
+    if (wisPlay.active) { wisPlayStop(); return; }
+    if (!wisdomList().length) { return; }
+    wisPlay.active = true;
+    render();
+    wisPlaySpeakCurrent();
+  }
+
+  /* Következő kártya — az utolsó (300/300) után megáll. */
+  function wisPlayNext() {
+    if (!wisPlay.active) { return; }
+    var list = wisdomList();
+    var i = (typeof state.wisdomIndex === 'number') ? state.wisdomIndex : 0;
+    if (i >= list.length - 1) { wisPlayStop(); return; }
+    state.wisdomIndex = i + 1;
+    render();
+    wisPlaySpeakCurrent();
+  }
+
+  /* Egy kártya felolvasása (hanzi + magyar), majd automatikus tovább. */
+  function wisPlaySpeakCurrent() {
+    if (!wisPlay.active) { return; }
+    var list = wisdomList();
+    var i = (typeof state.wisdomIndex === 'number') ? state.wisdomIndex : 0;
+    if (i < 0 || i >= list.length) { wisPlayStop(); return; }
+    var w = list[i];
+    var finished = false;
+
+    function finish() {
+      if (finished) { return; }
+      finished = true;
+      if (wisPlay.guard) { clearTimeout(wisPlay.guard); wisPlay.guard = null; }
+      if (!wisPlay.active) { return; }
+      // Rövid szünet az új kártya előtt (a szoros hurkok ellen is).
+      wisPlay.guard = setTimeout(function () {
+        wisPlay.guard = null;
+        wisPlayNext();
+      }, 250);
+    }
+
+    // Biztonsági időkorlát egy kártyára: ha a onDone nem jönne vissza,
+    // akkor is továbbmegyünk.
+    wisPlay.guard = setTimeout(function () {
+      wisPlay.guard = null;
+      finish();
+    }, WIS_PLAY_MAX_MS);
+
+    speakWisdom(w.hanzi, w.meaning, finish);
   }
 
   var wisTouch = { x: null, y: null, bound: false };
@@ -30062,6 +30149,10 @@ a{color:var(--accent);}
           'data-speak-lang="zh-CN" data-text="' + esc(w.hanzi) + '" ' +
           'data-text-hu="' + esc(w.meaning) + '">' +
           '🔊 Kínai + magyar felolvasás</button>' +
+        /* Folyamatos lejátszás: ugyanabba a sorba, a 🔊 mellé. */
+        '<button class="btn" type="button" data-action="wis-play">' +
+          (wisPlay.active ? '⏹ Leállítás' : '▶️ Folyamatos lejátszás') +
+        '</button>' +
       '</div>' +
       '<p class="notice" data-voice-notice hidden></p>' +
       '<div class="wis-nav">' +
@@ -30074,6 +30165,9 @@ a{color:var(--accent);}
 
   function render() {
     if (!app) { return; }
+
+    // Nézetváltás (pl. vissza a főoldalra) leállítja a folyamatos lejátszást.
+    if (wisPlay && wisPlay.active && state.view !== 'wisdom') { wisPlayHalt(); }
 
     var html = '';
     if (state.view === 'home') { html = viewHome(); }
@@ -30134,6 +30228,7 @@ a{color:var(--accent);}
     /* Bölcsesség: lapozás (a körbefordulás a wisdomMove-ban) */
     if (action === 'wis-prev') { wisdomMove(-1); return; }
     if (action === 'wis-next') { wisdomMove(1); return; }
+    if (action === 'wis-play') { wisPlayToggle(); return; }
 
     if (action === 'reload') { loadContent(); return; }
 
@@ -30315,6 +30410,9 @@ a{color:var(--accent);}
       var sLang = speakEl.getAttribute('data-speak-lang');
       // SOROS felolvasás (Bölcsesség): hanzi (zh-CN) UTÁNA magyar (hu-HU).
       if (speakEl.hasAttribute('data-speak-seq')) {
+        // Egylapos 🔊 + folyamatos lejátszás ütközése: a kézi gomb
+        // felülír — előbb leállítjuk a lejátszót.
+        if (wisPlay && wisPlay.active) { wisPlayStop(); }
         speakWisdom(sTxt, speakEl.getAttribute('data-text-hu'));
         refreshVoiceUI();
         return;
