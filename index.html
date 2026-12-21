@@ -261,7 +261,7 @@ a{color:var(--accent);}
 .kv b{font-variant-numeric:tabular-nums;}
 </style>
 
-<!-- ===== Bölcsesség: 300 kínai filozófiai fogalom ===== -->
+<!-- ===== Bölcsesség: 600 kínai filozófiai fogalom ===== -->
 <style>
 .wis{
   max-width:640px; margin:0 auto; padding:6px 2px 28px; text-align:center;
@@ -28909,7 +28909,7 @@ a{color:var(--accent);}
     deckRound: 'all',
     deckPos: 0,
     flipped: false,
-    /* Bölcsesség: a jelenlegi tétel indexe (0..299) */
+    /* Bölcsesség: a jelenlegi tétel indexe (0..599) */
     wisdomIndex: 0
   };
 
@@ -29014,7 +29014,7 @@ a{color:var(--accent);}
 
   /* Bölcsesség: a 🔊 gomb EGY gombbal, EGYMÁS UTÁN olvassa fel
      1) a hanzi-t (zh-CN, kínai hang), 2) a magyar jelentést (hu-HU).
-     Semmi más nem hangzik el: se a forrás, se a "1 / 300" számláló,
+     Semmi más nem hangzik el: se a forrás, se a "1 / 600" számláló,
      se a pinyin. A két részt a Hang.speakSeq sorolja (onend-eseménnyel).
       onDone (3. argumentum, opcionális): a teljes kártya felolvasása
       UTÁN fut — ezt hívja a folyamatos lejátszás a továbblépéshez. */
@@ -29457,7 +29457,7 @@ a{color:var(--accent);}
       '<span class="entry-ico">☯</span>' +
       '<span class="entry-body">' +
         '<span class="entry-title">Bölcsesség</span>' +
-        '<span class="entry-sub">300 kínai filozófiai fogalom</span>' +
+        '<span class="entry-sub">600 kínai filozófiai fogalom</span>' +
       '</span>' +
       '<span class="entry-arrow">›</span>' +
       '</a>';
@@ -29980,7 +29980,7 @@ a{color:var(--accent);}
   };
 
   /* =========================================================
-     5b. Bölcsesség — 300 kínai filozófiai fogalom
+     5b. Bölcsesség — 600 kínai filozófiai fogalom
      ========================================================= */
 
   function wisdomList() {
@@ -30006,10 +30006,10 @@ a{color:var(--accent);}
      kártyára olvassa fel a szekciót, mint egy lejátszó.
      - Minden kártya a meglévő speakWisdom logikával szól (hanzi zh-CN,
        UTÁNA magyar hu-HU) — ugyanaz a függvény, nincs másolat.
-     - A kártya megjelenése (hanzi, pinyin, magyar, "1 / 300") követi a
+     - A kártya megjelenése (hanzi, pinyin, magyar, "1 / 600") követi a
        lejátszást: wisPlayNext lépteti a state.wisdomIndex-et és rajzol.
      - Leállítás: ⏹ gomb, kézi lapozás, nézetváltás — mind azonnal.
-     - Az utolsó kártya (300/300) után automatikusan megáll.
+     - Az utolsó kártya (600/600) után automatikusan megáll.
      - Ha a speakSeq onDone-ja nem hívódna meg (hiba, elnyelt esemény),
        a WIS_PLAY_MAX_MS biztonsági időkorlát után akkor is továbbmegy —
        a lejátszó sosem akad el. */
@@ -30038,7 +30038,7 @@ a{color:var(--accent);}
     wisPlaySpeakCurrent();
   }
 
-  /* Következő kártya — az utolsó (300/300) után megáll. */
+  /* Következő kártya — az utolsó (600/600) után megáll. */
   function wisPlayNext() {
     if (!wisPlay.active) { return; }
     var list = wisdomList();
