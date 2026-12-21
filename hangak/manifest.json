@@ -11,14 +11,14 @@
     "hu": "hu-HU-TamasNeural"
    }
   },
-  "dialogues": 21,
+  "dialogues": 26,
   "stories": 5,
   "story_lines": 1111,
   "narrator": {
    "zh": "zh-CN-XiaoxiaoNeural",
    "hu": "hu-HU-NoemiNeural"
   },
-  "lines": 1259
+  "lines": 1288
  },
  "d01": [
   {
@@ -948,6 +948,190 @@
    "hu": "„Igen, szombaton találkozunk!”",
    "zhf": "d21/050-zh.mp3",
    "huf": "d21/050-hu.mp3"
+  }
+ ],
+ "d22": [
+  {
+   "zh": "今晚吃啥？",
+   "hu": "Ma este mit eszünk?",
+   "zhf": "d22/000-zh.mp3",
+   "huf": "d22/000-hu.mp3"
+  },
+  {
+   "zh": "随便，都行。",
+   "hu": "Mindegy, bármi jó.",
+   "zhf": "d22/001-zh.mp3",
+   "huf": "d22/001-hu.mp3"
+  },
+  {
+   "zh": "那点外卖吧？",
+   "hu": "Rendeljünk kaját?",
+   "zhf": "d22/002-zh.mp3",
+   "huf": "d22/002-hu.mp3"
+  },
+  {
+   "zh": "行，我想吃火锅。",
+   "hu": "Rendben, forró fazekat akarok enni.",
+   "zhf": "d22/003-zh.mp3",
+   "huf": "d22/003-hu.mp3"
+  },
+  {
+   "zh": "又吃火锅？你上礼拜刚吃过！",
+   "hu": "Megint forró fazek? Múlt héten ettél!",
+   "zhf": "d22/004-zh.mp3",
+   "huf": "d22/004-hu.mp3"
+  },
+  {
+   "zh": "我就是想吃嘛！",
+   "hu": "Csak enni akarok!",
+   "zhf": "d22/005-zh.mp3",
+   "huf": "d22/005-hu.mp3"
+  },
+  {
+   "zh": "行行行，听你的。",
+   "hu": "Jól van, jó, jó, rád hallgatok.",
+   "zhf": "d22/006-zh.mp3",
+   "huf": "d22/006-hu.mp3"
+  }
+ ],
+ "d23": [
+  {
+   "zh": "喂，今晚的电影……",
+   "hu": "Halló, a mai esti film...",
+   "zhf": "d23/000-zh.mp3",
+   "huf": "d23/000-hu.mp3"
+  },
+  {
+   "zh": "抱歉啊，公司突然要加班。",
+   "hu": "Sajnálom, a cégnél hirtelen túlóra van.",
+   "zhf": "d23/001-zh.mp3",
+   "huf": "d23/001-hu.mp3"
+  },
+  {
+   "zh": "又加班？你这个月第几次了？",
+   "hu": "Megint túlóra? Hanyadik alkalom ebben a hónapban?",
+   "zhf": "d23/002-zh.mp3",
+   "huf": "d23/002-hu.mp3"
+  },
+  {
+   "zh": "别生气嘛，周末我请你吃饭。",
+   "hu": "Ne haragudj, hétvégén meghívlak enni.",
+   "zhf": "d23/003-zh.mp3",
+   "huf": "d23/003-hu.mp3"
+  },
+  {
+   "zh": "这可是你说的啊！",
+   "hu": "Ezt mondtad!",
+   "zhf": "d23/004-zh.mp3",
+   "huf": "d23/004-hu.mp3"
+  }
+ ],
+ "d24": [
+  {
+   "zh": "干嘛呢？",
+   "hu": "Mit csinálsz?",
+   "zhf": "d24/000-zh.mp3",
+   "huf": "d24/000-hu.mp3"
+  },
+  {
+   "zh": "躺尸呢，无聊死了。",
+   "hu": "Fekszek itt, unalmas, mint a halál.",
+   "zhf": "d24/001-zh.mp3",
+   "huf": "d24/001-hu.mp3"
+  },
+  {
+   "zh": "出来喝一杯？",
+   "hu": "Gyere ki inni egyet?",
+   "zhf": "d24/002-zh.mp3",
+   "huf": "d24/002-hu.mp3"
+  },
+  {
+   "zh": "在哪？",
+   "hu": "Hol?",
+   "zhf": "d24/003-zh.mp3",
+   "huf": "d24/003-hu.mp3"
+  },
+  {
+   "zh": "老地方，九点。",
+   "hu": "A régi hely, kilenc.",
+   "zhf": "d24/004-zh.mp3",
+   "huf": "d24/004-hu.mp3"
+  },
+  {
+   "zh": "行，马上到。",
+   "hu": "Rendben, rögtön ott vagyok.",
+   "zhf": "d24/005-zh.mp3",
+   "huf": "d24/005-hu.mp3"
+  }
+ ],
+ "d25": [
+  {
+   "zh": "老板，这多少钱？",
+   "hu": "Boltos, mennyi ez?",
+   "zhf": "d25/000-zh.mp3",
+   "huf": "d25/000-hu.mp3"
+  },
+  {
+   "zh": "五十。",
+   "hu": "Ötven.",
+   "zhf": "d25/001-zh.mp3",
+   "huf": "d25/001-hu.mp3"
+  },
+  {
+   "zh": "太贵了吧！便宜点？",
+   "hu": "Túl drága! Olcsóbb?",
+   "zhf": "d25/002-zh.mp3",
+   "huf": "d25/002-hu.mp3"
+  },
+  {
+   "zh": "进货价都四十了，真不赚你钱。",
+   "hu": "Már a beszerzési ár negyven, tényleg nem keresek rajtad.",
+   "zhf": "d25/003-zh.mp3",
+   "huf": "d25/003-hu.mp3"
+  },
+  {
+   "zh": "四十，我就拿。",
+   "hu": "Negyven, akkor viszem.",
+   "zhf": "d25/004-zh.mp3",
+   "huf": "d25/004-hu.mp3"
+  },
+  {
+   "zh": "行吧行吧，给你了。",
+   "hu": "Jól van, jó, tied.",
+   "zhf": "d25/005-zh.mp3",
+   "huf": "d25/005-hu.mp3"
+  }
+ ],
+ "d26": [
+  {
+   "zh": "小王，这个方案今天能交吗？",
+   "hu": "Kicsi Wang, ezt a tervet ma le tudod adni?",
+   "zhf": "d26/000-zh.mp3",
+   "huf": "d26/000-hu.mp3"
+  },
+  {
+   "zh": "领导，材料还没齐。",
+   "hu": "Főnök, az anyag még nincs kész.",
+   "zhf": "d26/001-zh.mp3",
+   "huf": "d26/001-hu.mp3"
+  },
+  {
+   "zh": "那明天早上？",
+   "hu": "Akkor holnap reggel?",
+   "zhf": "d26/002-zh.mp3",
+   "huf": "d26/002-hu.mp3"
+  },
+  {
+   "zh": "没问题，我今晚赶出来。",
+   "hu": "Nincs gond, ma este megcsinálom.",
+   "zhf": "d26/003-zh.mp3",
+   "huf": "d26/003-hu.mp3"
+  },
+  {
+   "zh": "辛苦了，注意身体。",
+   "hu": "Szép munka, vigyázz magadra.",
+   "zhf": "d26/004-zh.mp3",
+   "huf": "d26/004-hu.mp3"
   }
  ],
  "s01": [
