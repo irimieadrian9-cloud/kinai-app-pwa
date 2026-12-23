@@ -293,6 +293,12 @@ a{color:var(--accent);}
 <style>
 .hsk{max-width:640px; margin:0 auto; padding:6px 2px 30px;}
 .hsk-lvl{font-size:.84rem;}
+.hsk-topic{font-size:.84rem;}
+.hsk-topics{margin-top:8px;}
+.hsk-sublab{
+  font-size:.74rem; color:var(--muted); margin:12px 0 6px;
+  letter-spacing:.02em;
+}
 .hsk-search{
   width:100%; box-sizing:border-box; font-size:16px; padding:11px 14px;
   border:1px solid var(--line); border-radius:12px; background:var(--card);
@@ -29031,8 +29037,10 @@ a{color:var(--accent);}
     flipped: false,
     /* Bölcsesség: a jelenlegi tétel indexe (0..599) */
     wisdomIndex: 0,
-    /* HSK szótár: szintszűrő ('all' | 0..3) és keresési kifejezés */
+    /* HSK szótár: szintszűrő ('all' | 0..3), témaszűrő ('all' | téma-kód)
+       és keresési kifejezés — a három egyszerre érvényes */
     hskLevel: 'all',
+    hskTopic: 'all',
     hskQuery: ''
   };
 
@@ -30335,6 +30343,7 @@ a{color:var(--accent);}
     for (var i = 0; i < all.length; i++) {
       var w = all[i];
       if (lvl !== 'all' && w.l !== lvl) { continue; }
+      if (state.hskTopic !== 'all' && w.t !== state.hskTopic) { continue; }
       if (q) {
         var hay = hskFold(w.h + ' ' + w.p + ' ' + w.m).replace(/\s+/g, ' ');
         if (hay.indexOf(q) < 0 && hskTight(w.h + ' ' + w.p + ' ' + w.m).indexOf(qt) < 0) {
@@ -30351,11 +30360,33 @@ a{color:var(--accent);}
     return (hskPlay.pos + 1) + '/' + hskPlay.list.length;
   }
 
+  /* A témaszűrő feliratai — a hsk.js rekordjainak 't' mezőjéhez rendelve. */
+  var HSK_TOPICS = [
+    ['all', 'Összes téma'],
+    ['ido', 'Idő'],
+    ['parok', 'Párok'],
+    ['szamok', 'Számok-pénz'],
+    ['csalad', 'Család'],
+    ['etel', 'Étel'],
+    ['hely', 'Hely'],
+    ['ige', 'Ige'],
+    ['jelo', 'Jelző'],
+    ['egyeb', 'Egyéb']
+  ];
+
+  function hskTopicLabel() {
+    for (var i = 0; i < HSK_TOPICS.length; i++) {
+      if (HSK_TOPICS[i][0] === state.hskTopic) { return HSK_TOPICS[i][1]; }
+    }
+    return 'Összes téma';
+  }
+
   function hskResultText() {
     var total = hskAll().length;
     var n = hskFiltered().length;
     var lvlTxt = (state.hskLevel === 'all') ? 'minden szint' : ('HSK ' + state.hskLevel);
-    return n + ' / ' + total + ' szó látható · ' + lvlTxt;
+    var tpTxt = (state.hskTopic === 'all') ? 'minden téma' : hskTopicLabel();
+    return n + ' / ' + total + ' szó látható · ' + lvlTxt + ' · ' + tpTxt;
   }
 
   function hskListInner() {
@@ -30363,7 +30394,7 @@ a{color:var(--accent);}
     var html = '';
     if (!list.length) {
       return '<p class="hsk-empty">Nincs ilyen szó a szótárban. Próbálj másik ' +
-        'keresést, vagy állítsd vissza a szintszűrőt (Összes).</p>';
+        'keresést, vagy állítsd vissza a szűrőket (Összes / Összes téma).</p>';
     }
     for (var i = 0; i < list.length; i++) {
       var w = list[i];
@@ -30417,12 +30448,26 @@ a{color:var(--accent);}
         '" data-action="hsk-level" data-level="' + lv + '" aria-pressed="' +
         (on ? 'true' : 'false') + '">' + levels[i][1] + '</button>';
     }
+    /* Témaszűrő — a szintszűrő MELLÉ, a kettő egyszerre érvényes. */
+    var topicPills = '';
+    for (var j = 0; j < HSK_TOPICS.length; j++) {
+      var tp = HSK_TOPICS[j][0];
+      var tpOn = (state.hskTopic === tp);
+      topicPills += '<button type="button" class="pill hsk-topic' +
+        (tpOn ? ' ok' : '') + '" data-action="hsk-topic" data-topic="' + tp +
+        '" aria-pressed="' + (tpOn ? 'true' : 'false') + '">' +
+        HSK_TOPICS[j][1] + '</button>';
+    }
     return '<section class="hsk">' +
       '<p class="h2">📚 HSK szótár</p>' +
       '<p class="lead">A teljes HSK 0–3 szókincs: hanzi, pinyin és magyar ' +
       'jelentés. A keresés ékezet nélkül is működik, a sorok 🔊 gombja azonnal ' +
       'felolvassa a szót (hanzi + magyar).</p>' +
-      '<div class="pills">' + pills + '</div>' +
+      '<div class="pills hsk-levels" role="group" aria-label="Szintszűrő">' +
+        pills + '</div>' +
+      '<p class="hsk-sublab">Szűrés téma szerint (a szintszűrővel együtt érvényes):</p>' +
+      '<div class="pills hsk-topics" role="group" aria-label="Témaszűrő">' +
+        topicPills + '</div>' +
       '<input id="hskSearch" class="hsk-search" type="search" autocomplete="off" ' +
         'placeholder="Keresés: hanzi, pinyin vagy magyar jelentés…" value="' +
         esc(state.hskQuery) + '">' +
@@ -30590,10 +30635,16 @@ a{color:var(--accent);}
     if (action === 'wis-next') { wisdomMove(1); return; }
     if (action === 'wis-play') { wisPlayToggle(); return; }
 
-    /* HSK szótár: szintszűrő + folyamatos lejátszás */
+    /* HSK szótár: szintszűrő + témaszűrő + folyamatos lejátszás */
     if (action === 'hsk-level') {
       var hskLv = el.getAttribute('data-level');
       state.hskLevel = (hskLv === 'all') ? 'all' : parseInt(hskLv, 10);
+      if (hskPlay.active) { hskPlayHalt(); }   /* a szűrő-váltás megállítja a lejátszást */
+      render();
+      return;
+    }
+    if (action === 'hsk-topic') {
+      state.hskTopic = el.getAttribute('data-topic') || 'all';
       if (hskPlay.active) { hskPlayHalt(); }   /* a szűrő-váltás megállítja a lejátszást */
       render();
       return;
