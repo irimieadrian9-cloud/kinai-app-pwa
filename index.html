@@ -288,7 +288,48 @@ a{color:var(--accent);}
 .wis-nav .btn{min-width:140px;}
 .wis-hint{font-size:.75rem; color:var(--muted); margin:16px 0 0;}
 </style>
+
+<!-- ===== HSK szótár (HSK 0–3, hsk.js) ===== -->
+<style>
+.hsk{max-width:640px; margin:0 auto; padding:6px 2px 30px;}
+.hsk-lvl{font-size:.84rem;}
+.hsk-search{
+  width:100%; box-sizing:border-box; font-size:16px; padding:11px 14px;
+  border:1px solid var(--line); border-radius:12px; background:var(--card);
+  color:var(--txt); margin-bottom:10px;
+}
+.hsk-search::placeholder{color:var(--muted); opacity:1;}
+.hsk-search:focus{outline:none; border-color:var(--accent);}
+.hsk-playrow{display:flex; align-items:center; gap:10px; margin:10px 0 6px;}
+.hsk-playrow .btn{flex:1 1 auto;}
+.hsk-count{
+  font-size:.88rem; font-weight:700; color:var(--muted);
+  font-variant-numeric:tabular-nums; white-space:nowrap;
+}
+.hsk-result{font-size:.82rem; color:var(--muted); margin:0 0 8px;}
+.hsk-list{border:1px solid var(--line); border-radius:16px; background:var(--card); overflow:hidden;}
+.hsk-row{
+  display:flex; align-items:center; gap:10px;
+  padding:9px 12px; border-bottom:1px solid var(--line);
+}
+.hsk-row:last-child{border-bottom:0;}
+.hsk-row.now{background:var(--chip);}
+.hsk-main{flex:1 1 auto; min-width:0; display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 8px;}
+.hsk-han{
+  font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  font-size:1.4rem; font-weight:700; color:var(--han); line-height:1.2;
+}
+.hsk-py{color:var(--accent); font-size:.88rem; font-weight:600;}
+.hsk-hu{flex:1 1 100%; font-size:.92rem; color:var(--txt); line-height:1.35;}
+.hsk-say{width:42px; height:42px; flex:0 0 auto; font-size:1.1rem; border-color:var(--line);}
+.hsk-empty{padding:20px 14px; color:var(--muted); font-size:.92rem; text-align:center;}
+@media (max-width:480px){
+  .hsk-han{font-size:1.3rem;}
+  .hsk-row{padding:8px 10px;}
+}
+</style>
 <script src="bolcsesseg.js"></script>
+<script src="hsk.js"></script>
 </head>
 <body>
 
@@ -28989,7 +29030,10 @@ a{color:var(--accent);}
     deckPos: 0,
     flipped: false,
     /* Bölcsesség: a jelenlegi tétel indexe (0..599) */
-    wisdomIndex: 0
+    wisdomIndex: 0,
+    /* HSK szótár: szintszűrő ('all' | 0..3) és keresési kifejezés */
+    hskLevel: 'all',
+    hskQuery: ''
   };
 
   function route() {
@@ -29024,6 +29068,8 @@ a{color:var(--accent);}
       state.view = 'voices';
     } else if (h === '/bolcsesseg') {
       state.view = 'wisdom';
+    } else if (h === '/hsk') {
+      state.view = 'hsk';
     } else {
       state.view = 'home';
     }
@@ -29537,6 +29583,15 @@ a{color:var(--accent);}
       '<span class="entry-body">' +
         '<span class="entry-title">Bölcsesség</span>' +
         '<span class="entry-sub">600 kínai filozófiai fogalom</span>' +
+      '</span>' +
+      '<span class="entry-arrow">›</span>' +
+      '</a>';
+
+    html += '<a class="entry" href="#/hsk">' +
+      '<span class="entry-ico">📚</span>' +
+      '<span class="entry-body">' +
+        '<span class="entry-title">HSK szótár</span>' +
+        '<span class="entry-sub">' + hskAll().length + ' szó · HSK 0–3 · kereső és folyamatos lejátszás</span>' +
       '</span>' +
       '<span class="entry-arrow">›</span>' +
       '</a>';
@@ -30055,7 +30110,8 @@ a{color:var(--accent);}
     story: 'Történet',
     slang: 'Szleng',
     voices: 'Hangbeállítások',
-    wisdom: 'Bölcsesség'
+    wisdom: 'Bölcsesség',
+    hsk: 'HSK szótár'
   };
 
   /* =========================================================
@@ -30242,11 +30298,235 @@ a{color:var(--accent);}
       '</section>';
   }
 
+  /* =========================================================
+     5c. HSK SZÓTÁR — HSK 0–3 (hsk.js): szintszűrő, kereső,
+         soronkénti 🔊 és folyamatos lejátszás
+     ========================================================= */
+
+  /* Folyamatos lejátszás a Bölcsesség logikájával: a szűrt lista elejéről
+     végigmegy, minden szót a speakWisdom (hanzi → magyar) olvas fel,
+     a számláló a pozíciót mutatja (pl. 12/1079), a ⏹ gomb megállítja. */
+  var HSK_PLAY_MAX_MS = 60000;
+  var hskPlay = { active: false, guard: null, list: [], pos: 0 };
+
+  function hskAll() {
+    return (window.HSK && window.HSK.length) ? window.HSK : [];
+  }
+
+  /* Ékezet-mentes keresés: NFD + kombináló jelek törlése, kisbetűsítés.
+     Így a magyar ő/ű és a pinyin hangjelek (ǎ ǐ ǔ ǖ …) nélkül is megy. */
+  function hskFold(s) {
+    var t = String(s || '');
+    if (t.normalize) {
+      try { t = t.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+      catch (e) { /* normalize nem támogatott — marad ahogy van */ }
+    }
+    return t.toLowerCase();
+  }
+
+  function hskTight(s) { return hskFold(s).replace(/\s+/g, ''); }
+
+  function hskFiltered() {
+    var all = hskAll();
+    var lvl = state.hskLevel;
+    var q = hskFold(state.hskQuery).replace(/\s+/g, ' ').trim();
+    var qt = hskTight(state.hskQuery);
+    var out = [];
+    for (var i = 0; i < all.length; i++) {
+      var w = all[i];
+      if (lvl !== 'all' && w.l !== lvl) { continue; }
+      if (q) {
+        var hay = hskFold(w.h + ' ' + w.p + ' ' + w.m).replace(/\s+/g, ' ');
+        if (hay.indexOf(q) < 0 && hskTight(w.h + ' ' + w.p + ' ' + w.m).indexOf(qt) < 0) {
+          continue;
+        }
+      }
+      out.push(w);
+    }
+    return out;
+  }
+
+  function hskCountText() {
+    if (!hskPlay.active) { return '0/' + hskFiltered().length; }
+    return (hskPlay.pos + 1) + '/' + hskPlay.list.length;
+  }
+
+  function hskResultText() {
+    var total = hskAll().length;
+    var n = hskFiltered().length;
+    var lvlTxt = (state.hskLevel === 'all') ? 'minden szint' : ('HSK ' + state.hskLevel);
+    return n + ' / ' + total + ' szó látható · ' + lvlTxt;
+  }
+
+  function hskListInner() {
+    var list = hskFiltered();
+    var html = '';
+    if (!list.length) {
+      return '<p class="hsk-empty">Nincs ilyen szó a szótárban. Próbálj másik ' +
+        'keresést, vagy állítsd vissza a szintszűrőt (Összes).</p>';
+    }
+    for (var i = 0; i < list.length; i++) {
+      var w = list[i];
+      html += '<div class="hsk-row' + (hskPlay.active && hskPlay.pos === i ? ' now' : '') +
+        '" data-i="' + i + '">' +
+        '<span class="hsk-main">' +
+          '<span class="hsk-han" lang="zh-Hans">' + esc(w.h) + '</span>' +
+          '<span class="hsk-py">' + esc(w.p) + '</span>' +
+          '<span class="hsk-hu">' + esc(w.m) + '</span>' +
+        '</span>' +
+        '<span class="tag hsk">HSK&nbsp;' + w.l + '</span>' +
+        '<button type="button" class="iconbtn hsk-say" data-speak data-speak-seq ' +
+          'data-text="' + esc(w.h) + '" data-text-hu="' + esc(w.m) + '" ' +
+          'title="Felolvasás" aria-label="Felolvasás: ' + esc(w.p) + '">🔊</button>' +
+        '</div>';
+    }
+    return html;
+  }
+
+  function hskRowsHtml() {
+    return '<div class="hsk-list" id="hskList">' + hskListInner() + '</div>';
+  }
+
+  /* Csak a lista + a két számláló frissítése (keresés közben a fókusz
+     a beviteli mezőben marad, nem épül újra a teljes nézet). */
+  function hskRefresh() {
+    var list = $('hskList');
+    if (!list) { render(); return; }
+    list.innerHTML = hskListInner();
+    var res = $('hskResult');
+    if (res) { res.textContent = hskResultText(); }
+    var cnt = $('hskPlayCount');
+    if (cnt) { cnt.textContent = hskCountText(); }
+  }
+
+  function viewHsk() {
+    if (!hskAll().length) {
+      return '<section class="hsk">' +
+        '<p class="h2">📚 HSK szótár</p>' +
+        '<p class="hsk-empty">A HSK adatok nem töltődtek be (hsk.js). ' +
+        'Töltsd újra az oldalt, vagy nézd meg a szervizt.</p>' +
+        '</section>';
+    }
+    var levels = [['all', 'Összes'], ['0', 'HSK 0'], ['1', 'HSK 1'],
+                  ['2', 'HSK 2'], ['3', 'HSK 3']];
+    var pills = '';
+    for (var i = 0; i < levels.length; i++) {
+      var lv = levels[i][0];
+      var on = (String(state.hskLevel) === lv);
+      pills += '<button type="button" class="pill hsk-lvl' + (on ? ' ok' : '') +
+        '" data-action="hsk-level" data-level="' + lv + '" aria-pressed="' +
+        (on ? 'true' : 'false') + '">' + levels[i][1] + '</button>';
+    }
+    return '<section class="hsk">' +
+      '<p class="h2">📚 HSK szótár</p>' +
+      '<p class="lead">A teljes HSK 0–3 szókincs: hanzi, pinyin és magyar ' +
+      'jelentés. A keresés ékezet nélkül is működik, a sorok 🔊 gombja azonnal ' +
+      'felolvassa a szót (hanzi + magyar).</p>' +
+      '<div class="pills">' + pills + '</div>' +
+      '<input id="hskSearch" class="hsk-search" type="search" autocomplete="off" ' +
+        'placeholder="Keresés: hanzi, pinyin vagy magyar jelentés…" value="' +
+        esc(state.hskQuery) + '">' +
+      '<div class="hsk-playrow">' +
+        '<button type="button" class="btn' + (hskPlay.active ? '' : ' primary') +
+          '" data-action="hsk-play">' +
+          (hskPlay.active ? '⏹ Leállítás' : '▶️ Folyamatos lejátszás') + '</button>' +
+        '<span class="hsk-count" id="hskPlayCount">' + hskCountText() + '</span>' +
+      '</div>' +
+      '<p class="hsk-result" id="hskResult">' + esc(hskResultText()) + '</p>' +
+      hskRowsHtml() +
+      '</section>';
+  }
+
+  function hskPlayHalt() {
+    hskPlay.active = false;
+    if (hskPlay.guard) { clearTimeout(hskPlay.guard); hskPlay.guard = null; }
+    Hang.stop();
+  }
+
+  function hskPlayStop() {
+    hskPlayHalt();
+    render();
+  }
+
+  /* A pozíció és a kiemelt sor frissítése újraépítés nélkül. */
+  function hskPlayPaint() {
+    var c = $('hskPlayCount');
+    if (c) { c.textContent = hskCountText(); }
+    var on = document.querySelector('.hsk-row.now');
+    if (on) { on.classList.remove('now'); }
+    var el = document.querySelector('.hsk-row[data-i="' + hskPlay.pos + '"]');
+    if (el) {
+      el.classList.add('now');
+      try { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+      catch (e) { el.scrollIntoView(); }
+    }
+  }
+
+  function hskPlayToggle() {
+    if (hskPlay.active) { hskPlayStop(); return; }
+    var list = hskFiltered();
+    if (!list.length) { return; }
+    hskPlay.list = list;
+    hskPlay.pos = 0;
+    hskPlay.active = true;
+    render();
+    hskPlaySpeakCurrent();
+  }
+
+  function hskPlayNext() {
+    if (!hskPlay.active) { return; }
+    if (hskPlay.pos + 1 >= hskPlay.list.length) { hskPlayStop(); return; }
+    hskPlay.pos++;
+    hskPlayPaint();
+    hskPlaySpeakCurrent();
+  }
+
+  function hskPlaySpeakCurrent() {
+    if (!hskPlay.active) { return; }
+    var w = hskPlay.list[hskPlay.pos];
+    if (!w) { hskPlayStop(); return; }
+    var finished = false;
+    function finish() {
+      if (finished) { return; }
+      finished = true;
+      if (hskPlay.guard) { clearTimeout(hskPlay.guard); hskPlay.guard = null; }
+      if (!hskPlay.active) { return; }
+      hskPlay.guard = setTimeout(function () {
+        hskPlay.guard = null;
+        hskPlayNext();
+      }, 250);
+    }
+    // Biztonsági őr: ha a beszédmotor nem hív vissza, nem akad le a sor.
+    hskPlay.guard = setTimeout(function () { hskPlay.guard = null; finish(); },
+      HSK_PLAY_MAX_MS);
+    speakWisdom(w.h, w.m, finish);
+  }
+
+  /* A keresőmező ékezet-mentes, azonnali szűrése. */
+  function onAppInput(ev) {
+    var t = ev.target;
+    if (!t || t.id !== 'hskSearch') { return; }
+    state.hskQuery = t.value;
+    if (hskPlay.active) {
+      hskPlayHalt();
+      render();
+      var inp = $('hskSearch');
+      if (inp) {
+        inp.focus();
+        try { inp.setSelectionRange(inp.value.length, inp.value.length); }
+        catch (e) { /* selection nem támogatott */ }
+      }
+      return;
+    }
+    hskRefresh();
+  }
+
   function render() {
     if (!app) { return; }
 
     // Nézetváltás (pl. vissza a főoldalra) leállítja a folyamatos lejátszást.
     if (wisPlay && wisPlay.active && state.view !== 'wisdom') { wisPlayHalt(); }
+    if (hskPlay && hskPlay.active && state.view !== 'hsk') { hskPlayHalt(); }
 
     var html = '';
     if (state.view === 'home') { html = viewHome(); }
@@ -30256,6 +30536,7 @@ a{color:var(--accent);}
     else if (state.view === 'story') { html = viewStory(); }
     else if (state.view === 'slang') { html = viewSlang(); }
     else if (state.view === 'wisdom') { html = viewWisdom(); }
+    else if (state.view === 'hsk') { html = viewHsk(); }
     else if (state.view === 'voices') { html = viewVoices(); }
     else { html = viewHome(); }
 
@@ -30308,6 +30589,16 @@ a{color:var(--accent);}
     if (action === 'wis-prev') { wisdomMove(-1); return; }
     if (action === 'wis-next') { wisdomMove(1); return; }
     if (action === 'wis-play') { wisPlayToggle(); return; }
+
+    /* HSK szótár: szintszűrő + folyamatos lejátszás */
+    if (action === 'hsk-level') {
+      var hskLv = el.getAttribute('data-level');
+      state.hskLevel = (hskLv === 'all') ? 'all' : parseInt(hskLv, 10);
+      if (hskPlay.active) { hskPlayHalt(); }   /* a szűrő-váltás megállítja a lejátszást */
+      render();
+      return;
+    }
+    if (action === 'hsk-play') { hskPlayToggle(); return; }
 
     if (action === 'reload') { loadContent(); return; }
 
@@ -30492,6 +30783,7 @@ a{color:var(--accent);}
         // Egylapos 🔊 + folyamatos lejátszás ütközése: a kézi gomb
         // felülír — előbb leállítjuk a lejátszót.
         if (wisPlay && wisPlay.active) { wisPlayStop(); }
+        if (hskPlay && hskPlay.active) { hskPlayStop(); }
         speakWisdom(sTxt, speakEl.getAttribute('data-text-hu'));
         refreshVoiceUI();
         return;
@@ -30597,6 +30889,7 @@ a{color:var(--accent);}
 
     app.addEventListener('click', onAppClick);
     app.addEventListener('keydown', onAppKey);
+    app.addEventListener('input', onAppInput);   /* HSK szótár keresője */
 
     $('themeBtn').addEventListener('click', function () {
       cycleTheme();

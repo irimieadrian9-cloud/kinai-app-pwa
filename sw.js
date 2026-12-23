@@ -1,7 +1,7 @@
 /* Kínai tanuló — app shell service worker
    Frissítés: VERSION növelése + fájlok újrafeltöltése. */
 
-const VERSION = 'v18';
+const VERSION = 'v19';
 const CACHE = 'kinai-' + VERSION;
 
 const ASSETS = [
@@ -9,6 +9,7 @@ const ASSETS = [
   './index.html',
   './manifest.webmanifest',
   './bolcsesseg.js',
+  './hsk.js',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-512.png'
