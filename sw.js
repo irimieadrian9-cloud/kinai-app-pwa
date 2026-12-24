@@ -1,7 +1,7 @@
 /* Kínai tanuló — app shell service worker
    Frissítés: VERSION növelése + fájlok újrafeltöltése. */
 
-const VERSION = 'v20';
+const VERSION = 'v21';
 const CACHE = 'kinai-' + VERSION;
 
 const ASSETS = [

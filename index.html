@@ -333,6 +333,50 @@ a{color:var(--accent);}
   .hsk-han{font-size:1.3rem;}
   .hsk-row{padding:8px 10px;}
 }
+
+/* ==========================================================
+   Lebegő stop sáv — a FUTÓ lejátszás mindig látható,
+   görgetés nélkül is. UI-szintű: minden lejátszás (párbeszéd/
+   történet, Bölcsesség, HSK) ugyanezt a sávot használja.
+   ========================================================== */
+#playbar{
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
+  display: none;                 /* lejátszás nélkül nem lóg a képernyőn */
+  align-items: center; gap: 10px;
+  padding: 8px 12px;
+  padding-bottom: calc(8px + env(safe-area-inset-bottom));
+  background: var(--accent); color: var(--accent-t);
+  border-top: 2px solid rgba(255,255,255,.4);
+  box-shadow: 0 -6px 22px rgba(0,0,0,.32);
+}
+#playbar.on{display:flex;}
+.playbar-info{
+  flex:1 1 auto; min-width:0;
+  display:flex; align-items:baseline; gap:8px;
+  font-weight:700;
+}
+.playbar-title{
+  font-size:.95rem; min-width:0;
+  overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+}
+.playbar-count{
+  font-size:1rem; font-weight:800; white-space:nowrap;
+  font-variant-numeric: tabular-nums;
+  background:rgba(0,0,0,.18); border-radius:999px; padding:3px 10px;
+}
+.playbar-stop{
+  flex:0 0 auto;
+  min-height:48px; min-width:116px;         /* ujjal elérhető méret */
+  padding:10px 18px;
+  font-size:1.05rem; font-weight:800;
+  background:#141414; color:#fff;
+  border:2px solid #fff; border-radius:999px;
+  box-shadow:0 2px 8px rgba(0,0,0,.35);
+}
+.playbar-stop:active{transform:translateY(1px);}
+/* a sáv ne takarja a tartalmat és a ragadós alsó navigációt */
+body.playbar-on .wrap{padding-bottom:90px;}
+body.playbar-on .navbar{bottom:calc(70px + env(safe-area-inset-bottom));}
 </style>
 <script src="bolcsesseg.js"></script>
 <script src="hsk.js"></script>
@@ -352,6 +396,15 @@ a{color:var(--accent);}
   <div id="globalNotice" class="gnotice" hidden></div>
   <div id="app"></div>
 </main>
+
+<!-- Lebegő stop sáv: csak futó lejátszás alatt jelenik meg (syncPlayBar). -->
+<div id="playbar" class="playbar" role="toolbar" aria-label="Folyó lejátszás — gyors leállítás">
+  <span class="playbar-info">
+    <span id="playbarTitle" class="playbar-title">▶ Lejátszás</span>
+    <span id="playbarCount" class="playbar-count" hidden></span>
+  </span>
+  <button id="playbarStop" class="btn playbar-stop" type="button">⏹ Stop</button>
+</div>
 
 <div id="live" class="sr" aria-live="polite"></div>
 
@@ -29394,6 +29447,7 @@ a{color:var(--accent);}
       try { PreAudio.stopPlayer(); } catch (e) { /* elnyomott */ }
       try { WakeLock.release(); } catch (e) { /* elnyomott */ }
     }
+    syncPlayBar();   /* leállítás (vagy a lejátszás vége) → a sáv eltűnik */
   }
 
   /** A lánc következő lépése a jelenleg látható mondatról. */
@@ -30165,6 +30219,7 @@ a{color:var(--accent);}
     wisPlay.active = false;
     if (wisPlay.guard) { clearTimeout(wisPlay.guard); wisPlay.guard = null; }
     Hang.stop();
+    syncPlayBar();   /* leállítás → a lebegő stop sáv eltűnik */
   }
 
   /* ⏹ Leállítás: azonnal abbahagyja, ahol tartott. */
@@ -30179,6 +30234,7 @@ a{color:var(--accent);}
     wisPlay.active = true;
     render();
     wisPlaySpeakCurrent();
+    syncPlayBar();   /* indítás → a lebegő stop sáv megjelenik */
   }
 
   /* Következő kártya — az utolsó (600/600) után megáll. */
@@ -30486,6 +30542,7 @@ a{color:var(--accent);}
     hskPlay.active = false;
     if (hskPlay.guard) { clearTimeout(hskPlay.guard); hskPlay.guard = null; }
     Hang.stop();
+    syncPlayBar();   /* leállítás → a lebegő stop sáv eltűnik */
   }
 
   function hskPlayStop() {
@@ -30505,6 +30562,7 @@ a{color:var(--accent);}
       try { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
       catch (e) { el.scrollIntoView(); }
     }
+    syncPlayBar();   /* a számláló (pl. 12/300) a sávban is frissüljön */
   }
 
   function hskPlayToggle() {
@@ -30516,6 +30574,7 @@ a{color:var(--accent);}
     hskPlay.active = true;
     render();
     hskPlaySpeakCurrent();
+    syncPlayBar();   /* indítás → a lebegő stop sáv megjelenik */
   }
 
   function hskPlayNext() {
@@ -30610,7 +30669,77 @@ a{color:var(--accent);}
     }
 
     refreshVoiceUI();
+    syncPlayBar();   /* a sáv mindig a legutóbbi lejátszásállapotot tükrözze */
   }
+
+  /* =========================================================
+     6b. Lebegő stop sáv — a FUTÓ lejátszás mindig látható
+     =========================================================
+     UI-réteg: a sáv ugyanazt a három lejátszóállapotot nézi, amit
+     a meglévő ▶/⏹ gombok (wis-play / hsk-play / play) kezelnek,
+     ezért minden új szó/dal/szekció automatikusan megkapja —
+     külön beállítás, tartalmi változtatás nem kell.
+     Megjelenítés/elfedés a meglévő indítás- és leállítás-pontokon
+     hívódik (syncPlayBar), a render() vége pedig mindig
+     újraszinkronizál (nézetváltás, lapozás, számlálófrissítés). */
+
+  function playBarSource() {
+    if (typeof hskPlay !== 'undefined' && hskPlay && hskPlay.active) {
+      return { kind: 'hsk', title: 'HSK szótár ▶ folyamatos lejátszás', count: hskCountText() };
+    }
+    if (typeof wisPlay !== 'undefined' && wisPlay && wisPlay.active) {
+      var wl = wisdomList();
+      var wi = (typeof state.wisdomIndex === 'number') ? state.wisdomIndex : 0;
+      return {
+        kind: 'wis',
+        title: 'Bölcsesség ▶ folyamatos lejátszás',
+        count: wl.length ? ((wi + 1) + '/' + wl.length) : ''
+      };
+    }
+    if (typeof player !== 'undefined' && player && player.playing) {
+      var a = activeContent();
+      var cnt = '';
+      if (a && a.lines && a.lines.length) {
+        cnt = (Math.min(state.lineIndex, a.lines.length - 1) + 1) + '/' + a.lines.length;
+      }
+      return {
+        kind: 'dlg',
+        title: ((state.view === 'story' ? 'Történet' : 'Párbeszéd') +
+                (player.paused ? ' ⏸ szünet' : ' ▶ lejátszás')),
+        count: cnt
+      };
+    }
+    return null;
+  }
+
+  /* ⏹ A lebegő sáv stop gombja — ugyanaz, mint a nézet saját ⏹-ja. */
+  function playBarStop() {
+    var s = playBarSource();
+    if (!s) { syncPlayBar(); return; }
+    if (s.kind === 'hsk') { hskPlayStop(); }
+    else if (s.kind === 'wis') { wisPlayStop(); }
+    else { playStop(); render(); }
+    syncPlayBar();
+  }
+
+  function syncPlayBar() {
+    var bar = $('playbar');
+    if (!bar) { return; }
+    var s = playBarSource();
+    var on = !!s;
+    if (on) {
+      $('playbarTitle').textContent = s.title;
+      var c = $('playbarCount');
+      c.textContent = s.count || '';
+      c.hidden = !s.count;
+    }
+    if (on !== syncPlayBar._on) {
+      syncPlayBar._on = on;
+      bar.classList.toggle('on', on);                      /* display:none ↔ flex */
+      document.body.classList.toggle('playbar-on', on);
+    }
+  }
+  syncPlayBar._on = null;
 
   /* =========================================================
      7. Események
@@ -30947,6 +31076,16 @@ a{color:var(--accent);}
       render();
     });
     $('voiceBtn').addEventListener('click', function () { go('#/hangok'); });
+
+    /* Lebegő stop sáv — ugyanaz a leállítás, mint a nézet saját ⏹ gombja. */
+    var pbStop = $('playbarStop');
+    if (pbStop) {
+      pbStop.addEventListener('click', function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        playBarStop();
+      });
+    }
     $('backBtn').addEventListener('click', function () {
       if (window.history.length > 1) { window.history.back(); }
       else { go('#/'); }
